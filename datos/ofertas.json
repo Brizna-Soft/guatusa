@@ -1,25 +1,5 @@
 [
   {
-    "clave": "steam-1091500",
-    "appid": 1091500,
-    "nombre": "Cyberpunk 2077",
-    "descuento": 70,
-    "precio_normal": 44.99,
-    "precio": 13.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-12-11T01:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
-    "fin_visto": null,
-    "slug": "cyberpunk-2077"
-  },
-  {
     "clave": "steam-1174180",
     "appid": 1174180,
     "nombre": "Red Dead Redemption 2",
@@ -34,28 +14,9 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
+    "visto_ultimo": "2026-11-28T15:28:41Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
-  },
-  {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 39.99,
-    "precio": 19.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
-    "fin_visto": null,
-    "slug": "007-first-light"
   },
   {
     "clave": "steam-3240220",
@@ -72,9 +33,29 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
+    "visto_ultimo": "2026-11-28T15:28:41Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-1091500",
+    "appid": 1091500,
+    "nombre": "Cyberpunk 2077",
+    "descuento": 70,
+    "precio_normal": 44.99,
+    "precio": 13.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2026-12-11T01:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-27T16:37:28Z",
+    "visto_ultimo": "2026-11-28T15:28:41Z",
+    "fin_visto": null,
+    "slug": "cyberpunk-2077"
   },
   {
     "clave": "steam-1086940",
@@ -92,9 +73,47 @@
     "termina": "2026-11-30T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
+    "visto_ultimo": "2026-11-28T15:28:41Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-20T01:15:23Z",
+    "visto_ultimo": "2026-11-28T15:28:41Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 39.99,
+    "precio": 19.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-11-28T15:28:41Z",
+    "fin_visto": null,
+    "slug": "007-first-light"
   },
   {
     "clave": "steam-2947440",
@@ -111,7 +130,7 @@
     "termina": "2026-12-09T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-26T01:26:12Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
+    "visto_ultimo": "2026-11-28T15:28:41Z",
     "fin_visto": null,
     "slug": "silent-hill-f"
   },
@@ -131,85 +150,9 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
+    "visto_ultimo": "2026-11-28T15:28:41Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077-phantom-liberty"
-  },
-  {
-    "clave": "steam-4078430",
-    "appid": 4078430,
-    "nombre": "STAR WARS: Galactic Racer™",
-    "descuento": 20,
-    "precio_normal": 39.99,
-    "precio": 31.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-09T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-26T01:26:12Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
-    "fin_visto": null,
-    "slug": "star-wars-galactic-racer"
-  },
-  {
-    "clave": "steam-2215430",
-    "appid": 2215430,
-    "nombre": "Ghost of Tsushima: VERSIÓN DEL DIRECTOR",
-    "descuento": 50,
-    "precio_normal": 49.99,
-    "precio": 24.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-01T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-19T19:07:48Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
-    "fin_visto": null,
-    "slug": "ghost-of-tsushima-version-del-director"
-  },
-  {
-    "clave": "steam-4435490",
-    "appid": 4435490,
-    "nombre": "Call of Duty®: Modern Warfare® 4",
-    "descuento": 15,
-    "precio_normal": 69.99,
-    "precio": 59.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-01T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-28T01:27:17Z",
-    "fin_visto": null,
-    "slug": "call-of-duty-modern-warfare-4"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-03T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-20T01:15:23Z",
-    "visto_ultimo": "2026-11-27T16:37:28Z",
-    "slug": "it-takes-two",
-    "fin_visto": "2026-11-28T01:27:17Z"
   },
   {
     "clave": "steam-1222140",
@@ -224,11 +167,68 @@
       "Windows"
     ],
     "termina": "2026-11-30T18:00:00Z",
-    "vigente": false,
+    "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-27T16:37:28Z",
-    "slug": "detroit-become-human",
-    "fin_visto": "2026-11-28T01:27:17Z"
+    "visto_ultimo": "2026-11-28T15:28:41Z",
+    "fin_visto": null,
+    "slug": "detroit-become-human"
+  },
+  {
+    "clave": "steam-4078430",
+    "appid": 4078430,
+    "nombre": "STAR WARS: Galactic Racer™",
+    "descuento": 20,
+    "precio_normal": 39.99,
+    "precio": 31.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-09T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-26T01:26:12Z",
+    "visto_ultimo": "2026-11-28T01:27:17Z",
+    "slug": "star-wars-galactic-racer",
+    "fin_visto": "2026-11-28T15:28:41Z"
+  },
+  {
+    "clave": "steam-2215430",
+    "appid": 2215430,
+    "nombre": "Ghost of Tsushima: VERSIÓN DEL DIRECTOR",
+    "descuento": 50,
+    "precio_normal": 49.99,
+    "precio": 24.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-01T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-19T19:07:48Z",
+    "visto_ultimo": "2026-11-28T01:27:17Z",
+    "slug": "ghost-of-tsushima-version-del-director",
+    "fin_visto": "2026-11-28T15:28:41Z"
+  },
+  {
+    "clave": "steam-4435490",
+    "appid": 4435490,
+    "nombre": "Call of Duty®: Modern Warfare® 4",
+    "descuento": 15,
+    "precio_normal": 69.99,
+    "precio": 59.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-01T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-11-28T01:27:17Z",
+    "slug": "call-of-duty-modern-warfare-4",
+    "fin_visto": "2026-11-28T15:28:41Z"
   },
   {
     "clave": "steam-2909400",
