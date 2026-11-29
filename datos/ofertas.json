@@ -14,9 +14,28 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 56,
+    "precio_normal": 44.99,
+    "precio": 19.79,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-1091500",
@@ -34,28 +53,9 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
-  },
-  {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 56,
-    "precio_normal": 44.99,
-    "precio": 19.79,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-3768760",
@@ -72,7 +72,7 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
     "fin_visto": null,
     "slug": "007-first-light"
   },
@@ -92,9 +92,47 @@
     "termina": "2026-11-30T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-20T01:15:23Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
+  },
+  {
+    "clave": "steam-2947440",
+    "appid": 2947440,
+    "nombre": "SILENT HILL f",
+    "descuento": 72,
+    "precio_normal": 32.99,
+    "precio": 9.23,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-09T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-26T01:26:12Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
+    "fin_visto": null,
+    "slug": "silent-hill-f"
   },
   {
     "clave": "steam-2138330",
@@ -112,28 +150,29 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077-phantom-liberty"
   },
   {
-    "clave": "steam-2947440",
-    "appid": 2947440,
-    "nombre": "SILENT HILL f",
-    "descuento": 72,
-    "precio_normal": 32.99,
-    "precio": 9.23,
+    "clave": "steam-3321460",
+    "appid": 3321460,
+    "nombre": "Crimson Desert Enhanced",
+    "descuento": 20,
+    "precio_normal": 69.99,
+    "precio": 55.99,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
     "plataformas": [
-      "Windows"
+      "Windows",
+      "macOS"
     ],
-    "termina": "2026-12-09T18:00:00Z",
+    "termina": "2026-11-30T08:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-26T01:26:12Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "visto_primero": "2026-11-16T08:53:27Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
     "fin_visto": null,
-    "slug": "silent-hill-f"
+    "slug": "crimson-desert-enhanced"
   },
   {
     "clave": "steam-1222140",
@@ -150,47 +189,9 @@
     "termina": "2026-11-30T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
     "fin_visto": null,
     "slug": "detroit-become-human"
-  },
-  {
-    "clave": "steam-2215430",
-    "appid": 2215430,
-    "nombre": "Ghost of Tsushima: VERSIÓN DEL DIRECTOR",
-    "descuento": 50,
-    "precio_normal": 49.99,
-    "precio": 24.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-01T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-19T19:07:48Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
-    "fin_visto": null,
-    "slug": "ghost-of-tsushima-version-del-director"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-03T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-20T01:15:23Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
-    "fin_visto": null,
-    "slug": "it-takes-two"
   },
   {
     "clave": "steam-4435490",
@@ -207,9 +208,28 @@
     "termina": "2026-12-01T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "visto_ultimo": "2026-11-29T07:22:45Z",
     "fin_visto": null,
     "slug": "call-of-duty-modern-warfare-4"
+  },
+  {
+    "clave": "steam-2215430",
+    "appid": 2215430,
+    "nombre": "Ghost of Tsushima: VERSIÓN DEL DIRECTOR",
+    "descuento": 50,
+    "precio_normal": 49.99,
+    "precio": 24.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-01T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-19T19:07:48Z",
+    "visto_ultimo": "2026-11-28T23:39:16Z",
+    "slug": "ghost-of-tsushima-version-del-director",
+    "fin_visto": "2026-11-29T07:22:45Z"
   },
   {
     "clave": "steam-4078430",
@@ -305,26 +325,6 @@
     "visto_primero": "2026-11-25T01:25:36Z",
     "visto_ultimo": "2026-11-25T19:01:33Z",
     "slug": "warhammer-40-000-space-marine-2",
-    "fin_visto": "2026-11-26T01:26:12Z"
-  },
-  {
-    "clave": "steam-3321460",
-    "appid": 3321460,
-    "nombre": "Crimson Desert Enhanced",
-    "descuento": 20,
-    "precio_normal": 69.99,
-    "precio": 55.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-11-30T08:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-16T08:53:27Z",
-    "visto_ultimo": "2026-11-25T19:01:33Z",
-    "slug": "crimson-desert-enhanced",
     "fin_visto": "2026-11-26T01:26:12Z"
   },
   {
@@ -592,24 +592,5 @@
     "visto_ultimo": "2026-11-22T18:56:37Z",
     "slug": "arc-raiders",
     "fin_visto": "2026-11-23T01:22:31Z"
-  },
-  {
-    "clave": "steam-2420110",
-    "appid": 2420110,
-    "nombre": "Horizon Forbidden West™ Complete Edition",
-    "descuento": 50,
-    "precio_normal": 49.99,
-    "precio": 24.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420110/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-01T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-22T01:15:33Z",
-    "visto_ultimo": "2026-11-22T01:15:33Z",
-    "slug": "horizon-forbidden-west-complete-edition",
-    "fin_visto": "2026-11-22T07:18:35Z"
   }
 ]
