@@ -16,7 +16,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-29T20:28:54Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "outbreak-breaker"
   },
@@ -37,7 +37,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-28T01:27:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "lonely-in-the-winter"
   },
@@ -58,7 +58,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-28T01:27:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "ba-bi"
   },
@@ -79,7 +79,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-28T01:27:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "rulebound"
   },
@@ -100,7 +100,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "mysterious-house"
   },
@@ -121,30 +121,9 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "dead-age-2"
-  },
-  {
-    "clave": "gp-3859",
-    "id": 3859,
-    "nombre": "Vertical Drop Heroes HD Steam",
-    "tienda": "steam",
-    "tienda_texto": "",
-    "plataformas": "PC, Steam",
-    "valor": 6.99,
-    "imagen": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg",
-    "url": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
-    "url_fuente": "https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway",
-    "publicado": "2026-11-27T12:19:05Z",
-    "termina": "2026-11-29T05:59:00Z",
-    "es_clave": true,
-    "es_paquete": false,
-    "vigente": true,
-    "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
-    "fin_visto": null,
-    "slug": "vertical-drop-heroes-hd-steam"
   },
   {
     "clave": "gp-3858",
@@ -163,7 +142,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-26T19:08:01Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "a-tiny-sticker-tale"
   },
@@ -184,7 +163,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-26T19:08:01Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "bread-and-fred"
   },
@@ -205,7 +184,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-17T19:09:50Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "contractor-the-clean-up-part-2"
   },
@@ -226,7 +205,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "my-darkest-witch"
   },
@@ -247,7 +226,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "ancient-evil"
   },
@@ -268,7 +247,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "last-room"
   },
@@ -289,7 +268,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "best-plumber"
   },
@@ -310,7 +289,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "battle-ram"
   },
@@ -331,7 +310,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "leaper"
   },
@@ -352,7 +331,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-28T01:27:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "boots-quest-dx"
   },
@@ -373,7 +352,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "dwarven-realms"
   },
@@ -394,7 +373,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-28T01:27:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "tim-tim-2-the-almighty-gnome"
   },
@@ -415,7 +394,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "gigabash"
   },
@@ -436,7 +415,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "sharknado-vr"
   },
@@ -457,9 +436,30 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "dual-chroma-academy-carols"
+  },
+  {
+    "clave": "gp-3859",
+    "id": 3859,
+    "nombre": "Vertical Drop Heroes HD Steam",
+    "tienda": "steam",
+    "tienda_texto": "",
+    "plataformas": "PC, Steam",
+    "valor": 6.99,
+    "imagen": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg",
+    "url": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
+    "url_fuente": "https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway",
+    "publicado": "2026-11-27T12:19:05Z",
+    "termina": "2026-11-29T05:59:00Z",
+    "es_clave": true,
+    "es_paquete": false,
+    "vigente": false,
+    "visto_primero": "2026-11-27T16:37:28Z",
+    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "slug": "vertical-drop-heroes-hd-steam",
+    "fin_visto": "2026-11-30T08:15:01Z"
   },
   {
     "clave": "gp-3322",

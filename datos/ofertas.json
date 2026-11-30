@@ -14,48 +14,9 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
-  },
-  {
-    "clave": "steam-1091500",
-    "appid": 1091500,
-    "nombre": "Cyberpunk 2077",
-    "descuento": 70,
-    "precio_normal": 44.99,
-    "precio": 13.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-12-11T01:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
-    "fin_visto": null,
-    "slug": "cyberpunk-2077"
-  },
-  {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 56,
-    "precio_normal": 44.99,
-    "precio": 19.79,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-1086940",
@@ -73,9 +34,67 @@
     "termina": "2026-11-30T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 56,
+    "precio_normal": 44.99,
+    "precio": 19.79,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-1091500",
+    "appid": 1091500,
+    "nombre": "Cyberpunk 2077",
+    "descuento": 70,
+    "precio_normal": 44.99,
+    "precio": 13.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2026-12-11T01:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-27T16:37:28Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
+    "fin_visto": null,
+    "slug": "cyberpunk-2077"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-20T01:15:23Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
   },
   {
     "clave": "steam-3768760",
@@ -92,7 +111,7 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "007-first-light"
   },
@@ -111,28 +130,9 @@
     "termina": "2026-12-01T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-19T19:07:48Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "ghost-of-tsushima-version-del-director"
-  },
-  {
-    "clave": "steam-1222140",
-    "appid": 1222140,
-    "nombre": "Detroit: Become Human",
-    "descuento": 90,
-    "precio_normal": 31.99,
-    "precio": 3.19,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-11-30T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
-    "fin_visto": null,
-    "slug": "detroit-become-human"
   },
   {
     "clave": "steam-2138330",
@@ -150,9 +150,66 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077-phantom-liberty"
+  },
+  {
+    "clave": "steam-2947440",
+    "appid": 2947440,
+    "nombre": "SILENT HILL f",
+    "descuento": 72,
+    "precio_normal": 32.99,
+    "precio": 9.23,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-09T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-26T01:26:12Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
+    "fin_visto": null,
+    "slug": "silent-hill-f"
+  },
+  {
+    "clave": "steam-1222140",
+    "appid": 1222140,
+    "nombre": "Detroit: Become Human",
+    "descuento": 90,
+    "precio_normal": 31.99,
+    "precio": 3.19,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-11-30T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
+    "fin_visto": null,
+    "slug": "detroit-become-human"
+  },
+  {
+    "clave": "steam-4435490",
+    "appid": 4435490,
+    "nombre": "Call of Duty®: Modern Warfare® 4",
+    "descuento": 15,
+    "precio_normal": 69.99,
+    "precio": 59.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-01T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-11-30T08:15:01Z",
+    "fin_visto": null,
+    "slug": "call-of-duty-modern-warfare-4"
   },
   {
     "clave": "steam-3321460",
@@ -168,68 +225,11 @@
       "macOS"
     ],
     "termina": "2026-11-30T08:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-11-16T08:53:27Z",
     "visto_ultimo": "2026-11-29T20:28:54Z",
-    "fin_visto": null,
-    "slug": "crimson-desert-enhanced"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-03T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-20T01:15:23Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
-    "fin_visto": null,
-    "slug": "it-takes-two"
-  },
-  {
-    "clave": "steam-2947440",
-    "appid": 2947440,
-    "nombre": "SILENT HILL f",
-    "descuento": 72,
-    "precio_normal": 32.99,
-    "precio": 9.23,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-09T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-26T01:26:12Z",
-    "visto_ultimo": "2026-11-29T07:22:45Z",
-    "slug": "silent-hill-f",
-    "fin_visto": "2026-11-29T20:28:54Z"
-  },
-  {
-    "clave": "steam-4435490",
-    "appid": 4435490,
-    "nombre": "Call of Duty®: Modern Warfare® 4",
-    "descuento": 15,
-    "precio_normal": 69.99,
-    "precio": 59.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-01T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-11-29T07:22:45Z",
-    "slug": "call-of-duty-modern-warfare-4",
-    "fin_visto": "2026-11-29T20:28:54Z"
+    "slug": "crimson-desert-enhanced",
+    "fin_visto": "2026-11-30T08:15:01Z"
   },
   {
     "clave": "steam-4078430",
@@ -535,62 +535,5 @@
     "visto_ultimo": "2026-11-23T07:43:44Z",
     "slug": "forza-horizon-5",
     "fin_visto": "2026-11-23T13:29:03Z"
-  },
-  {
-    "clave": "steam-5037200",
-    "appid": 5037200,
-    "nombre": "just volleyball",
-    "descuento": 38,
-    "precio_normal": 4.59,
-    "precio": 2.84,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037200/cd1b5a290d15e7379b31dcacc12f1e5b25d37577/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-11-24T18:00:18Z",
-    "vigente": false,
-    "visto_primero": "2026-11-16T19:02:15Z",
-    "visto_ultimo": "2026-11-23T01:22:31Z",
-    "slug": "just-volleyball",
-    "fin_visto": "2026-11-23T07:43:44Z"
-  },
-  {
-    "clave": "steam-2531310",
-    "appid": 2531310,
-    "nombre": "The Last of Us™ Parte II Remastered",
-    "descuento": 33,
-    "precio_normal": 39.99,
-    "precio": 26.79,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-01T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-20T01:15:23Z",
-    "visto_ultimo": "2026-11-23T01:22:31Z",
-    "slug": "the-last-of-us-parte-ii-remastered",
-    "fin_visto": "2026-11-23T07:43:44Z"
-  },
-  {
-    "clave": "steam-1808500",
-    "appid": 1808500,
-    "nombre": "ARC Raiders",
-    "descuento": 50,
-    "precio_normal": 39.99,
-    "precio": 19.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/41ee6c5c81a5797132879892586465b917acc563/header_alt_assets_9.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-03T17:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-21T01:19:22Z",
-    "visto_ultimo": "2026-11-22T18:56:37Z",
-    "slug": "arc-raiders",
-    "fin_visto": "2026-11-23T01:22:31Z"
   }
 ]
