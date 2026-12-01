@@ -1022,6 +1022,35 @@
       "edad": 0,
       "leido": "2026-11-02T07:32:38Z"
     },
+    "2272360": {
+      "appid": 2272360,
+      "nombre": "Warhammer 40,000: Dawn of War IV",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "KING Art"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 11",
+        "Procesador: Intel Core i5-10600K, AMD Ryzen 5 2600X",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: Nvidia GeForce GTX 1660, AMD RadeonRX 5700",
+        "Almacenamiento: 125 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-01T01:57:47Z"
+    },
     "227300": {
       "appid": 227300,
       "nombre": "Euro Truck Simulator 2",
