@@ -2174,6 +2174,36 @@
       "edad": 0,
       "leido": "2026-11-16T08:53:35Z"
     },
+    "339850": {
+      "appid": 339850,
+      "nombre": "Overclocked: A History of Violence",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "desarrollo": [
+        "House of Tales"
+      ],
+      "anio": 2015,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": true,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows 2000 / XP / Vista / 7 / 8 32 or 64 bit",
+        "Procesador: 1.3 GHz Intel or AMD processor",
+        "Memoria: 1 GB de RAM",
+        "Gráficos: DirectX 9 compliant video card Shader Model 1.1",
+        "DirectX: Versión 9.0c",
+        "Almacenamiento: 5 GB de espacio disponible",
+        "Tarjeta de sonido: DirectX compatible card"
+      ],
+      "edad": 0,
+      "leido": "2026-12-03T07:12:07Z"
+    },
     "3527290": {
       "appid": 3527290,
       "nombre": "PEAK",
@@ -2331,6 +2361,39 @@
       ],
       "edad": 0,
       "leido": "2026-11-14T01:08:45Z"
+    },
+    "3714450": {
+      "appid": 3714450,
+      "nombre": "Barotrauma - Home & Harbor Expansion",
+      "tipo": "dlc",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Indie",
+        "Simuladores",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "FakeFish",
+        "Undertow Games"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "SO: Windows 7/8.1/10 (64-bit versions)",
+        "Procesador: Dual Core 2.4 GHz",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: 2 GB memory (dedicated VRAM or shared RAM), Shader Model 2.0+",
+        "DirectX: Versión 11",
+        "Almacenamiento: 2 GB de espacio disponible",
+        "Notas adicionales: 64-bit operating system is required"
+      ],
+      "edad": 0,
+      "leido": "2026-12-03T07:12:08Z"
     },
     "3727090": {
       "appid": 3727090,
@@ -2491,7 +2554,7 @@
         "Notas adicionales: SSD required"
       ],
       "edad": 13,
-      "leido": "2026-11-03T01:09:31Z"
+      "leido": "2026-12-03T07:12:08Z"
     },
     "381210": {
       "appid": 381210,
@@ -3615,6 +3678,10 @@
     "markofthedeep": {
       "appid": 1933370,
       "leido": "2026-11-19T19:07:48Z"
+    },
+    "overclockedahistoryofviolence": {
+      "appid": 339850,
+      "leido": "2026-12-03T07:11:59Z"
     },
     "quiztopiatheultimatetrivia": {
       "appid": 2912680,

@@ -1,24 +1,5 @@
 [
   {
-    "clave": "steam-1174180",
-    "appid": 1174180,
-    "nombre": "Red Dead Redemption 2",
-    "descuento": 75,
-    "precio_normal": 59.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
-    "fin_visto": null,
-    "slug": "red-dead-redemption-2"
-  },
-  {
     "clave": "steam-2272360",
     "appid": 2272360,
     "nombre": "Warhammer 40,000: Dawn of War IV",
@@ -33,9 +14,47 @@
     "termina": "2026-12-03T16:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-01T01:57:39Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
     "fin_visto": null,
     "slug": "warhammer-40-000-dawn-of-war-iv"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-20T01:15:23Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
+  },
+  {
+    "clave": "steam-1174180",
+    "appid": 1174180,
+    "nombre": "Red Dead Redemption 2",
+    "descuento": 75,
+    "precio_normal": 59.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "fin_visto": null,
+    "slug": "red-dead-redemption-2"
   },
   {
     "clave": "steam-1091500",
@@ -53,7 +72,7 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
   },
@@ -72,85 +91,9 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-03T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-20T01:15:23Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
-    "fin_visto": null,
-    "slug": "it-takes-two"
-  },
-  {
-    "clave": "steam-3161310",
-    "appid": 3161310,
-    "nombre": "Hela: of Mice & Magic",
-    "descuento": 15,
-    "precio_normal": 17.99,
-    "precio": 15.29,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-15T18:00:02Z",
-    "vigente": true,
-    "visto_primero": "2026-12-02T02:20:07Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
-    "fin_visto": null,
-    "slug": "hela-of-mice-y-magic"
-  },
-  {
-    "clave": "steam-2909400",
-    "appid": 2909400,
-    "nombre": "FINAL FANTASY VII REBIRTH",
-    "descuento": 85,
-    "precio_normal": 39.99,
-    "precio": 5.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-02T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-19T01:21:22Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
-    "fin_visto": null,
-    "slug": "final-fantasy-vii-rebirth"
-  },
-  {
-    "clave": "steam-1462040",
-    "appid": 1462040,
-    "nombre": "FINAL FANTASY VII REMAKE INTERGRADE",
-    "descuento": 82,
-    "precio_normal": 31.99,
-    "precio": 5.75,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-02T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-19T01:21:22Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
-    "fin_visto": null,
-    "slug": "final-fantasy-vii-remake-intergrade"
   },
   {
     "clave": "steam-3768760",
@@ -167,9 +110,163 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
     "fin_visto": null,
     "slug": "007-first-light"
+  },
+  {
+    "clave": "steam-2483190",
+    "appid": 2483190,
+    "nombre": "Forza Horizon 6",
+    "descuento": 25,
+    "precio_normal": 48.99,
+    "precio": 36.74,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/dc8c726b556e7721c4307e6734a7a573adc1c0e0/header_alt_assets_6.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "fin_visto": null,
+    "slug": "forza-horizon-6"
+  },
+  {
+    "clave": "steam-2947440",
+    "appid": 2947440,
+    "nombre": "SILENT HILL f",
+    "descuento": 72,
+    "precio_normal": 32.99,
+    "precio": 9.23,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-09T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-26T01:26:12Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "fin_visto": null,
+    "slug": "silent-hill-f"
+  },
+  {
+    "clave": "steam-1808500",
+    "appid": 1808500,
+    "nombre": "ARC Raiders",
+    "descuento": 50,
+    "precio_normal": 39.99,
+    "precio": 19.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T17:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "fin_visto": null,
+    "slug": "arc-raiders"
+  },
+  {
+    "clave": "steam-3714450",
+    "appid": 3714450,
+    "nombre": "Barotrauma - Home & Harbor Expansion",
+    "descuento": 10,
+    "precio_normal": 9.99,
+    "precio": 8.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3714450/39e330d72bb387d55dbabfff54fb7ee5241382f0/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2026-12-16T18:00:14Z",
+    "vigente": true,
+    "visto_primero": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "fin_visto": null,
+    "slug": "barotrauma-home-y-harbor-expansion"
+  },
+  {
+    "clave": "steam-4080220",
+    "appid": 4080220,
+    "nombre": "EA SPORTS FC™ 27",
+    "descuento": 50,
+    "precio_normal": 69.99,
+    "precio": 34.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "fin_visto": null,
+    "slug": "ea-sports-fc-27"
+  },
+  {
+    "clave": "steam-3161310",
+    "appid": 3161310,
+    "nombre": "Hela: of Mice & Magic",
+    "descuento": 15,
+    "precio_normal": 17.99,
+    "precio": 15.29,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-15T18:00:02Z",
+    "vigente": false,
+    "visto_primero": "2026-12-02T02:20:07Z",
+    "visto_ultimo": "2026-12-02T02:20:07Z",
+    "slug": "hela-of-mice-y-magic",
+    "fin_visto": "2026-12-03T07:11:59Z"
+  },
+  {
+    "clave": "steam-2909400",
+    "appid": 2909400,
+    "nombre": "FINAL FANTASY VII REBIRTH",
+    "descuento": 85,
+    "precio_normal": 39.99,
+    "precio": 5.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-02T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-19T01:21:22Z",
+    "visto_ultimo": "2026-12-02T02:20:07Z",
+    "slug": "final-fantasy-vii-rebirth",
+    "fin_visto": "2026-12-03T07:11:59Z"
+  },
+  {
+    "clave": "steam-1462040",
+    "appid": 1462040,
+    "nombre": "FINAL FANTASY VII REMAKE INTERGRADE",
+    "descuento": 82,
+    "precio_normal": 31.99,
+    "precio": 5.75,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-02T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-19T01:21:22Z",
+    "visto_ultimo": "2026-12-02T02:20:07Z",
+    "slug": "final-fantasy-vii-remake-intergrade",
+    "fin_visto": "2026-12-03T07:11:59Z"
   },
   {
     "clave": "steam-2215430",
@@ -188,25 +285,6 @@
     "visto_primero": "2026-11-19T19:07:48Z",
     "visto_ultimo": "2026-12-01T01:57:39Z",
     "slug": "ghost-of-tsushima-version-del-director",
-    "fin_visto": "2026-12-02T02:20:07Z"
-  },
-  {
-    "clave": "steam-2947440",
-    "appid": 2947440,
-    "nombre": "SILENT HILL f",
-    "descuento": 72,
-    "precio_normal": 32.99,
-    "precio": 9.23,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-09T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-26T01:26:12Z",
-    "visto_ultimo": "2026-12-01T01:57:39Z",
-    "slug": "silent-hill-f",
     "fin_visto": "2026-12-02T02:20:07Z"
   },
   {
@@ -364,24 +442,5 @@
     "visto_ultimo": "2026-11-26T01:26:12Z",
     "slug": "no-asteroids",
     "fin_visto": "2026-11-26T07:30:01Z"
-  },
-  {
-    "clave": "steam-2183900",
-    "appid": 2183900,
-    "nombre": "Warhammer 40,000: Space Marine 2",
-    "descuento": 75,
-    "precio_normal": 34.99,
-    "precio": 8.74,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-25T01:25:36Z",
-    "visto_ultimo": "2026-11-25T19:01:33Z",
-    "slug": "warhammer-40-000-space-marine-2",
-    "fin_visto": "2026-11-26T01:26:12Z"
   }
 ]
