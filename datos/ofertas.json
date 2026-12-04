@@ -1,41 +1,23 @@
 [
   {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
+    "clave": "steam-5275590",
+    "appid": 5275590,
+    "nombre": "Dirt Town",
+    "descuento": 20,
+    "precio_normal": 12.99,
+    "precio": 10.39,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
     "plataformas": [
-      "Windows"
+      "Windows",
+      "macOS"
     ],
-    "termina": "2026-12-17T18:00:00Z",
+    "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "visto_primero": "2026-12-04T20:47:24Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
     "fin_visto": null,
-    "slug": "resident-evil-requiem"
-  },
-  {
-    "clave": "steam-1752080",
-    "appid": 1752080,
-    "nombre": "HUNGER",
-    "descuento": 10,
-    "precio_normal": 18.95,
-    "precio": 17.05,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:40Z",
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-04T07:53:35Z",
-    "fin_visto": null,
-    "slug": "hunger"
+    "slug": "dirt-town"
   },
   {
     "clave": "steam-1174180",
@@ -52,9 +34,28 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
+  },
+  {
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
+    "fin_visto": null,
+    "slug": "resident-evil-requiem"
   },
   {
     "clave": "steam-3240220",
@@ -71,28 +72,28 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
   },
   {
-    "clave": "steam-3357650",
-    "appid": 3357650,
-    "nombre": "PRAGMATA",
-    "descuento": 34,
-    "precio_normal": 45.0,
-    "precio": 29.7,
+    "clave": "steam-1752080",
+    "appid": 1752080,
+    "nombre": "HUNGER",
+    "descuento": 10,
+    "precio_normal": 18.95,
+    "precio": 17.05,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-17T18:00:00Z",
+    "termina": "2026-12-17T18:00:40Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
     "fin_visto": null,
-    "slug": "pragmata"
+    "slug": "hunger"
   },
   {
     "clave": "steam-1091500",
@@ -110,28 +111,47 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
   },
   {
-    "clave": "steam-2870790",
-    "appid": 2870790,
-    "nombre": "Dumpster Gang",
-    "descuento": 15,
-    "precio_normal": 6.49,
-    "precio": 5.51,
+    "clave": "steam-3357650",
+    "appid": 3357650,
+    "nombre": "PRAGMATA",
+    "descuento": 34,
+    "precio_normal": 45.0,
+    "precio": 29.7,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-17T18:00:36Z",
+    "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
     "fin_visto": null,
-    "slug": "dumpster-gang"
+    "slug": "pragmata"
+  },
+  {
+    "clave": "steam-546560",
+    "appid": 546560,
+    "nombre": "Half-Life: Alyx",
+    "descuento": 75,
+    "precio_normal": 30.99,
+    "precio": 7.75,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-09T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T20:47:24Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
+    "fin_visto": null,
+    "slug": "half-life-alyx"
   },
   {
     "clave": "steam-3768760",
@@ -148,9 +168,47 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
     "fin_visto": null,
     "slug": "007-first-light"
+  },
+  {
+    "clave": "steam-2870790",
+    "appid": 2870790,
+    "nombre": "Dumpster Gang",
+    "descuento": 15,
+    "precio_normal": 6.49,
+    "precio": 5.51,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:36Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
+    "fin_visto": null,
+    "slug": "dumpster-gang"
+  },
+  {
+    "clave": "steam-4504970",
+    "appid": 4504970,
+    "nombre": "AetherCycle",
+    "descuento": 20,
+    "precio_normal": 8.09,
+    "precio": 6.47,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4504970/19f9d20d529582ed0fd4a02fff8d879e609754ce/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-18T18:00:29Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T20:47:24Z",
+    "visto_ultimo": "2026-12-04T20:47:24Z",
+    "fin_visto": null,
+    "slug": "aethercycle"
   },
   {
     "clave": "steam-2001120",
@@ -165,11 +223,11 @@
       "Windows"
     ],
     "termina": "2026-12-07T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-11-24T01:19:48Z",
     "visto_ultimo": "2026-12-04T07:53:35Z",
-    "fin_visto": null,
-    "slug": "split-fiction"
+    "slug": "split-fiction",
+    "fin_visto": "2026-12-04T20:47:24Z"
   },
   {
     "clave": "steam-2638890",
@@ -184,11 +242,11 @@
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-04T07:53:35Z",
     "visto_ultimo": "2026-12-04T07:53:35Z",
-    "fin_visto": null,
-    "slug": "onimusha-way-of-the-sword"
+    "slug": "onimusha-way-of-the-sword",
+    "fin_visto": "2026-12-04T20:47:24Z"
   },
   {
     "clave": "steam-2272360",
