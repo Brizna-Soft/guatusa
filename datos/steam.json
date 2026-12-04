@@ -495,6 +495,37 @@
       "edad": 0,
       "leido": "2026-11-04T19:03:24Z"
     },
+    "1752080": {
+      "appid": 1752080,
+      "nombre": "HUNGER",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Rol",
+        "Acceso anticipado"
+      ],
+      "desarrollo": [
+        "GOOD FUN CORP"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": false,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Por confirmar",
+        "Procesador: Por confirmar",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: Por confirmar",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 40 GB de espacio disponible",
+        "Notas adicionales: 1080p Low @ 30fps. Requires DX12"
+      ],
+      "edad": 0,
+      "leido": "2026-12-04T07:53:45Z"
+    },
     "1771300": {
       "appid": 1771300,
       "nombre": "Kingdom Come: Deliverance II",
@@ -1584,6 +1615,37 @@
       "edad": 0,
       "leido": "2026-11-10T13:10:12Z"
     },
+    "2638890": {
+      "appid": 2638890,
+      "nombre": "Onimusha: Way of the Sword",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Rol"
+      ],
+      "desarrollo": [
+        "CAPCOM Co., Ltd."
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": true,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 11",
+        "Procesador: Intel Core i5-8400 / AMD Ryzen 3 3100",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: GeForce GTX 1660(6GB) / Radeon RX 5500 XT(8GB)",
+        "DirectX: Versión 12",
+        "Almacenamiento: 50 GB de espacio disponible"
+      ],
+      "edad": 17,
+      "leido": "2026-12-04T07:53:47Z"
+    },
     "266410": {
       "appid": 266410,
       "nombre": "iRacing",
@@ -1800,6 +1862,67 @@
       ],
       "edad": 0,
       "leido": "2026-11-13T07:24:48Z"
+    },
+    "2870790": {
+      "appid": 2870790,
+      "nombre": "Dumpster Gang",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Casual",
+        "Indie",
+        "Simuladores"
+      ],
+      "desarrollo": [
+        "Coyote House Games"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "Procesador: Intel Core i5-4670K (4 * 3400) AMD FX-8350 (4 * 4000)",
+        "Memoria: 8192 MB de RAM",
+        "Gráficos: GeForce GTX 1050 (2048 MB) Radeon RX 550 (4096 MB)",
+        "DirectX: Versión 12"
+      ],
+      "edad": 0,
+      "leido": "2026-12-04T07:53:46Z"
+    },
+    "2885870": {
+      "appid": 2885870,
+      "nombre": "Strange Antiquities",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie",
+        "Simuladores"
+      ],
+      "desarrollo": [
+        "Bad Viking"
+      ],
+      "anio": 2025,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows 10 or above",
+        "Procesador: Quad core processor",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: DX11 compatible",
+        "DirectX: Versión 11",
+        "Almacenamiento: 3 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-04T07:53:43Z"
     },
     "2909400": {
       "appid": 2909400,
@@ -2174,6 +2297,38 @@
       "edad": 0,
       "leido": "2026-11-16T08:53:35Z"
     },
+    "3357650": {
+      "appid": 3357650,
+      "nombre": "PRAGMATA",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura"
+      ],
+      "desarrollo": [
+        "CAPCOM Co., Ltd."
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": true,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 11 (64 bit)",
+        "Procesador: Intel Core i5-8500 / AMD Ryzen 5 3500",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 1660 6GB / Radeon RX 5500 XT 8GB",
+        "DirectX: Versión 12",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 40 GB de espacio disponible",
+        "Notas adicionales: Rendimiento estimado en modo \"Rendimiento\": 1080p/45 fps. La tasa de fotogramas puede disminuir en escenas de gráficos intensos. Se recomienda usar SSD."
+      ],
+      "edad": 0,
+      "leido": "2026-12-04T07:53:46Z"
+    },
     "339850": {
       "appid": 339850,
       "nombre": "Overclocked: A History of Violence",
@@ -2524,7 +2679,7 @@
         "Notas adicionales: Supports 1080p gameplay (using upscaling, native resolution of 640p)/30fps. Note: Frame rate may drop when the processing load is high. An SSD is required."
       ],
       "edad": 17,
-      "leido": "2026-11-01T21:45:24Z"
+      "leido": "2026-12-04T07:53:45Z"
     },
     "3768760": {
       "appid": 3768760,
@@ -3233,7 +3388,7 @@
         "Notas adicionales: SSD Recommended"
       ],
       "edad": 0,
-      "leido": "2026-11-01T21:45:17Z"
+      "leido": "2026-12-04T07:53:44Z"
     },
     "5160800": {
       "appid": 5160800,
@@ -3673,7 +3828,7 @@
     },
     "mafiahotel": {
       "appid": 5090990,
-      "leido": "2026-11-01T21:45:08Z"
+      "leido": "2026-12-04T07:53:35Z"
     },
     "markofthedeep": {
       "appid": 1933370,
@@ -3690,6 +3845,10 @@
     "sorrywereclosed": {
       "appid": 1796580,
       "leido": "2026-11-01T21:45:08Z"
+    },
+    "strangeantiquities": {
+      "appid": 2885870,
+      "leido": "2026-12-04T07:53:35Z"
     },
     "verticaldropheroeshdsteam": {
       "appid": 0,

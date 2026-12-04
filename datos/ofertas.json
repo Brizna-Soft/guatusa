@@ -1,41 +1,41 @@
 [
   {
-    "clave": "steam-2272360",
-    "appid": 2272360,
-    "nombre": "Warhammer 40,000: Dawn of War IV",
-    "descuento": 10,
-    "precio_normal": 44.99,
-    "precio": 40.49,
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-03T16:00:00Z",
+    "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-01T01:57:39Z",
-    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
     "fin_visto": null,
-    "slug": "warhammer-40-000-dawn-of-war-iv"
+    "slug": "resident-evil-requiem"
   },
   {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
+    "clave": "steam-1752080",
+    "appid": 1752080,
+    "nombre": "HUNGER",
+    "descuento": 10,
+    "precio_normal": 18.95,
+    "precio": 17.05,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-03T18:00:00Z",
+    "termina": "2026-12-17T18:00:40Z",
     "vigente": true,
-    "visto_primero": "2026-11-20T01:15:23Z",
-    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
     "fin_visto": null,
-    "slug": "it-takes-two"
+    "slug": "hunger"
   },
   {
     "clave": "steam-1174180",
@@ -52,9 +52,47 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 56,
+    "precio_normal": 44.99,
+    "precio": 19.79,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-3357650",
+    "appid": 3357650,
+    "nombre": "PRAGMATA",
+    "descuento": 34,
+    "precio_normal": 45.0,
+    "precio": 29.7,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "fin_visto": null,
+    "slug": "pragmata"
   },
   {
     "clave": "steam-1091500",
@@ -72,28 +110,28 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
   },
   {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 56,
-    "precio_normal": 44.99,
-    "precio": 19.79,
+    "clave": "steam-2870790",
+    "appid": 2870790,
+    "nombre": "Dumpster Gang",
+    "descuento": 15,
+    "precio_normal": 6.49,
+    "precio": 5.51,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-07T18:00:00Z",
+    "termina": "2026-12-17T18:00:36Z",
     "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
     "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
+    "slug": "dumpster-gang"
   },
   {
     "clave": "steam-3768760",
@@ -110,9 +148,85 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
     "fin_visto": null,
     "slug": "007-first-light"
+  },
+  {
+    "clave": "steam-2001120",
+    "appid": 2001120,
+    "nombre": "Split Fiction",
+    "descuento": 40,
+    "precio_normal": 49.99,
+    "precio": 29.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "fin_visto": null,
+    "slug": "split-fiction"
+  },
+  {
+    "clave": "steam-2638890",
+    "appid": 2638890,
+    "nombre": "Onimusha: Way of the Sword",
+    "descuento": 20,
+    "precio_normal": 53.0,
+    "precio": 42.4,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-04T07:53:35Z",
+    "fin_visto": null,
+    "slug": "onimusha-way-of-the-sword"
+  },
+  {
+    "clave": "steam-2272360",
+    "appid": 2272360,
+    "nombre": "Warhammer 40,000: Dawn of War IV",
+    "descuento": 10,
+    "precio_normal": 44.99,
+    "precio": 40.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T16:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-01T01:57:39Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "slug": "warhammer-40-000-dawn-of-war-iv",
+    "fin_visto": "2026-12-04T07:53:35Z"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-03T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-20T01:15:23Z",
+    "visto_ultimo": "2026-12-03T07:11:59Z",
+    "slug": "it-takes-two",
+    "fin_visto": "2026-12-04T07:53:35Z"
   },
   {
     "clave": "steam-2483190",
@@ -127,11 +241,11 @@
       "Windows"
     ],
     "termina": "2026-12-03T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-03T07:11:59Z",
     "visto_ultimo": "2026-12-03T07:11:59Z",
-    "fin_visto": null,
-    "slug": "forza-horizon-6"
+    "slug": "forza-horizon-6",
+    "fin_visto": "2026-12-04T07:53:35Z"
   },
   {
     "clave": "steam-2947440",
@@ -146,11 +260,11 @@
       "Windows"
     ],
     "termina": "2026-12-09T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-11-26T01:26:12Z",
     "visto_ultimo": "2026-12-03T07:11:59Z",
-    "fin_visto": null,
-    "slug": "silent-hill-f"
+    "slug": "silent-hill-f",
+    "fin_visto": "2026-12-04T07:53:35Z"
   },
   {
     "clave": "steam-1808500",
@@ -165,11 +279,11 @@
       "Windows"
     ],
     "termina": "2026-12-03T17:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-03T07:11:59Z",
     "visto_ultimo": "2026-12-03T07:11:59Z",
-    "fin_visto": null,
-    "slug": "arc-raiders"
+    "slug": "arc-raiders",
+    "fin_visto": "2026-12-04T07:53:35Z"
   },
   {
     "clave": "steam-3714450",
@@ -186,11 +300,11 @@
       "Linux"
     ],
     "termina": "2026-12-16T18:00:14Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-03T07:11:59Z",
     "visto_ultimo": "2026-12-03T07:11:59Z",
-    "fin_visto": null,
-    "slug": "barotrauma-home-y-harbor-expansion"
+    "slug": "barotrauma-home-y-harbor-expansion",
+    "fin_visto": "2026-12-04T07:53:35Z"
   },
   {
     "clave": "steam-4080220",
@@ -205,11 +319,11 @@
       "Windows"
     ],
     "termina": "2026-12-03T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-03T07:11:59Z",
     "visto_ultimo": "2026-12-03T07:11:59Z",
-    "fin_visto": null,
-    "slug": "ea-sports-fc-27"
+    "slug": "ea-sports-fc-27",
+    "fin_visto": "2026-12-04T07:53:35Z"
   },
   {
     "clave": "steam-3161310",
@@ -403,44 +517,5 @@
     "visto_ultimo": "2026-11-28T01:27:17Z",
     "slug": "star-wars-galactic-racer",
     "fin_visto": "2026-11-28T15:28:41Z"
-  },
-  {
-    "clave": "steam-2001120",
-    "appid": 2001120,
-    "nombre": "Split Fiction",
-    "descuento": 40,
-    "precio_normal": 49.99,
-    "precio": 29.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-11-26T13:29:40Z",
-    "slug": "split-fiction",
-    "fin_visto": "2026-11-26T19:08:01Z"
-  },
-  {
-    "clave": "steam-5527800",
-    "appid": 5527800,
-    "nombre": "No Asteroids",
-    "descuento": 20,
-    "precio_normal": 4.59,
-    "precio": 3.67,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-12-08T18:00:24Z",
-    "vigente": false,
-    "visto_primero": "2026-11-25T01:25:36Z",
-    "visto_ultimo": "2026-11-26T01:26:12Z",
-    "slug": "no-asteroids",
-    "fin_visto": "2026-11-26T07:30:01Z"
   }
 ]
