@@ -16,7 +16,7 @@
     "orden": 1,
     "vigente": true,
     "visto_primero": "2026-12-02T02:20:07Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "lucidity-demo"
   },
@@ -34,7 +34,7 @@
     "orden": 2,
     "vigente": true,
     "visto_primero": "2026-12-02T02:20:07Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "prism-planet"
   },
@@ -55,7 +55,7 @@
     "orden": 3,
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "gravekeepers-assistant-demo"
   },
@@ -75,7 +75,7 @@
     "orden": 4,
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "the-dark-queen-of-mortholme"
   },
@@ -93,7 +93,7 @@
     "orden": 5,
     "vigente": true,
     "visto_primero": "2026-12-02T02:20:07Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "the-wormchelor-a-dating-show-for-worms"
   },
@@ -113,27 +113,9 @@
     "orden": 6,
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "raccoon-girl-becca"
-  },
-  {
-    "clave": "itch-oliver-kuso-itch-io-every-last-grain",
-    "nombre": "Every Last Grain",
-    "autor": "oliver-kuso",
-    "url": "https://oliver-kuso.itch.io/every-last-grain",
-    "imagen": "https://img.itch.zone/aW1nLzMyNDk0MDQxLnBuZw==/315x250%23c/BDDEo7.png",
-    "genero": "Simulación",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2026-11-18T17:52:21Z",
-    "orden": 7,
-    "vigente": true,
-    "visto_primero": "2026-12-03T07:11:59Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "every-last-grain"
   },
   {
     "clave": "itch-jackmcnamee-itch-io-lacuna",
@@ -147,12 +129,30 @@
       "macOS"
     ],
     "creado": "2021-10-03T05:01:07Z",
-    "orden": 8,
+    "orden": 7,
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "the-thief-the-witch-the-toad-and-the-mushroom"
+  },
+  {
+    "clave": "itch-oliver-kuso-itch-io-every-last-grain",
+    "nombre": "Every Last Grain",
+    "autor": "oliver-kuso",
+    "url": "https://oliver-kuso.itch.io/every-last-grain",
+    "imagen": "https://img.itch.zone/aW1nLzMyNDk0MDQxLnBuZw==/315x250%23c/BDDEo7.png",
+    "genero": "Simulación",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2026-11-18T17:52:21Z",
+    "orden": 8,
+    "vigente": true,
+    "visto_primero": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "every-last-grain"
   },
   {
     "clave": "itch-escapebox-itch-io-not-my-dad",
@@ -168,25 +168,9 @@
     "orden": 9,
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "not-my-dad-demo"
-  },
-  {
-    "clave": "itch-azeluth-itch-io-magic-unfolding",
-    "nombre": "Magic Unfolding",
-    "autor": "azeluth",
-    "url": "https://azeluth.itch.io/magic-unfolding",
-    "imagen": "https://img.itch.zone/aW1nLzE0NTkxNzY5LnBuZw==/315x250%23c/lW%2BAmc.png",
-    "genero": "Aventura",
-    "plataformas": [],
-    "creado": "2021-12-09T17:22:40Z",
-    "orden": 10,
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "magic-unfolding"
   },
   {
     "clave": "itch-ravenous-den-itch-io-toss-office",
@@ -199,30 +183,46 @@
       "Navegador"
     ],
     "creado": "2026-08-20T01:46:46Z",
-    "orden": 11,
+    "orden": 10,
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "toss-office"
   },
   {
-    "clave": "itch-coolom-games-itch-io-dating-killmulator-2",
-    "nombre": "Dating Killmulator 2",
-    "autor": "coolom-games",
-    "url": "https://coolom-games.itch.io/dating-killmulator-2",
-    "imagen": "https://img.itch.zone/aW1nLzI2NDU3OTc4LnBuZw==/315x250%23c/RxH%2BKG.png",
+    "clave": "itch-crystalgameworks-itch-io-harlequinade",
+    "nombre": "Harlequinade [Demo]",
+    "autor": "crystalgameworks",
+    "url": "https://crystalgameworks.itch.io/harlequinade",
+    "imagen": "https://img.itch.zone/aW1nLzMxNDkwOTMxLmpwZw==/315x250%23c/sdAsE6.jpg",
     "genero": "Novela visual",
     "plataformas": [
       "Navegador"
     ],
-    "creado": "2026-02-15T11:55:18Z",
+    "creado": "2026-06-19T17:34:39Z",
+    "orden": 11,
+    "vigente": true,
+    "visto_primero": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "harlequinade-demo"
+  },
+  {
+    "clave": "itch-azeluth-itch-io-magic-unfolding",
+    "nombre": "Magic Unfolding",
+    "autor": "azeluth",
+    "url": "https://azeluth.itch.io/magic-unfolding",
+    "imagen": "https://img.itch.zone/aW1nLzE0NTkxNzY5LnBuZw==/315x250%23c/lW%2BAmc.png",
+    "genero": "Aventura",
+    "plataformas": [],
+    "creado": "2021-12-09T17:22:40Z",
     "orden": 12,
     "vigente": true,
-    "visto_primero": "2026-12-01T01:57:39Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "dating-killmulator-2"
+    "slug": "magic-unfolding"
   },
   {
     "clave": "itch-gpe-sb3-itch-io-take-care-of-smc-remastered",
@@ -238,9 +238,27 @@
     "orden": 13,
     "vigente": true,
     "visto_primero": "2026-12-03T07:11:59Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "take-care-of-smc-remastered"
+  },
+  {
+    "clave": "itch-coolom-games-itch-io-dating-killmulator-2",
+    "nombre": "Dating Killmulator 2",
+    "autor": "coolom-games",
+    "url": "https://coolom-games.itch.io/dating-killmulator-2",
+    "imagen": "https://img.itch.zone/aW1nLzI2NDU3OTc4LnBuZw==/315x250%23c/RxH%2BKG.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2026-02-15T11:55:18Z",
+    "orden": 14,
+    "vigente": true,
+    "visto_primero": "2026-12-01T01:57:39Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "dating-killmulator-2"
   },
   {
     "clave": "itch-red-sauce-itch-io-mushrooming",
@@ -253,10 +271,10 @@
       "Navegador"
     ],
     "creado": "2025-11-23T00:19:32Z",
-    "orden": 14,
+    "orden": 15,
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "mushrooming"
   },
@@ -271,10 +289,10 @@
       "Navegador"
     ],
     "creado": "2026-11-29T21:04:52Z",
-    "orden": 15,
+    "orden": 16,
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "stabs"
   },
@@ -289,30 +307,12 @@
       "Windows"
     ],
     "creado": "2026-10-16T12:59:18Z",
-    "orden": 16,
-    "vigente": true,
-    "visto_primero": "2026-12-03T07:11:59Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "horsefield"
-  },
-  {
-    "clave": "itch-thefoxknocks-itch-io-nomad-idle-2",
-    "nombre": "Nomad Idle 2",
-    "autor": "thefoxknocks",
-    "url": "https://thefoxknocks.itch.io/nomad-idle-2",
-    "imagen": "https://img.itch.zone/aW1nLzMyMTk2NzMyLnBuZw==/315x250%23c/%2FEYwMv.png",
-    "genero": "Acción",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2025-11-09T22:13:20Z",
     "orden": 17,
     "vigente": true,
     "visto_primero": "2026-12-03T07:11:59Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "nomad-idle-2"
+    "slug": "horsefield"
   },
   {
     "clave": "itch-mrdrnose-itch-io-votv",
@@ -328,27 +328,27 @@
     "orden": 18,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "voices-of-the-void-alpha"
   },
   {
-    "clave": "itch-strimps-kitchen-itch-io-kirby-soft-and-wet",
-    "nombre": "Kirby ~ Soft & Wet",
-    "autor": "strimps-kitchen",
-    "url": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
-    "imagen": "https://img.itch.zone/aW1nLzIyOTk0MTA2LnBuZw==/315x250%23c/vgviLq.png",
-    "genero": "Simulación",
+    "clave": "itch-garula-itch-io-the-freak-circus",
+    "nombre": "The Freak Circus",
+    "autor": "garula",
+    "url": "https://garula.itch.io/the-freak-circus",
+    "imagen": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
+    "genero": "Novela visual",
     "plataformas": [
       "Navegador"
     ],
-    "creado": "2025-08-11T06:50:45Z",
+    "creado": "2025-06-10T02:36:13Z",
     "orden": 19,
     "vigente": true,
-    "visto_primero": "2026-12-01T01:57:39Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "kirby-soft-y-wet"
+    "slug": "the-freak-circus"
   },
   {
     "clave": "itch-jennyvipham-itch-io-error143",
@@ -367,27 +367,9 @@
     "orden": 20,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "error143"
-  },
-  {
-    "clave": "itch-crystalgameworks-itch-io-harlequinade",
-    "nombre": "Harlequinade [Demo]",
-    "autor": "crystalgameworks",
-    "url": "https://crystalgameworks.itch.io/harlequinade",
-    "imagen": "https://img.itch.zone/aW1nLzMxNDkwOTMxLmpwZw==/315x250%23c/sdAsE6.jpg",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2026-06-19T17:34:39Z",
-    "orden": 21,
-    "vigente": true,
-    "visto_primero": "2026-12-05T07:41:18Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "harlequinade-demo"
   },
   {
     "clave": "itch-cutiesai-itch-io-14dayswithyou",
@@ -402,30 +384,30 @@
       "Linux"
     ],
     "creado": "2022-04-20T22:15:59Z",
-    "orden": 22,
+    "orden": 21,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "14-days-with-you-demo"
   },
   {
-    "clave": "itch-thordstudios-itch-io-world-driving",
-    "nombre": "World Driving",
-    "autor": "thordstudios",
-    "url": "https://thordstudios.itch.io/world-driving",
-    "imagen": "https://img.itch.zone/aW1nLzMyMjk1Njg4LmdpZg==/original/%2FGOhye.gif",
-    "genero": "Simulación",
+    "clave": "itch-thefoxknocks-itch-io-nomad-idle-2",
+    "nombre": "Nomad Idle 2",
+    "autor": "thefoxknocks",
+    "url": "https://thefoxknocks.itch.io/nomad-idle-2",
+    "imagen": "https://img.itch.zone/aW1nLzMyMTk2NzMyLnBuZw==/315x250%23c/%2FEYwMv.png",
+    "genero": "Acción",
     "plataformas": [
       "Navegador"
     ],
-    "creado": "2026-10-30T15:29:22Z",
-    "orden": 23,
+    "creado": "2025-11-09T22:13:20Z",
+    "orden": 22,
     "vigente": true,
     "visto_primero": "2026-12-03T07:11:59Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "world-driving"
+    "slug": "nomad-idle-2"
   },
   {
     "clave": "itch-soffis-mbm-itch-io-to-eat-a-god",
@@ -440,30 +422,51 @@
       "Linux"
     ],
     "creado": "2024-06-27T21:35:09Z",
-    "orden": 24,
+    "orden": 23,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "to-eat-a-god"
   },
   {
-    "clave": "itch-noelcody-itch-io-petal-quest",
-    "nombre": "Petal Quest",
-    "autor": "noelcody",
-    "url": "https://noelcody.itch.io/petal-quest",
-    "imagen": "https://img.itch.zone/aW1nLzE5MzAwNTExLmdpZg==/original/Ph0XFZ.gif",
-    "genero": "Aventura",
+    "clave": "itch-strimps-kitchen-itch-io-kirby-soft-and-wet",
+    "nombre": "Kirby ~ Soft & Wet",
+    "autor": "strimps-kitchen",
+    "url": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
+    "imagen": "https://img.itch.zone/aW1nLzIyOTk0MTA2LnBuZw==/315x250%23c/vgviLq.png",
+    "genero": "Simulación",
     "plataformas": [
       "Navegador"
     ],
-    "creado": "2025-01-07T03:43:04Z",
+    "creado": "2025-08-11T06:50:45Z",
+    "orden": 24,
+    "vigente": true,
+    "visto_primero": "2026-12-01T01:57:39Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "kirby-soft-y-wet"
+  },
+  {
+    "clave": "itch-hahadit-itch-io-creepydates",
+    "nombre": "CreepyDates",
+    "autor": "hahadit",
+    "url": "https://hahadit.itch.io/creepydates",
+    "imagen": "https://img.itch.zone/aW1nLzI2Mzk3ODg5LnBuZw==/315x250%23c/jUvPeh.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android"
+    ],
+    "creado": "2025-07-26T18:09:04Z",
     "orden": 25,
     "vigente": true,
-    "visto_primero": "2026-12-03T07:11:59Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "petal-quest"
+    "slug": "creepydates"
   },
   {
     "clave": "itch-twoandahalfstudios-itch-io-a-date-with-death",
@@ -481,27 +484,45 @@
     "orden": 26,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "a-date-with-death"
   },
   {
-    "clave": "itch-garula-itch-io-the-freak-circus",
-    "nombre": "The Freak Circus",
-    "autor": "garula",
-    "url": "https://garula.itch.io/the-freak-circus",
-    "imagen": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
-    "genero": "Novela visual",
+    "clave": "itch-noelcody-itch-io-petal-quest",
+    "nombre": "Petal Quest",
+    "autor": "noelcody",
+    "url": "https://noelcody.itch.io/petal-quest",
+    "imagen": "https://img.itch.zone/aW1nLzE5MzAwNTExLmdpZg==/original/Ph0XFZ.gif",
+    "genero": "Aventura",
     "plataformas": [
       "Navegador"
     ],
-    "creado": "2025-06-10T02:36:13Z",
+    "creado": "2025-01-07T03:43:04Z",
     "orden": 27,
     "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "the-freak-circus"
+    "slug": "petal-quest"
+  },
+  {
+    "clave": "itch-thordstudios-itch-io-world-driving",
+    "nombre": "World Driving",
+    "autor": "thordstudios",
+    "url": "https://thordstudios.itch.io/world-driving",
+    "imagen": "https://img.itch.zone/aW1nLzMyMjk1Njg4LmdpZg==/original/%2FGOhye.gif",
+    "genero": "Simulación",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2026-10-30T15:29:22Z",
+    "orden": 28,
+    "vigente": true,
+    "visto_primero": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "world-driving"
   },
   {
     "clave": "itch-im-auguste-itch-io-pabili-po",
@@ -514,10 +535,10 @@
       "Navegador"
     ],
     "creado": "2026-10-02T17:15:14Z",
-    "orden": 28,
+    "orden": 29,
     "vigente": true,
     "visto_primero": "2026-12-03T07:11:59Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "pabili-po"
   },
@@ -535,74 +556,12 @@
       "Android"
     ],
     "creado": "2025-02-08T20:43:59Z",
-    "orden": 29,
-    "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "big-bad-dogs"
-  },
-  {
-    "clave": "itch-hahadit-itch-io-creepydates",
-    "nombre": "CreepyDates",
-    "autor": "hahadit",
-    "url": "https://hahadit.itch.io/creepydates",
-    "imagen": "https://img.itch.zone/aW1nLzI2Mzk3ODg5LnBuZw==/315x250%23c/jUvPeh.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux",
-      "Android"
-    ],
-    "creado": "2025-07-26T18:09:04Z",
     "orden": 30,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "creepydates"
-  },
-  {
-    "clave": "itch-thepipiw-itch-io-kingdom-of-marionettes",
-    "nombre": "Kingdom Of Marionettes (DEMO)",
-    "autor": "thepipiw",
-    "url": "https://thepipiw.itch.io/kingdom-of-marionettes",
-    "imagen": "https://img.itch.zone/aW1nLzI1NDA1NTM0LnBuZw==/315x250%23c/yuLYQI.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux",
-      "Android"
-    ],
-    "creado": "2026-02-04T16:10:31Z",
-    "orden": 31,
-    "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "kingdom-of-marionettes-demo"
-  },
-  {
-    "clave": "itch-llonelly-itch-io-jackknife",
-    "nombre": "JACKKNIFE",
-    "autor": "llonelly",
-    "url": "https://llonelly.itch.io/jackknife",
-    "imagen": "https://img.itch.zone/aW1nLzIzNTY3MTI4LnBuZw==/315x250%23c/yUIh1J.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "creado": "2025-10-12T03:56:55Z",
-    "orden": 32,
-    "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "jackknife"
+    "slug": "big-bad-dogs"
   },
   {
     "clave": "itch-comfortkuma-itch-io-knee-deep",
@@ -618,12 +577,92 @@
       "Android"
     ],
     "creado": "2025-03-02T16:16:32Z",
+    "orden": 31,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "knee-deep-demo"
+  },
+  {
+    "clave": "itch-thepipiw-itch-io-kingdom-of-marionettes",
+    "nombre": "Kingdom Of Marionettes (DEMO)",
+    "autor": "thepipiw",
+    "url": "https://thepipiw.itch.io/kingdom-of-marionettes",
+    "imagen": "https://img.itch.zone/aW1nLzI1NDA1NTM0LnBuZw==/315x250%23c/yuLYQI.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android"
+    ],
+    "creado": "2026-02-04T16:10:31Z",
+    "orden": 32,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "kingdom-of-marionettes-demo"
+  },
+  {
+    "clave": "itch-anuke-itch-io-mindustry",
+    "nombre": "Mindustry",
+    "autor": "anuke",
+    "url": "https://anuke.itch.io/mindustry",
+    "imagen": "https://img.itch.zone/aW1nLzI2NjkyMjUxLnBuZw==/315x250%23c/ojkigl.png",
+    "genero": "Estrategia",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android"
+    ],
+    "creado": "2017-04-30T21:40:43Z",
     "orden": 33,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "knee-deep-demo"
+    "slug": "mindustry-2"
+  },
+  {
+    "clave": "itch-llonelly-itch-io-jackknife",
+    "nombre": "JACKKNIFE",
+    "autor": "llonelly",
+    "url": "https://llonelly.itch.io/jackknife",
+    "imagen": "https://img.itch.zone/aW1nLzIzNTY3MTI4LnBuZw==/315x250%23c/yUIh1J.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "creado": "2025-10-12T03:56:55Z",
+    "orden": 34,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "jackknife"
+  },
+  {
+    "clave": "itch-gdogames-itch-io-grovebound",
+    "nombre": "GroveBound",
+    "autor": "gdogames",
+    "url": "https://gdogames.itch.io/grovebound",
+    "imagen": "https://img.itch.zone/aW1nLzI2MzMzNjcxLnBuZw==/315x250%23c/2JZDs2.png",
+    "genero": "Aventura",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2026-01-15T21:31:06Z",
+    "orden": 35,
+    "vigente": true,
+    "visto_primero": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "grovebound"
   },
   {
     "clave": "itch-tuyoki-itch-io-escaped-chasm",
@@ -637,12 +676,32 @@
       "macOS"
     ],
     "creado": "2019-02-27T00:59:01Z",
-    "orden": 34,
+    "orden": 36,
     "vigente": true,
     "visto_primero": "2026-11-23T01:22:31Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "escaped-chasm"
+  },
+  {
+    "clave": "itch-sourmiiiilk-itch-io-online-obsession",
+    "nombre": "Online Obsession",
+    "autor": "sourmiiiilk",
+    "url": "https://sourmiiiilk.itch.io/online-obsession",
+    "imagen": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "creado": "2023-09-21T20:38:47Z",
+    "orden": 37,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "online-obsession"
   },
   {
     "clave": "itch-gbpatch-itch-io-our-life-nf",
@@ -658,50 +717,31 @@
       "Android"
     ],
     "creado": "2021-04-28T19:54:00Z",
-    "orden": 35,
+    "orden": 38,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "our-life-now-y-forever"
   },
   {
-    "clave": "itch-sourmiiiilk-itch-io-online-obsession",
-    "nombre": "Online Obsession",
-    "autor": "sourmiiiilk",
-    "url": "https://sourmiiiilk.itch.io/online-obsession",
-    "imagen": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
+    "clave": "itch-redspringstudio-itch-io-touchstarved",
+    "nombre": "TOUCHSTARVED: A Dark Romance Visual Novel",
+    "autor": "redspringstudio",
+    "url": "https://redspringstudio.itch.io/touchstarved",
+    "imagen": "https://img.itch.zone/aW1nLzExNTk1Nzk5LmpwZw==/315x250%23c/M3tL3R.jpg",
     "genero": "Novela visual",
     "plataformas": [
       "Windows",
-      "macOS",
-      "Linux"
+      "macOS"
     ],
-    "creado": "2023-09-21T20:38:47Z",
-    "orden": 36,
+    "creado": "2023-03-14T17:08:33Z",
+    "orden": 39,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "online-obsession"
-  },
-  {
-    "clave": "itch-gdogames-itch-io-grovebound",
-    "nombre": "GroveBound",
-    "autor": "gdogames",
-    "url": "https://gdogames.itch.io/grovebound",
-    "imagen": "https://img.itch.zone/aW1nLzI2MzMzNjcxLnBuZw==/315x250%23c/2JZDs2.png",
-    "genero": "Aventura",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2026-01-15T21:31:06Z",
-    "orden": 37,
-    "vigente": true,
-    "visto_primero": "2026-12-05T07:41:18Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "grovebound"
+    "slug": "touchstarved-a-dark-romance-visual-novel"
   },
   {
     "clave": "itch-tuyoki-itch-io-dwellers-empty-path",
@@ -715,12 +755,31 @@
       "macOS"
     ],
     "creado": "2020-03-26T02:49:55Z",
-    "orden": 38,
+    "orden": 40,
     "vigente": true,
     "visto_primero": "2026-11-22T07:18:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "dwellers-empty-path"
+  },
+  {
+    "clave": "itch-racheldrawsthis-itch-io-dead-plate",
+    "nombre": "Dead Plate",
+    "autor": "racheldrawsthis",
+    "url": "https://racheldrawsthis.itch.io/dead-plate",
+    "imagen": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
+    "genero": "Rol",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "creado": "2023-10-31T13:39:19Z",
+    "orden": 41,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "dead-plate"
   },
   {
     "clave": "itch-mir-visual-itch-io-looking-for-you",
@@ -734,10 +793,10 @@
       "Android"
     ],
     "creado": "2025-07-22T18:55:04Z",
-    "orden": 39,
+    "orden": 42,
     "vigente": true,
     "visto_primero": "2026-11-02T01:12:16Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "looking-for-you"
   },
@@ -754,33 +813,30 @@
       "Linux"
     ],
     "creado": "2023-02-14T15:19:14Z",
-    "orden": 40,
+    "orden": 43,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "mushroom-oasis"
   },
   {
-    "clave": "itch-anuke-itch-io-mindustry",
-    "nombre": "Mindustry",
-    "autor": "anuke",
-    "url": "https://anuke.itch.io/mindustry",
-    "imagen": "https://img.itch.zone/aW1nLzI2NjkyMjUxLnBuZw==/315x250%23c/ojkigl.png",
-    "genero": "Estrategia",
+    "clave": "itch-echo0bat-itch-io-hiwhi",
+    "nombre": "Home Is Where He Is (DAY 2 AVAILABLE)",
+    "autor": "echo0bat",
+    "url": "https://echo0bat.itch.io/hiwhi",
+    "imagen": "https://img.itch.zone/aW1nLzI3NjgyOTk5LnBuZw==/315x250%23c/cTFOK%2B.png",
+    "genero": "Novela visual",
     "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux",
-      "Android"
+      "Navegador"
     ],
-    "creado": "2017-04-30T21:40:43Z",
-    "orden": 41,
+    "creado": "2026-03-27T01:38:22Z",
+    "orden": 44,
     "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-11-10T19:00:21Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "mindustry-2"
+    "slug": "home-is-where-he-is-day-2-available"
   },
   {
     "clave": "itch-mcryxstudios-itch-io-insomnia-jeff-the-killer",
@@ -793,12 +849,30 @@
       "Navegador"
     ],
     "creado": "2026-08-14T02:47:16Z",
-    "orden": 42,
+    "orden": 45,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "insomnia"
+  },
+  {
+    "clave": "itch-ninja-muffin24-itch-io-funkin",
+    "nombre": "Friday Night Funkin'",
+    "autor": "ninja-muffin24",
+    "url": "https://ninja-muffin24.itch.io/funkin",
+    "imagen": "https://img.itch.zone/aW1nLzQ1MjMxODcuZ2lm/original/5%2BUV5L.gif",
+    "genero": "Ritmo",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2020-10-18T21:36:01Z",
+    "orden": 46,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "friday-night-funkin"
   },
   {
     "clave": "itch-gbpatch-itch-io-our-life",
@@ -814,49 +888,12 @@
       "Android"
     ],
     "creado": "2019-06-07T23:47:57Z",
-    "orden": 43,
+    "orden": 47,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "our-life-beginnings-y-always"
-  },
-  {
-    "clave": "itch-redspringstudio-itch-io-touchstarved",
-    "nombre": "TOUCHSTARVED: A Dark Romance Visual Novel",
-    "autor": "redspringstudio",
-    "url": "https://redspringstudio.itch.io/touchstarved",
-    "imagen": "https://img.itch.zone/aW1nLzExNTk1Nzk5LmpwZw==/315x250%23c/M3tL3R.jpg",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "creado": "2023-03-14T17:08:33Z",
-    "orden": 44,
-    "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "touchstarved-a-dark-romance-visual-novel"
-  },
-  {
-    "clave": "itch-coolom-games-itch-io-datingkillmulator",
-    "nombre": "Dating Killmulator",
-    "autor": "coolom-games",
-    "url": "https://coolom-games.itch.io/datingkillmulator",
-    "imagen": "https://img.itch.zone/aW1nLzI2NDU3OTc1LnBuZw==/315x250%23c/UYEikE.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2023-05-28T20:42:57Z",
-    "orden": 45,
-    "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "dating-killmulator"
   },
   {
     "clave": "itch-livingslime-itch-io-prescriptionlove",
@@ -871,12 +908,66 @@
       "Linux"
     ],
     "creado": "2024-09-29T09:00:33Z",
-    "orden": 46,
+    "orden": 48,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "prescription-love"
+  },
+  {
+    "clave": "itch-moonbit-itch-io-suzy-says",
+    "nombre": "Suzy Says!",
+    "autor": "moonbit",
+    "url": "https://moonbit.itch.io/suzy-says",
+    "imagen": "https://img.itch.zone/aW1nLzMxOTQ4NDA2LmdpZg==/original/CO9l5G.gif",
+    "genero": "Supervivencia",
+    "plataformas": [
+      "Windows"
+    ],
+    "creado": "2026-11-06T16:46:37Z",
+    "orden": 49,
+    "vigente": true,
+    "visto_primero": "2026-11-11T07:22:42Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "suzy-says"
+  },
+  {
+    "clave": "itch-meant-to-bee-studios-itch-io-olympians",
+    "nombre": "Olympians",
+    "autor": "meant-to-bee-studios",
+    "url": "https://meant-to-bee-studios.itch.io/olympians",
+    "imagen": "https://img.itch.zone/aW1nLzMzMjk1OTk0LnBuZw==/315x250%23c/APBnvZ.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2026-07-27T22:48:47Z",
+    "orden": 50,
+    "vigente": true,
+    "visto_primero": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "olympians"
+  },
+  {
+    "clave": "itch-coolom-games-itch-io-datingkillmulator",
+    "nombre": "Dating Killmulator",
+    "autor": "coolom-games",
+    "url": "https://coolom-games.itch.io/datingkillmulator",
+    "imagen": "https://img.itch.zone/aW1nLzI2NDU3OTc1LnBuZw==/315x250%23c/UYEikE.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2023-05-28T20:42:57Z",
+    "orden": 51,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "dating-killmulator"
   },
   {
     "clave": "itch-hakita-itch-io-ultrakill-prelude",
@@ -890,64 +981,33 @@
       "Linux"
     ],
     "creado": "2019-08-30T18:50:41Z",
-    "orden": 47,
+    "orden": 52,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "ultrakill-prelude"
   },
   {
-    "clave": "itch-echo0bat-itch-io-hiwhi",
-    "nombre": "Home Is Where He Is (DAY 2 AVAILABLE)",
-    "autor": "echo0bat",
-    "url": "https://echo0bat.itch.io/hiwhi",
-    "imagen": "https://img.itch.zone/aW1nLzI3NjgyOTk5LnBuZw==/315x250%23c/cTFOK%2B.png",
+    "clave": "itch-akilargie-itch-io-my-fiance-is-a-fiend",
+    "nombre": "My Fiancé is a Fiend [DEMO]",
+    "autor": "akilargie",
+    "url": "https://akilargie.itch.io/my-fiance-is-a-fiend",
+    "imagen": "https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png",
     "genero": "Novela visual",
     "plataformas": [
-      "Navegador"
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android"
     ],
-    "creado": "2026-03-27T01:38:22Z",
-    "orden": 48,
+    "creado": "2026-06-28T12:38:32Z",
+    "orden": 53,
     "vigente": true,
-    "visto_primero": "2026-11-10T19:00:21Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "home-is-where-he-is-day-2-available"
-  },
-  {
-    "clave": "itch-meant-to-bee-studios-itch-io-olympians",
-    "nombre": "Olympians",
-    "autor": "meant-to-bee-studios",
-    "url": "https://meant-to-bee-studios.itch.io/olympians",
-    "imagen": "https://img.itch.zone/aW1nLzMzMjk1OTk0LnBuZw==/315x250%23c/APBnvZ.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2026-07-27T22:48:47Z",
-    "orden": 49,
-    "vigente": true,
-    "visto_primero": "2026-12-05T07:41:18Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "olympians"
-  },
-  {
-    "clave": "itch-lil-blushy-bat-itch-io-regacha",
-    "nombre": "Re:Gacha - Gacha Life Mod",
-    "autor": "lil-blushy-bat",
-    "url": "https://lil-blushy-bat.itch.io/regacha",
-    "imagen": "https://img.itch.zone/aW1nLzMzMTkwODc2LmpwZw==/315x250%23c/73H5cM.jpg",
-    "genero": "Simulación",
-    "plataformas": [],
-    "creado": "2026-12-02T18:04:57Z",
-    "orden": 50,
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "re-gacha-gacha-life-mod"
+    "slug": "my-fiance-is-a-fiend-demo"
   },
   {
     "clave": "itch-comfortkuma-itch-io-heartstop-tour",
@@ -960,12 +1020,46 @@
       "Navegador"
     ],
     "creado": "2025-06-22T13:31:23Z",
-    "orden": 51,
+    "orden": 54,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "heartstop-tour-full-game"
+  },
+  {
+    "clave": "itch-smilingsnailstudios-itch-io-dummy-warfare",
+    "nombre": "DummyWar",
+    "autor": "smilingsnailstudios",
+    "url": "https://smilingsnailstudios.itch.io/dummy-warfare",
+    "imagen": "https://img.itch.zone/aW1nLzMxNTc3ODIzLnBuZw==/315x250%23c/LuGdJ%2B.png",
+    "genero": "Disparos",
+    "plataformas": [],
+    "creado": "2026-10-19T20:03:35Z",
+    "orden": 55,
+    "vigente": true,
+    "visto_primero": "2026-12-01T01:57:39Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "dummywar-2"
+  },
+  {
+    "clave": "itch-sm-pantokrator-itch-io-sinner-maker",
+    "nombre": "Sinner Maker (demo)",
+    "autor": "sm-pantokrator",
+    "url": "https://sm-pantokrator.itch.io/sinner-maker",
+    "imagen": "https://img.itch.zone/aW1nLzI1NTI3NTE2LnBuZw==/315x250%23c/wOAKnw.png",
+    "genero": "",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2026-01-10T23:46:14Z",
+    "orden": 56,
+    "vigente": true,
+    "visto_primero": "2026-11-04T19:03:15Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "sinner-maker-demo"
   },
   {
     "clave": "itch-mookichuu-itch-io-overdose",
@@ -978,68 +1072,106 @@
       "Navegador"
     ],
     "creado": "2026-03-07T00:24:48Z",
-    "orden": 52,
+    "orden": 57,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "overd0se"
   },
   {
-    "clave": "itch-xxgriffinanimatesxx-itch-io-viral-obsession",
-    "nombre": "Viral Obsession (16+)",
-    "autor": "xxgriffinanimatesxx",
-    "url": "https://xxgriffinanimatesxx.itch.io/viral-obsession",
-    "imagen": "https://img.itch.zone/aW1nLzMzMTUwMzc2LnBuZw==/315x250%23c/ZeFSaw.png",
+    "clave": "itch-sfour-s4-itch-io-how-to-date-an-entity",
+    "nombre": "How to Date an Entity (and stay alive)",
+    "autor": "sfour-s4",
+    "url": "https://sfour-s4.itch.io/how-to-date-an-entity",
+    "imagen": "https://img.itch.zone/aW1nLzE5Mzk2MTczLnBuZw==/315x250%23c/sNBALD.png",
     "genero": "Novela visual",
     "plataformas": [
       "Navegador"
     ],
-    "creado": "2026-12-01T22:38:59Z",
-    "orden": 53,
+    "creado": "2024-11-27T17:09:56Z",
+    "orden": 58,
     "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "viral-obsession-16"
+    "slug": "how-to-date-an-entity-and-stay-alive"
   },
   {
-    "clave": "itch-delucat-itch-io-bloody-painter-dating-sim",
-    "nombre": "Bloody Painter Dating Sim",
-    "autor": "delucat",
-    "url": "https://delucat.itch.io/bloody-painter-dating-sim",
-    "imagen": "https://img.itch.zone/aW1nLzE3NjU4MjE1LmpwZw==/315x250%23c/aoX%2BV7.jpg",
+    "clave": "itch-nopanamaman-itch-io-z-a-t-o-i-love-the-world-and-everything-in-it",
+    "nombre": "Z. A. T. O. // I Love the World and Everything In It",
+    "autor": "nopanamaman",
+    "url": "https://nopanamaman.itch.io/z-a-t-o-i-love-the-world-and-everything-in-it",
+    "imagen": "https://img.itch.zone/aW1nLzIzODQxNzMyLnBuZw==/315x250%23c/1dBIos.png",
     "genero": "Novela visual",
     "plataformas": [
       "Windows",
       "macOS",
       "Linux"
     ],
-    "creado": "2024-09-04T17:36:08Z",
-    "orden": 54,
+    "creado": "2025-10-29T10:02:34Z",
+    "orden": 59,
     "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-11-01T22:11:34Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "bloody-painter-dating-sim"
+    "slug": "z-a-t-o-i-love-the-world-and-everything-in-it"
   },
   {
-    "clave": "itch-ninja-muffin24-itch-io-funkin",
-    "nombre": "Friday Night Funkin'",
-    "autor": "ninja-muffin24",
-    "url": "https://ninja-muffin24.itch.io/funkin",
-    "imagen": "https://img.itch.zone/aW1nLzQ1MjMxODcuZ2lm/original/5%2BUV5L.gif",
-    "genero": "Ritmo",
+    "clave": "itch-racheldrawsthis-itch-io-elevator-hitch",
+    "nombre": "Elevator Hitch",
+    "autor": "racheldrawsthis",
+    "url": "https://racheldrawsthis.itch.io/elevator-hitch",
+    "imagen": "https://img.itch.zone/aW1nLzEwMTM5MjUxLnBuZw==/315x250%23c/tItICn.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "creado": "2022-09-20T20:07:14Z",
+    "orden": 60,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "elevator-hitch"
+  },
+  {
+    "clave": "itch-jul1xan-productions-itch-io-you-make-this-house-a-home",
+    "nombre": "You Make This House a Home.",
+    "autor": "jul1xan-productions",
+    "url": "https://jul1xan-productions.itch.io/you-make-this-house-a-home",
+    "imagen": "https://img.itch.zone/aW1nLzI4NDM4MjQ3LnBuZw==/315x250%23c/2FeRYV.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Windows",
+      "Linux"
+    ],
+    "creado": "2025-12-30T20:25:57Z",
+    "orden": 61,
+    "vigente": true,
+    "visto_primero": "2026-11-15T01:13:51Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "you-make-this-house-a-home"
+  },
+  {
+    "clave": "itch-noelcody-itch-io-moss-moss",
+    "nombre": "Moss Moss",
+    "autor": "noelcody",
+    "url": "https://noelcody.itch.io/moss-moss",
+    "imagen": "https://img.itch.zone/aW1nLzI2MTExNDM4LmdpZg==/original/zf17cf.gif",
+    "genero": "Plataformas",
     "plataformas": [
       "Navegador"
     ],
-    "creado": "2020-10-18T21:36:01Z",
-    "orden": 55,
+    "creado": "2026-03-02T11:41:02Z",
+    "orden": 62,
     "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-12-03T07:11:59Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "friday-night-funkin"
+    "slug": "moss-moss"
   },
   {
     "clave": "itch-purple-sugar-itch-io-witchs-bound",
@@ -1055,12 +1187,50 @@
       "Android"
     ],
     "creado": "2024-12-27T15:01:33Z",
-    "orden": 56,
+    "orden": 63,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "witchs-bound"
+  },
+  {
+    "clave": "itch-selyk-alien-itch-io-obsession",
+    "nombre": "Obsession",
+    "autor": "selyk-alien",
+    "url": "https://selyk-alien.itch.io/obsession",
+    "imagen": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Android"
+    ],
+    "creado": "2025-11-20T22:52:12Z",
+    "orden": 64,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "obsession"
+  },
+  {
+    "clave": "itch-neesacomplex-itch-io-fear-me-jeff-the-killers-dating-sim",
+    "nombre": "Fear Me [Jeff the Killer's Dating Sim]",
+    "autor": "neesacomplex",
+    "url": "https://neesacomplex.itch.io/fear-me-jeff-the-killers-dating-sim",
+    "imagen": "https://img.itch.zone/aW1nLzIzODYzNTQyLnBuZw==/315x250%23c/sS4UHy.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2025-05-21T21:09:26Z",
+    "orden": 65,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "fear-me-jeff-the-killers-dating-sim"
   },
   {
     "clave": "itch-lapithai-itch-io-vestibulum",
@@ -1073,65 +1243,101 @@
       "Navegador"
     ],
     "creado": "2026-11-15T19:33:47Z",
-    "orden": 57,
+    "orden": 66,
     "vigente": true,
     "visto_primero": "2026-12-05T07:41:18Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
     "slug": "divina-comoedia-vestibulum"
   },
   {
-    "clave": "itch-racheldrawsthis-itch-io-dead-plate",
-    "nombre": "Dead Plate",
+    "clave": "itch-lil-blushy-bat-itch-io-regacha",
+    "nombre": "Re:Gacha - Gacha Life Mod",
+    "autor": "lil-blushy-bat",
+    "url": "https://lil-blushy-bat.itch.io/regacha",
+    "imagen": "https://img.itch.zone/aW1nLzMzMTkwODc2LmpwZw==/315x250%23c/73H5cM.jpg",
+    "genero": "Simulación",
+    "plataformas": [],
+    "creado": "2026-12-02T18:04:57Z",
+    "orden": 67,
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "re-gacha-gacha-life-mod"
+  },
+  {
+    "clave": "itch-laceysflashgames-itch-io-laceys-flash-games",
+    "nombre": "Lacey's Flash Games",
+    "autor": "laceysflashgames",
+    "url": "https://laceysflashgames.itch.io/laceys-flash-games",
+    "imagen": "https://img.itch.zone/aW1nLzIwMDUzMzIyLnBuZw==/315x250%23c/8Xf4YA.png",
+    "genero": "Otro",
+    "plataformas": [],
+    "creado": "2024-12-15T22:22:25Z",
+    "orden": 68,
+    "vigente": true,
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "laceys-flash-games"
+  },
+  {
+    "clave": "itch-xxgriffinanimatesxx-itch-io-viral-obsession",
+    "nombre": "Viral Obsession (16+)",
+    "autor": "xxgriffinanimatesxx",
+    "url": "https://xxgriffinanimatesxx.itch.io/viral-obsession",
+    "imagen": "https://img.itch.zone/aW1nLzMzMTUwMzc2LnBuZw==/315x250%23c/ZeFSaw.png",
+    "genero": "Novela visual",
+    "plataformas": [
+      "Navegador"
+    ],
+    "creado": "2026-12-01T22:38:59Z",
+    "orden": 69,
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
+    "fin_visto": null,
+    "slug": "viral-obsession-16"
+  },
+  {
+    "clave": "itch-racheldrawsthis-itch-io-cold-front",
+    "nombre": "Cold Front",
     "autor": "racheldrawsthis",
-    "url": "https://racheldrawsthis.itch.io/dead-plate",
-    "imagen": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
+    "url": "https://racheldrawsthis.itch.io/cold-front",
+    "imagen": "https://img.itch.zone/aW1nLzk2ODczMTIucG5n/315x250%23c/in3D2N.png",
     "genero": "Rol",
     "plataformas": [
       "Windows",
       "macOS"
     ],
-    "creado": "2023-10-31T13:39:19Z",
-    "orden": 58,
+    "creado": "2022-08-01T14:32:39Z",
+    "orden": 70,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "dead-plate"
+    "slug": "cold-front"
   },
   {
-    "clave": "itch-smilingsnailstudios-itch-io-dummy-warfare",
-    "nombre": "DummyWar",
-    "autor": "smilingsnailstudios",
-    "url": "https://smilingsnailstudios.itch.io/dummy-warfare",
-    "imagen": "https://img.itch.zone/aW1nLzMxNTc3ODIzLnBuZw==/315x250%23c/LuGdJ%2B.png",
-    "genero": "Disparos",
-    "plataformas": [],
-    "creado": "2026-10-19T20:03:35Z",
-    "orden": 59,
-    "vigente": true,
-    "visto_primero": "2026-12-01T01:57:39Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "dummywar-2"
-  },
-  {
-    "clave": "itch-noelcody-itch-io-moss-moss",
-    "nombre": "Moss Moss",
-    "autor": "noelcody",
-    "url": "https://noelcody.itch.io/moss-moss",
-    "imagen": "https://img.itch.zone/aW1nLzI2MTExNDM4LmdpZg==/original/zf17cf.gif",
-    "genero": "Plataformas",
+    "clave": "itch-delucat-itch-io-bloody-painter-dating-sim",
+    "nombre": "Bloody Painter Dating Sim",
+    "autor": "delucat",
+    "url": "https://delucat.itch.io/bloody-painter-dating-sim",
+    "imagen": "https://img.itch.zone/aW1nLzE3NjU4MjE1LmpwZw==/315x250%23c/aoX%2BV7.jpg",
+    "genero": "Novela visual",
     "plataformas": [
-      "Navegador"
+      "Windows",
+      "macOS",
+      "Linux"
     ],
-    "creado": "2026-03-02T11:41:02Z",
-    "orden": 60,
+    "creado": "2024-09-04T17:36:08Z",
+    "orden": 71,
     "vigente": true,
-    "visto_primero": "2026-12-03T07:11:59Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
+    "visto_primero": "2026-11-01T21:42:17Z",
+    "visto_ultimo": "2026-12-05T20:26:50Z",
     "fin_visto": null,
-    "slug": "moss-moss"
+    "slug": "bloody-painter-dating-sim"
   },
   {
     "clave": "itch-burhuru-itch-io-growing-misfortune-booty-bustle",
@@ -1145,11 +1351,11 @@
     ],
     "creado": "2026-11-29T17:07:47Z",
     "orden": 61,
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-02T02:20:07Z",
     "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "growing-misfortune-booty-bustle"
+    "slug": "growing-misfortune-booty-bustle",
+    "fin_visto": "2026-12-05T20:26:50Z"
   },
   {
     "clave": "itch-ben-cardino-itch-io-paxastra",
@@ -1163,45 +1369,11 @@
     ],
     "creado": "2026-02-11T13:31:54Z",
     "orden": 62,
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-05T07:41:18Z",
     "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "pax-astra"
-  },
-  {
-    "clave": "itch-laceysflashgames-itch-io-laceys-flash-games",
-    "nombre": "Lacey's Flash Games",
-    "autor": "laceysflashgames",
-    "url": "https://laceysflashgames.itch.io/laceys-flash-games",
-    "imagen": "https://img.itch.zone/aW1nLzIwMDUzMzIyLnBuZw==/315x250%23c/8Xf4YA.png",
-    "genero": "Otro",
-    "plataformas": [],
-    "creado": "2024-12-15T22:22:25Z",
-    "orden": 63,
-    "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "laceys-flash-games"
-  },
-  {
-    "clave": "itch-sfour-s4-itch-io-how-to-date-an-entity",
-    "nombre": "How to Date an Entity (and stay alive)",
-    "autor": "sfour-s4",
-    "url": "https://sfour-s4.itch.io/how-to-date-an-entity",
-    "imagen": "https://img.itch.zone/aW1nLzE5Mzk2MTczLnBuZw==/315x250%23c/sNBALD.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2024-11-27T17:09:56Z",
-    "orden": 64,
-    "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "how-to-date-an-entity-and-stay-alive"
+    "slug": "pax-astra",
+    "fin_visto": "2026-12-05T20:26:50Z"
   },
   {
     "clave": "itch-meant-to-bee-studios-itch-io-criminally-yours",
@@ -1218,11 +1390,11 @@
     ],
     "creado": "2025-02-10T03:05:56Z",
     "orden": 65,
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-11-30T08:15:01Z",
     "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "criminally-yours"
+    "slug": "criminally-yours",
+    "fin_visto": "2026-12-05T20:26:50Z"
   },
   {
     "clave": "itch-mirawakestudios-itch-io-wan2talk",
@@ -1238,86 +1410,11 @@
     ],
     "creado": "2026-02-07T22:21:19Z",
     "orden": 66,
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-11-10T01:09:14Z",
     "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "wan2talk"
-  },
-  {
-    "clave": "itch-racheldrawsthis-itch-io-cold-front",
-    "nombre": "Cold Front",
-    "autor": "racheldrawsthis",
-    "url": "https://racheldrawsthis.itch.io/cold-front",
-    "imagen": "https://img.itch.zone/aW1nLzk2ODczMTIucG5n/315x250%23c/in3D2N.png",
-    "genero": "Rol",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "creado": "2022-08-01T14:32:39Z",
-    "orden": 67,
-    "vigente": true,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "cold-front"
-  },
-  {
-    "clave": "itch-moonbit-itch-io-suzy-says",
-    "nombre": "Suzy Says!",
-    "autor": "moonbit",
-    "url": "https://moonbit.itch.io/suzy-says",
-    "imagen": "https://img.itch.zone/aW1nLzMxOTQ4NDA2LmdpZg==/original/CO9l5G.gif",
-    "genero": "Supervivencia",
-    "plataformas": [
-      "Windows"
-    ],
-    "creado": "2026-11-06T16:46:37Z",
-    "orden": 68,
-    "vigente": true,
-    "visto_primero": "2026-11-11T07:22:42Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "suzy-says"
-  },
-  {
-    "clave": "itch-nopanamaman-itch-io-z-a-t-o-i-love-the-world-and-everything-in-it",
-    "nombre": "Z. A. T. O. // I Love the World and Everything In It",
-    "autor": "nopanamaman",
-    "url": "https://nopanamaman.itch.io/z-a-t-o-i-love-the-world-and-everything-in-it",
-    "imagen": "https://img.itch.zone/aW1nLzIzODQxNzMyLnBuZw==/315x250%23c/1dBIos.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "creado": "2025-10-29T10:02:34Z",
-    "orden": 69,
-    "vigente": true,
-    "visto_primero": "2026-11-01T22:11:34Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "z-a-t-o-i-love-the-world-and-everything-in-it"
-  },
-  {
-    "clave": "itch-sm-pantokrator-itch-io-sinner-maker",
-    "nombre": "Sinner Maker (demo)",
-    "autor": "sm-pantokrator",
-    "url": "https://sm-pantokrator.itch.io/sinner-maker",
-    "imagen": "https://img.itch.zone/aW1nLzI1NTI3NTE2LnBuZw==/315x250%23c/wOAKnw.png",
-    "genero": "",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2026-01-10T23:46:14Z",
-    "orden": 70,
-    "vigente": true,
-    "visto_primero": "2026-11-04T19:03:15Z",
-    "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "sinner-maker-demo"
+    "slug": "wan2talk",
+    "fin_visto": "2026-12-05T20:26:50Z"
   },
   {
     "clave": "itch-c2phos-itch-io-tswwmbd",
@@ -1333,32 +1430,11 @@
     ],
     "creado": "2024-02-22T20:19:49Z",
     "orden": 71,
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-05T07:41:18Z",
     "visto_ultimo": "2026-12-05T07:41:18Z",
-    "fin_visto": null,
-    "slug": "wip-theres-something-wrong-with-my-blind-date"
-  },
-  {
-    "clave": "itch-akilargie-itch-io-my-fiance-is-a-fiend",
-    "nombre": "My Fiancé is a Fiend [DEMO]",
-    "autor": "akilargie",
-    "url": "https://akilargie.itch.io/my-fiance-is-a-fiend",
-    "imagen": "https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux",
-      "Android"
-    ],
-    "creado": "2026-06-28T12:38:32Z",
-    "orden": 49,
-    "vigente": false,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-04T20:47:24Z",
-    "slug": "my-fiance-is-a-fiend-demo",
-    "fin_visto": "2026-12-05T07:41:18Z"
+    "slug": "wip-theres-something-wrong-with-my-blind-date",
+    "fin_visto": "2026-12-05T20:26:50Z"
   },
   {
     "clave": "itch-linglyum-itch-io-loving-decays",
@@ -1396,25 +1472,6 @@
     "visto_primero": "2026-11-01T21:42:17Z",
     "visto_ultimo": "2026-12-04T20:47:24Z",
     "slug": "peggys-post",
-    "fin_visto": "2026-12-05T07:41:18Z"
-  },
-  {
-    "clave": "itch-racheldrawsthis-itch-io-elevator-hitch",
-    "nombre": "Elevator Hitch",
-    "autor": "racheldrawsthis",
-    "url": "https://racheldrawsthis.itch.io/elevator-hitch",
-    "imagen": "https://img.itch.zone/aW1nLzEwMTM5MjUxLnBuZw==/315x250%23c/tItICn.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "creado": "2022-09-20T20:07:14Z",
-    "orden": 59,
-    "vigente": false,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-04T20:47:24Z",
-    "slug": "elevator-hitch",
     "fin_visto": "2026-12-05T07:41:18Z"
   },
   {
@@ -1623,26 +1680,6 @@
     "fin_visto": "2026-12-04T20:47:24Z"
   },
   {
-    "clave": "itch-selyk-alien-itch-io-obsession",
-    "nombre": "Obsession",
-    "autor": "selyk-alien",
-    "url": "https://selyk-alien.itch.io/obsession",
-    "imagen": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Android"
-    ],
-    "creado": "2025-11-20T22:52:12Z",
-    "orden": 47,
-    "vigente": false,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-03T07:11:59Z",
-    "slug": "obsession",
-    "fin_visto": "2026-12-04T07:53:35Z"
-  },
-  {
     "clave": "itch-snowyrey-itch-io-after-hours",
     "nombre": "After Hours",
     "autor": "snowyrey",
@@ -1713,24 +1750,6 @@
     "visto_primero": "2026-12-02T02:20:07Z",
     "visto_ultimo": "2026-12-03T07:11:59Z",
     "slug": "soul-void",
-    "fin_visto": "2026-12-04T07:53:35Z"
-  },
-  {
-    "clave": "itch-neesacomplex-itch-io-fear-me-jeff-the-killers-dating-sim",
-    "nombre": "Fear Me [Jeff the Killer's Dating Sim]",
-    "autor": "neesacomplex",
-    "url": "https://neesacomplex.itch.io/fear-me-jeff-the-killers-dating-sim",
-    "imagen": "https://img.itch.zone/aW1nLzIzODYzNTQyLnBuZw==/315x250%23c/sS4UHy.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2025-05-21T21:09:26Z",
-    "orden": 71,
-    "vigente": false,
-    "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-03T07:11:59Z",
-    "slug": "fear-me-jeff-the-killers-dating-sim",
     "fin_visto": "2026-12-04T07:53:35Z"
   },
   {
@@ -2110,25 +2129,6 @@
     "visto_primero": "2026-11-01T21:42:17Z",
     "visto_ultimo": "2026-12-01T01:57:39Z",
     "slug": "where-eternity-sleeps",
-    "fin_visto": "2026-12-02T02:20:07Z"
-  },
-  {
-    "clave": "itch-jul1xan-productions-itch-io-you-make-this-house-a-home",
-    "nombre": "You Make This House a Home.",
-    "autor": "jul1xan-productions",
-    "url": "https://jul1xan-productions.itch.io/you-make-this-house-a-home",
-    "imagen": "https://img.itch.zone/aW1nLzI4NDM4MjQ3LnBuZw==/315x250%23c/2FeRYV.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Windows",
-      "Linux"
-    ],
-    "creado": "2025-12-30T20:25:57Z",
-    "orden": 67,
-    "vigente": false,
-    "visto_primero": "2026-11-15T01:13:51Z",
-    "visto_ultimo": "2026-12-01T01:57:39Z",
-    "slug": "you-make-this-house-a-home",
     "fin_visto": "2026-12-02T02:20:07Z"
   },
   {
@@ -2909,43 +2909,5 @@
     "visto_ultimo": "2026-11-21T18:55:49Z",
     "slug": "butcher-me-not",
     "fin_visto": "2026-11-22T01:15:33Z"
-  },
-  {
-    "clave": "itch-duskwardgames-itch-io-when-the-lights-go-out",
-    "nombre": "When the Lights Go Out",
-    "autor": "duskwardgames",
-    "url": "https://duskwardgames.itch.io/when-the-lights-go-out",
-    "imagen": "https://img.itch.zone/aW1nLzMyNDg4NDc5LnBuZw==/315x250%23c/O%2BTjm%2B.png",
-    "genero": "Estrategia",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "creado": "2026-11-14T11:28:27Z",
-    "orden": 66,
-    "vigente": false,
-    "visto_primero": "2026-11-19T19:07:48Z",
-    "visto_ultimo": "2026-11-21T13:03:51Z",
-    "slug": "when-the-lights-go-out",
-    "fin_visto": "2026-11-21T18:55:49Z"
-  },
-  {
-    "clave": "itch-sfour-s4-itch-io-how-to-date-a-sleep-paralysis-demon",
-    "nombre": "How to date a Sleep Paralysis Demon- Part 2(Demo)",
-    "autor": "sfour-s4",
-    "url": "https://sfour-s4.itch.io/how-to-date-a-sleep-paralysis-demon",
-    "imagen": "https://img.itch.zone/aW1nLzMxOTQwMzQ1LnBuZw==/315x250%23c/8fbc9k.png",
-    "genero": "Novela visual",
-    "plataformas": [
-      "Navegador"
-    ],
-    "creado": "2026-04-30T09:55:37Z",
-    "orden": 70,
-    "vigente": false,
-    "visto_primero": "2026-11-07T18:51:26Z",
-    "visto_ultimo": "2026-11-21T13:03:51Z",
-    "slug": "how-to-date-a-sleep-paralysis-demon-part-2-demo",
-    "fin_visto": "2026-11-21T18:55:49Z"
   }
 ]
