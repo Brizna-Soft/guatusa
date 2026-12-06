@@ -618,7 +618,7 @@
         "Almacenamiento: 1500 MB de espacio disponible"
       ],
       "edad": 0,
-      "leido": "2026-11-01T21:45:24Z"
+      "leido": "2026-12-06T20:28:26Z"
     },
     "1808500": {
       "appid": 1808500,
@@ -2892,6 +2892,35 @@
       ],
       "edad": 0,
       "leido": "2026-11-01T21:45:23Z"
+    },
+    "4314170": {
+      "appid": 4314170,
+      "nombre": "Jibbers",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Indie",
+        "Simuladores",
+        "Deportes"
+      ],
+      "desarrollo": [
+        "Off-Balance Interactive"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": false,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: 10 or newer",
+        "Procesador: Ryzen 5 / Intel i5",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: GTX 970",
+        "Almacenamiento: 4 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-06T20:28:26Z"
     },
     "4331890": {
       "appid": 4331890,

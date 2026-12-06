@@ -14,47 +14,9 @@
     "termina": "2026-12-07T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
-  },
-  {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 56,
-    "precio_normal": 44.99,
-    "precio": 19.79,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
-  },
-  {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
-    "fin_visto": null,
-    "slug": "resident-evil-requiem"
   },
   {
     "clave": "steam-5275590",
@@ -72,9 +34,87 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
     "fin_visto": null,
     "slug": "dirt-town"
+  },
+  {
+    "clave": "steam-4314170",
+    "appid": 4314170,
+    "nombre": "Jibbers",
+    "descuento": 20,
+    "precio_normal": 12.99,
+    "precio": 10.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2026-12-20T18:00:26Z",
+    "vigente": true,
+    "visto_primero": "2026-12-06T20:28:18Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
+    "fin_visto": null,
+    "slug": "jibbers"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 56,
+    "precio_normal": 44.99,
+    "precio": 19.79,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-1799840",
+    "appid": 1799840,
+    "nombre": "Queen's Domain",
+    "descuento": 20,
+    "precio_normal": 10.49,
+    "precio": 8.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-16T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-06T20:28:18Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
+    "fin_visto": null,
+    "slug": "queens-domain"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 39.99,
+    "precio": 19.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
+    "fin_visto": null,
+    "slug": "007-first-light"
   },
   {
     "clave": "steam-1091500",
@@ -92,47 +132,28 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
   },
   {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 39.99,
-    "precio": 19.99,
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-07T18:00:00Z",
+    "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
     "fin_visto": null,
-    "slug": "007-first-light"
-  },
-  {
-    "clave": "steam-2001120",
-    "appid": 2001120,
-    "nombre": "Split Fiction",
-    "descuento": 40,
-    "precio_normal": 49.99,
-    "precio": 29.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
-    "fin_visto": null,
-    "slug": "split-fiction"
+    "slug": "resident-evil-requiem"
   },
   {
     "clave": "steam-1752080",
@@ -149,9 +170,28 @@
     "termina": "2026-12-17T18:00:40Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
+    "visto_ultimo": "2026-12-06T20:28:18Z",
     "fin_visto": null,
     "slug": "hunger"
+  },
+  {
+    "clave": "steam-2001120",
+    "appid": 2001120,
+    "nombre": "Split Fiction",
+    "descuento": 40,
+    "precio_normal": 49.99,
+    "precio": 29.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-06T07:27:39Z",
+    "slug": "split-fiction",
+    "fin_visto": "2026-12-06T20:28:18Z"
   },
   {
     "clave": "steam-3357650",
@@ -166,11 +206,11 @@
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-04T07:53:35Z",
     "visto_ultimo": "2026-12-06T07:27:39Z",
-    "fin_visto": null,
-    "slug": "pragmata"
+    "slug": "pragmata",
+    "fin_visto": "2026-12-06T20:28:18Z"
   },
   {
     "clave": "steam-2947440",
