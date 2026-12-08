@@ -1,41 +1,22 @@
 [
   {
-    "clave": "steam-1174180",
-    "appid": 1174180,
-    "nombre": "Red Dead Redemption 2",
-    "descuento": 75,
-    "precio_normal": 59.99,
-    "precio": 14.99,
+    "clave": "steam-2668510",
+    "appid": 2668510,
+    "nombre": "Red Dead Redemption",
+    "descuento": 60,
+    "precio_normal": 49.99,
+    "precio": 19.99,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_spanish.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-07T18:00:00Z",
+    "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "visto_primero": "2026-12-08T01:57:14Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
     "fin_visto": null,
-    "slug": "red-dead-redemption-2"
-  },
-  {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 56,
-    "precio_normal": 44.99,
-    "precio": 19.79,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
+    "slug": "red-dead-redemption"
   },
   {
     "clave": "steam-5275590",
@@ -53,47 +34,70 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
     "fin_visto": null,
     "slug": "dirt-town"
   },
   {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
+    "clave": "steam-108600",
+    "appid": 108600,
+    "nombre": "Project Zomboid",
+    "descuento": 40,
+    "precio_normal": 12.49,
+    "precio": 7.49,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2026-12-14T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-08T01:57:14Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
+    "fin_visto": null,
+    "slug": "project-zomboid"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 50,
+    "precio_normal": 29.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
     "fin_visto": null,
-    "slug": "resident-evil-requiem"
+    "slug": "grand-theft-auto-v-enhanced"
   },
   {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 39.99,
-    "precio": 19.99,
+    "clave": "steam-1030300",
+    "appid": 1030300,
+    "nombre": "Hollow Knight: Silksong",
+    "descuento": 25,
+    "precio_normal": 6.99,
+    "precio": 5.24,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg",
     "plataformas": [
-      "Windows"
+      "Windows",
+      "macOS",
+      "Linux"
     ],
-    "termina": "2026-12-07T18:00:00Z",
+    "termina": "2026-12-14T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "visto_primero": "2026-12-08T01:57:14Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
     "fin_visto": null,
-    "slug": "007-first-light"
+    "slug": "hollow-knight-silksong"
   },
   {
     "clave": "steam-1091500",
@@ -111,47 +115,68 @@
     "termina": "2026-12-11T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
   },
   {
-    "clave": "steam-2001120",
-    "appid": 2001120,
-    "nombre": "Split Fiction",
-    "descuento": 40,
-    "precio_normal": 49.99,
-    "precio": 29.99,
+    "clave": "steam-367520",
+    "appid": 367520,
+    "nombre": "Hollow Knight",
+    "descuento": 50,
+    "precio_normal": 4.99,
+    "precio": 2.49,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg",
     "plataformas": [
-      "Windows"
+      "Windows",
+      "macOS",
+      "Linux"
     ],
-    "termina": "2026-12-07T18:00:00Z",
+    "termina": "2026-12-14T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "visto_primero": "2026-12-08T01:57:14Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
     "fin_visto": null,
-    "slug": "split-fiction"
+    "slug": "hollow-knight"
   },
   {
-    "clave": "steam-1799840",
-    "appid": 1799840,
-    "nombre": "Queen's Domain",
-    "descuento": 20,
-    "precio_normal": 10.49,
-    "precio": 8.39,
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-16T18:00:00Z",
+    "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-06T20:28:18Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
     "fin_visto": null,
-    "slug": "queens-domain"
+    "slug": "resident-evil-requiem"
+  },
+  {
+    "clave": "steam-4139890",
+    "appid": 4139890,
+    "nombre": "TROLLHEIM: GNOMES",
+    "descuento": 20,
+    "precio_normal": 14.99,
+    "precio": 11.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-21T18:00:21Z",
+    "vigente": true,
+    "visto_primero": "2026-12-08T01:57:14Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
+    "fin_visto": null,
+    "slug": "trollheim-gnomes"
   },
   {
     "clave": "steam-1752080",
@@ -168,9 +193,85 @@
     "termina": "2026-12-17T18:00:40Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "visto_ultimo": "2026-12-08T01:57:14Z",
     "fin_visto": null,
     "slug": "hunger"
+  },
+  {
+    "clave": "steam-1174180",
+    "appid": 1174180,
+    "nombre": "Red Dead Redemption 2",
+    "descuento": 75,
+    "precio_normal": 59.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "slug": "red-dead-redemption-2",
+    "fin_visto": "2026-12-08T01:57:14Z"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 39.99,
+    "precio": 19.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "slug": "007-first-light",
+    "fin_visto": "2026-12-08T01:57:14Z"
+  },
+  {
+    "clave": "steam-2001120",
+    "appid": 2001120,
+    "nombre": "Split Fiction",
+    "descuento": 40,
+    "precio_normal": 49.99,
+    "precio": 29.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-07T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "slug": "split-fiction",
+    "fin_visto": "2026-12-08T01:57:14Z"
+  },
+  {
+    "clave": "steam-1799840",
+    "appid": 1799840,
+    "nombre": "Queen's Domain",
+    "descuento": 20,
+    "precio_normal": 10.49,
+    "precio": 8.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-16T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-06T20:28:18Z",
+    "visto_ultimo": "2026-12-07T08:03:15Z",
+    "slug": "queens-domain",
+    "fin_visto": "2026-12-08T01:57:14Z"
   },
   {
     "clave": "steam-4314170",
@@ -576,25 +677,5 @@
     "visto_ultimo": "2026-11-30T08:15:01Z",
     "slug": "call-of-duty-modern-warfare-4",
     "fin_visto": "2026-12-01T01:57:39Z"
-  },
-  {
-    "clave": "steam-3321460",
-    "appid": 3321460,
-    "nombre": "Crimson Desert Enhanced",
-    "descuento": 20,
-    "precio_normal": 69.99,
-    "precio": 55.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-11-30T08:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-16T08:53:27Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
-    "slug": "crimson-desert-enhanced",
-    "fin_visto": "2026-11-30T08:15:01Z"
   }
 ]
