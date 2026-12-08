@@ -2701,6 +2701,38 @@
       "edad": 0,
       "leido": "2026-11-04T19:03:24Z"
     },
+    "3734220": {
+      "appid": 3734220,
+      "nombre": "Guns of Eschaton",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Rol"
+      ],
+      "desarrollo": [
+        "Eschatology Entertainment"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: 64-bit Windows 10 or above",
+        "Procesador: Intel Core i5-8600K or AMD Ryzen 5 2600X",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 1070 8GB or AMD Radeon RX Vega 56",
+        "DirectX: Versión 12",
+        "Almacenamiento: 45 GB de espacio disponible",
+        "Tarjeta de sonido: Windows Compatible Audio Device",
+        "Notas adicionales: SSD required"
+      ],
+      "edad": 0,
+      "leido": "2026-12-08T18:18:37Z"
+    },
     "3751260": {
       "appid": 3751260,
       "nombre": "The Blood of Dawnwalker",
