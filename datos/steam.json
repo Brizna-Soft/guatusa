@@ -1203,6 +1203,35 @@
       "edad": 0,
       "leido": "2026-11-11T13:17:10Z"
     },
+    "2288340": {
+      "appid": 2288340,
+      "nombre": "ACE COMBAT 8: WINGS OF THEVE",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción"
+      ],
+      "desarrollo": [
+        "Bandai Namco Aces Inc."
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 11",
+        "Procesador: Intel Core i7-10700K / AMD Ryzen 5 3600X",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: NVIDIA GeForce RTX 2060[6 GB] / AMD Radeon RX 6600 XT[8 GB]",
+        "DirectX: Versión 12",
+        "Almacenamiento: 150 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-10T22:36:27Z"
+    },
     "2320980": {
       "appid": 2320980,
       "nombre": "Loftia",
@@ -2515,6 +2544,38 @@
       "edad": 0,
       "leido": "2026-11-01T21:45:26Z"
     },
+    "361420": {
+      "appid": 361420,
+      "nombre": "ASTRONEER",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "desarrollo": [
+        "System Era Softworks"
+      ],
+      "anio": 2019,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 7 (Solo 64 bits), Windows 8 (Solo 64 bits), Windows 10 (Solo 64 bits)",
+        "Procesador: CPU X64 Dual Core a 2+ GHz",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: GPU dedicada con 1 GB de VRAM",
+        "DirectX: Versión 11",
+        "Almacenamiento: 2 GB de espacio disponible",
+        "Tarjeta de sonido: Any",
+        "Notas adicionales: Internet connection required for online multiplayer"
+      ],
+      "edad": 0,
+      "leido": "2026-12-10T22:36:28Z"
+    },
     "3629430": {
       "appid": 3629430,
       "nombre": "DREADMOOR",
@@ -2897,6 +2958,36 @@
       ],
       "edad": 13,
       "leido": "2026-12-03T07:12:08Z"
+    },
+    "3797790": {
+      "appid": 3797790,
+      "nombre": "Abyssal Lapidary",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Indie",
+        "Rol",
+        "Simuladores"
+      ],
+      "desarrollo": [
+        "Light Worm"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows 10 64-bit",
+        "Procesador: Intel Core i5-8400 / AMD Ryzen 5 2600",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 1650 / GTX 1060 6GB / AMD Radeon RX 570（4 GB 显存）",
+        "DirectX: Versión 12",
+        "Almacenamiento: 10 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-10T22:36:28Z"
     },
     "381210": {
       "appid": 381210,
@@ -4129,6 +4220,38 @@
       ],
       "edad": 0,
       "leido": "2026-11-05T19:01:47Z"
+    },
+    "996580": {
+      "appid": 996580,
+      "nombre": "Spyro™ Reignited Trilogy",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura"
+      ],
+      "desarrollo": [
+        "Toys for Bob",
+        "Iron Galaxy Studios"
+      ],
+      "anio": 2019,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": true,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 7",
+        "Procesador: Intel Core i3-2100 | AMD FX-6300",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 660 (2 GB) | AMD Radeon HD 7850 (2 GB)",
+        "DirectX: Versión 9.0",
+        "Almacenamiento: 40 GB de espacio disponible",
+        "Tarjeta de sonido: DirectX Compatible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-10T22:36:27Z"
     }
   },
   "nombres": {
@@ -4223,6 +4346,10 @@
     "quiztopiatheultimatetrivia": {
       "appid": 2912680,
       "leido": "2026-11-01T21:45:08Z"
+    },
+    "skullandbonesdeluxeedition": {
+      "appid": 0,
+      "leido": "2026-12-10T22:36:19Z"
     },
     "sorrywereclosed": {
       "appid": 1796580,

@@ -1,5 +1,63 @@
 [
   {
+    "clave": "steam-996580",
+    "appid": 996580,
+    "nombre": "Spyro™ Reignited Trilogy",
+    "descuento": 90,
+    "precio_normal": 39.99,
+    "precio": 3.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
+    "fin_visto": null,
+    "slug": "spyro-reignited-trilogy"
+  },
+  {
+    "clave": "steam-1091500",
+    "appid": 1091500,
+    "nombre": "Cyberpunk 2077",
+    "descuento": 70,
+    "precio_normal": 44.99,
+    "precio": 13.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2026-12-11T01:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-27T16:37:28Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
+    "fin_visto": null,
+    "slug": "cyberpunk-2077"
+  },
+  {
+    "clave": "steam-2288340",
+    "appid": 2288340,
+    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
+    "descuento": 30,
+    "precio_normal": 55.99,
+    "precio": 39.19,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
+    "fin_visto": null,
+    "slug": "ace-combat-8-wings-of-theve"
+  },
+  {
     "clave": "steam-5275590",
     "appid": 5275590,
     "nombre": "Dirt Town",
@@ -15,7 +73,7 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-10T02:57:59Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
     "fin_visto": null,
     "slug": "dirt-town"
   },
@@ -34,29 +92,66 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-10T02:57:59Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
   },
   {
-    "clave": "steam-1091500",
-    "appid": 1091500,
-    "nombre": "Cyberpunk 2077",
-    "descuento": 70,
-    "precio_normal": 44.99,
-    "precio": 13.49,
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
     "plataformas": [
-      "Windows",
-      "macOS"
+      "Windows"
     ],
-    "termina": "2026-12-11T01:00:00Z",
+    "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-10T02:57:59Z",
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
     "fin_visto": null,
-    "slug": "cyberpunk-2077"
+    "slug": "resident-evil-requiem"
+  },
+  {
+    "clave": "steam-361420",
+    "appid": 361420,
+    "nombre": "ASTRONEER",
+    "descuento": 90,
+    "precio_normal": 14.99,
+    "precio": 1.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
+    "fin_visto": null,
+    "slug": "astroneer"
+  },
+  {
+    "clave": "steam-3797790",
+    "appid": 3797790,
+    "nombre": "Abyssal Lapidary",
+    "descuento": 12,
+    "precio_normal": 9.39,
+    "precio": 8.26,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-23T18:00:53Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
+    "fin_visto": null,
+    "slug": "abyssal-lapidary"
   },
   {
     "clave": "steam-108600",
@@ -75,28 +170,9 @@
     "termina": "2026-12-14T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-10T02:57:59Z",
+    "visto_ultimo": "2026-12-10T22:36:19Z",
     "fin_visto": null,
     "slug": "project-zomboid"
-  },
-  {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-10T02:57:59Z",
-    "fin_visto": null,
-    "slug": "resident-evil-requiem"
   },
   {
     "clave": "steam-3768760",
@@ -111,11 +187,11 @@
       "Windows"
     ],
     "termina": "2026-12-16T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-11-24T01:19:48Z",
     "visto_ultimo": "2026-12-10T02:57:59Z",
-    "fin_visto": null,
-    "slug": "007-first-light"
+    "slug": "007-first-light",
+    "fin_visto": "2026-12-10T22:36:19Z"
   },
   {
     "clave": "steam-1030300",
@@ -132,11 +208,11 @@
       "Linux"
     ],
     "termina": "2026-12-14T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-08T01:57:14Z",
     "visto_ultimo": "2026-12-10T02:57:59Z",
-    "fin_visto": null,
-    "slug": "hollow-knight-silksong"
+    "slug": "hollow-knight-silksong",
+    "fin_visto": "2026-12-10T22:36:19Z"
   },
   {
     "clave": "steam-275850",
@@ -152,11 +228,11 @@
       "macOS"
     ],
     "termina": "2026-12-16T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-10T02:57:59Z",
     "visto_ultimo": "2026-12-10T02:57:59Z",
-    "fin_visto": null,
-    "slug": "no-mans-sky"
+    "slug": "no-mans-sky",
+    "fin_visto": "2026-12-10T22:36:19Z"
   },
   {
     "clave": "steam-2668510",
@@ -171,11 +247,11 @@
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-08T01:57:14Z",
     "visto_ultimo": "2026-12-10T02:57:59Z",
-    "fin_visto": null,
-    "slug": "red-dead-redemption"
+    "slug": "red-dead-redemption",
+    "fin_visto": "2026-12-10T22:36:19Z"
   },
   {
     "clave": "steam-4452700",
@@ -190,11 +266,11 @@
       "Windows"
     ],
     "termina": "2026-12-10T17:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-10T02:57:59Z",
     "visto_ultimo": "2026-12-10T02:57:59Z",
-    "fin_visto": null,
-    "slug": "stage-tour"
+    "slug": "stage-tour",
+    "fin_visto": "2026-12-10T22:36:19Z"
   },
   {
     "clave": "steam-367520",
@@ -581,62 +657,5 @@
     "visto_ultimo": "2026-12-03T07:11:59Z",
     "slug": "ea-sports-fc-27",
     "fin_visto": "2026-12-04T07:53:35Z"
-  },
-  {
-    "clave": "steam-3161310",
-    "appid": 3161310,
-    "nombre": "Hela: of Mice & Magic",
-    "descuento": 15,
-    "precio_normal": 17.99,
-    "precio": 15.29,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-15T18:00:02Z",
-    "vigente": false,
-    "visto_primero": "2026-12-02T02:20:07Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
-    "slug": "hela-of-mice-y-magic",
-    "fin_visto": "2026-12-03T07:11:59Z"
-  },
-  {
-    "clave": "steam-2909400",
-    "appid": 2909400,
-    "nombre": "FINAL FANTASY VII REBIRTH",
-    "descuento": 85,
-    "precio_normal": 39.99,
-    "precio": 5.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-02T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-19T01:21:22Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
-    "slug": "final-fantasy-vii-rebirth",
-    "fin_visto": "2026-12-03T07:11:59Z"
-  },
-  {
-    "clave": "steam-1462040",
-    "appid": 1462040,
-    "nombre": "FINAL FANTASY VII REMAKE INTERGRADE",
-    "descuento": 82,
-    "precio_normal": 31.99,
-    "precio": 5.75,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-02T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-19T01:21:22Z",
-    "visto_ultimo": "2026-12-02T02:20:07Z",
-    "slug": "final-fantasy-vii-remake-intergrade",
-    "fin_visto": "2026-12-03T07:11:59Z"
   }
 ]
