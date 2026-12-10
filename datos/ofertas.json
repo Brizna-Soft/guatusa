@@ -1,5 +1,25 @@
 [
   {
+    "clave": "steam-5275590",
+    "appid": 5275590,
+    "nombre": "Dirt Town",
+    "descuento": 20,
+    "precio_normal": 12.99,
+    "precio": 10.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2026-12-18T18:00:35Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T20:47:24Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
+    "fin_visto": null,
+    "slug": "dirt-town"
+  },
+  {
     "clave": "steam-3240220",
     "appid": 3240220,
     "nombre": "Grand Theft Auto V Enhanced",
@@ -14,9 +34,29 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-1091500",
+    "appid": 1091500,
+    "nombre": "Cyberpunk 2077",
+    "descuento": 70,
+    "precio_normal": 44.99,
+    "precio": 13.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2026-12-11T01:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-27T16:37:28Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
+    "fin_visto": null,
+    "slug": "cyberpunk-2077"
   },
   {
     "clave": "steam-108600",
@@ -35,29 +75,47 @@
     "termina": "2026-12-14T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
     "fin_visto": null,
     "slug": "project-zomboid"
   },
   {
-    "clave": "steam-1091500",
-    "appid": 1091500,
-    "nombre": "Cyberpunk 2077",
-    "descuento": 70,
-    "precio_normal": 44.99,
-    "precio": 13.49,
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
     "plataformas": [
-      "Windows",
-      "macOS"
+      "Windows"
     ],
-    "termina": "2026-12-11T01:00:00Z",
+    "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
     "fin_visto": null,
-    "slug": "cyberpunk-2077"
+    "slug": "resident-evil-requiem"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 45.99,
+    "precio": 22.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-16T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
+    "fin_visto": null,
+    "slug": "007-first-light"
   },
   {
     "clave": "steam-1030300",
@@ -76,69 +134,29 @@
     "termina": "2026-12-14T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
     "fin_visto": null,
     "slug": "hollow-knight-silksong"
   },
   {
-    "clave": "steam-5275590",
-    "appid": 5275590,
-    "nombre": "Dirt Town",
-    "descuento": 20,
-    "precio_normal": 12.99,
-    "precio": 10.39,
+    "clave": "steam-275850",
+    "appid": 275850,
+    "nombre": "No Man's Sky",
+    "descuento": 60,
+    "precio_normal": 26.99,
+    "precio": 10.79,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg",
     "plataformas": [
       "Windows",
       "macOS"
     ],
-    "termina": "2026-12-18T18:00:35Z",
+    "termina": "2026-12-16T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
+    "visto_primero": "2026-12-10T02:57:59Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
     "fin_visto": null,
-    "slug": "dirt-town"
-  },
-  {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
-    "fin_visto": null,
-    "slug": "resident-evil-requiem"
-  },
-  {
-    "clave": "steam-367520",
-    "appid": 367520,
-    "nombre": "Hollow Knight",
-    "descuento": 50,
-    "precio_normal": 4.99,
-    "precio": 2.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "termina": "2026-12-14T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
-    "fin_visto": null,
-    "slug": "hollow-knight"
+    "slug": "no-mans-sky"
   },
   {
     "clave": "steam-2668510",
@@ -155,9 +173,49 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
     "fin_visto": null,
     "slug": "red-dead-redemption"
+  },
+  {
+    "clave": "steam-4452700",
+    "appid": 4452700,
+    "nombre": "STAGE TOUR",
+    "descuento": 10,
+    "precio_normal": 29.99,
+    "precio": 26.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-10T17:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T02:57:59Z",
+    "visto_ultimo": "2026-12-10T02:57:59Z",
+    "fin_visto": null,
+    "slug": "stage-tour"
+  },
+  {
+    "clave": "steam-367520",
+    "appid": 367520,
+    "nombre": "Hollow Knight",
+    "descuento": 50,
+    "precio_normal": 4.99,
+    "precio": 2.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2026-12-14T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-08T01:57:14Z",
+    "visto_ultimo": "2026-12-09T11:15:33Z",
+    "slug": "hollow-knight",
+    "fin_visto": "2026-12-10T02:57:59Z"
   },
   {
     "clave": "steam-3734220",
@@ -172,11 +230,11 @@
       "Windows"
     ],
     "termina": "2026-12-21T18:00:36Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-08T18:18:28Z",
     "visto_ultimo": "2026-12-09T11:15:33Z",
-    "fin_visto": null,
-    "slug": "guns-of-eschaton"
+    "slug": "guns-of-eschaton",
+    "fin_visto": "2026-12-10T02:57:59Z"
   },
   {
     "clave": "steam-4139890",
@@ -233,25 +291,6 @@
     "visto_primero": "2026-11-23T19:10:27Z",
     "visto_ultimo": "2026-12-07T08:03:15Z",
     "slug": "red-dead-redemption-2",
-    "fin_visto": "2026-12-08T01:57:14Z"
-  },
-  {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 39.99,
-    "precio": 19.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-07T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-07T08:03:15Z",
-    "slug": "007-first-light",
     "fin_visto": "2026-12-08T01:57:14Z"
   },
   {

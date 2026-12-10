@@ -896,6 +896,36 @@
       "edad": 0,
       "leido": "2026-11-02T00:00:20Z"
     },
+    "204450": {
+      "appid": 204450,
+      "nombre": "Call of Juarez: Gunslinger",
+      "tipo": "game",
+      "gratis": true,
+      "generos": [
+        "Acción"
+      ],
+      "desarrollo": [
+        "Techland"
+      ],
+      "anio": 2013,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "OS: Windows® XP (SP3) / Windows Vista® (SP2) / Windows® 7 (SP1) / Windows® 8",
+        "Processor: 2 GHz Intel® Core™2 Duo or 2 GHz AMD Athlon™ 64 X2",
+        "Memory: 2 GB RAM",
+        "Graphics: 512 MB DirectX® 9.0c–compliant",
+        "DirectX®: 9.0c",
+        "Hard Drive: 5 GB HD space",
+        "Sound: DirectX 9.0c–compliant",
+        "Additional: Peripherals Supported: Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+      ],
+      "edad": 18,
+      "leido": "2026-12-10T02:58:08Z"
+    },
     "2050650": {
       "appid": 2050650,
       "nombre": "Resident Evil 4",
@@ -1835,7 +1865,7 @@
         "Compatibilidad con RV: SteamVR"
       ],
       "edad": 0,
-      "leido": "2026-11-04T01:11:25Z"
+      "leido": "2026-12-10T02:58:09Z"
     },
     "2780810": {
       "appid": 2780810,
@@ -3243,6 +3273,34 @@
       "edad": 0,
       "leido": "2026-11-16T15:13:06Z"
     },
+    "4452700": {
+      "appid": 4452700,
+      "nombre": "STAGE TOUR",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción"
+      ],
+      "desarrollo": [
+        "RedOctane Games"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10",
+        "Procesador: Pentium Dual-Core G620 / FX-4100 X4",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: GeForce GTX 460 / Radeon HD 7770",
+        "Almacenamiento: 15 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-10T02:58:09Z"
+    },
     "4459590": {
       "appid": 4459590,
       "nombre": "Legión del azar - Slotbound",
@@ -4086,6 +4144,10 @@
       "appid": 0,
       "leido": "2026-11-26T19:08:01Z"
     },
+    "callofjuarezgunslinger": {
+      "appid": 204450,
+      "leido": "2026-12-10T02:57:59Z"
+    },
     "contractorthecleanuppart2": {
       "appid": 0,
       "leido": "2026-11-17T19:09:50Z"
@@ -4154,6 +4216,10 @@
       "appid": 339850,
       "leido": "2026-12-03T07:11:59Z"
     },
+    "pinlodymidnightgold": {
+      "appid": 0,
+      "leido": "2026-12-10T02:57:59Z"
+    },
     "quiztopiatheultimatetrivia": {
       "appid": 2912680,
       "leido": "2026-11-01T21:45:08Z"
@@ -4169,6 +4235,10 @@
     "verticaldropheroeshdsteam": {
       "appid": 0,
       "leido": "2026-11-27T16:37:28Z"
+    },
+    "wonderingheart": {
+      "appid": 0,
+      "leido": "2026-12-10T02:57:59Z"
     },
     "zi": {
       "appid": 0,
