@@ -743,6 +743,36 @@
       "edad": 0,
       "leido": "2026-11-20T01:15:33Z"
     },
+    "1888160": {
+      "appid": 1888160,
+      "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción"
+      ],
+      "desarrollo": [
+        "FromSoftware, Inc."
+      ],
+      "anio": 2023,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10",
+        "Procesador: Intel Core i7-4790K | Intel Core i5-8400 or AMD Ryzen 7 1800X | AMD Ryzen 5 2600",
+        "Memoria: 12 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 1650, 4 GB or AMD Radeon RX 480, 4 GB",
+        "DirectX: Versión 12",
+        "Almacenamiento: 60 GB de espacio disponible",
+        "Tarjeta de sonido: Windows Compatible Audio Device"
+      ],
+      "edad": 13,
+      "leido": "2026-12-11T15:00:08Z"
+    },
     "1933370": {
       "appid": 1933370,
       "nombre": "Mark of the Deep",
@@ -2228,6 +2258,37 @@
       ],
       "edad": 17,
       "leido": "2026-11-18T01:25:46Z"
+    },
+    "3156770": {
+      "appid": 3156770,
+      "nombre": "Witchfire",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Acceso anticipado"
+      ],
+      "desarrollo": [
+        "The Astronauts"
+      ],
+      "anio": 2024,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: 64-bit Windows 10",
+        "Procesador: Intel Core i5-6600K / AMD Ryzen 5 1500X",
+        "Memoria: 12 GB de RAM",
+        "Gráficos: Nvidia GTX 1050 Ti / AMD RX 470 (4GB VRAM or more)",
+        "DirectX: Versión 12",
+        "Almacenamiento: 55 GB de espacio disponible",
+        "Notas adicionales: SSD recommended"
+      ],
+      "edad": 0,
+      "leido": "2026-12-11T15:00:07Z"
     },
     "3161310": {
       "appid": 3161310,
