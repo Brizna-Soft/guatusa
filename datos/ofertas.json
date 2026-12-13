@@ -1,24 +1,5 @@
 [
   {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 50,
-    "precio_normal": 29.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
-  },
-  {
     "clave": "steam-5275590",
     "appid": 5275590,
     "nombre": "Dirt Town",
@@ -34,7 +15,7 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
     "fin_visto": null,
     "slug": "dirt-town"
   },
@@ -53,47 +34,9 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
     "fin_visto": null,
     "slug": "resident-evil-requiem"
-  },
-  {
-    "clave": "steam-2288340",
-    "appid": 2288340,
-    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
-    "descuento": 30,
-    "precio_normal": 55.99,
-    "precio": 39.19,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
-    "fin_visto": null,
-    "slug": "ace-combat-8-wings-of-theve"
-  },
-  {
-    "clave": "steam-1888160",
-    "appid": 1888160,
-    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
-    "descuento": 50,
-    "precio_normal": 47.99,
-    "precio": 23.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
-    "fin_visto": null,
-    "slug": "armored-core-vi-fires-of-rubicon"
   },
   {
     "clave": "steam-3156770",
@@ -110,9 +53,28 @@
     "termina": "2026-12-17T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
     "fin_visto": null,
     "slug": "witchfire"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 50,
+    "precio_normal": 29.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-996580",
@@ -129,7 +91,7 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
     "fin_visto": null,
     "slug": "spyro-reignited-trilogy"
   },
@@ -150,9 +112,47 @@
     "termina": "2026-12-14T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
     "fin_visto": null,
     "slug": "project-zomboid"
+  },
+  {
+    "clave": "steam-1888160",
+    "appid": 1888160,
+    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
+    "descuento": 50,
+    "precio_normal": 47.99,
+    "precio": 23.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-11T14:59:56Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "fin_visto": null,
+    "slug": "armored-core-vi-fires-of-rubicon"
+  },
+  {
+    "clave": "steam-2288340",
+    "appid": 2288340,
+    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
+    "descuento": 30,
+    "precio_normal": 55.99,
+    "precio": 39.19,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "fin_visto": null,
+    "slug": "ace-combat-8-wings-of-theve"
   },
   {
     "clave": "steam-361420",
@@ -169,7 +169,7 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
     "fin_visto": null,
     "slug": "astroneer"
   },
@@ -188,7 +188,7 @@
     "termina": "2026-12-16T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-13T04:22:28Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
     "fin_visto": null,
     "slug": "007-first-light"
   },
@@ -465,24 +465,5 @@
     "visto_ultimo": "2026-12-06T20:28:18Z",
     "slug": "jibbers",
     "fin_visto": "2026-12-07T08:03:15Z"
-  },
-  {
-    "clave": "steam-3357650",
-    "appid": 3357650,
-    "nombre": "PRAGMATA",
-    "descuento": 34,
-    "precio_normal": 45.0,
-    "precio": 29.7,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-06T07:27:39Z",
-    "slug": "pragmata",
-    "fin_visto": "2026-12-06T20:28:18Z"
   }
 ]
