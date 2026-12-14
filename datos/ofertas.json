@@ -1,63 +1,5 @@
 [
   {
-    "clave": "steam-5275590",
-    "appid": 5275590,
-    "nombre": "Dirt Town",
-    "descuento": 20,
-    "precio_normal": 12.99,
-    "precio": 10.39,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-12-18T18:00:35Z",
-    "vigente": true,
-    "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
-    "fin_visto": null,
-    "slug": "dirt-town"
-  },
-  {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
-    "fin_visto": null,
-    "slug": "resident-evil-requiem"
-  },
-  {
-    "clave": "steam-3156770",
-    "appid": 3156770,
-    "nombre": "Witchfire",
-    "descuento": 30,
-    "precio_normal": 20.0,
-    "precio": 14.0,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T01:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
-    "fin_visto": null,
-    "slug": "witchfire"
-  },
-  {
     "clave": "steam-3240220",
     "appid": 3240220,
     "nombre": "Grand Theft Auto V Enhanced",
@@ -72,28 +14,28 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
   },
   {
-    "clave": "steam-996580",
-    "appid": 996580,
-    "nombre": "Spyro™ Reignited Trilogy",
+    "clave": "steam-361420",
+    "appid": 361420,
+    "nombre": "ASTRONEER",
     "descuento": 90,
-    "precio_normal": 39.99,
-    "precio": 3.99,
+    "precio_normal": 14.99,
+    "precio": 1.49,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
     "fin_visto": null,
-    "slug": "spyro-reignited-trilogy"
+    "slug": "astroneer"
   },
   {
     "clave": "steam-108600",
@@ -112,9 +54,69 @@
     "termina": "2026-12-14T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
     "fin_visto": null,
     "slug": "project-zomboid"
+  },
+  {
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
+    "fin_visto": null,
+    "slug": "resident-evil-requiem"
+  },
+  {
+    "clave": "steam-1030300",
+    "appid": 1030300,
+    "nombre": "Hollow Knight: Silksong",
+    "descuento": 25,
+    "precio_normal": 6.99,
+    "precio": 5.24,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2026-12-14T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-08T01:57:14Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
+    "fin_visto": null,
+    "slug": "hollow-knight-silksong"
+  },
+  {
+    "clave": "steam-5275590",
+    "appid": 5275590,
+    "nombre": "Dirt Town",
+    "descuento": 20,
+    "precio_normal": 12.99,
+    "precio": 10.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2026-12-18T18:00:35Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T20:47:24Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
+    "fin_visto": null,
+    "slug": "dirt-town"
   },
   {
     "clave": "steam-1888160",
@@ -131,7 +133,7 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
     "fin_visto": null,
     "slug": "armored-core-vi-fires-of-rubicon"
   },
@@ -150,28 +152,66 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
     "fin_visto": null,
     "slug": "ace-combat-8-wings-of-theve"
   },
   {
-    "clave": "steam-361420",
-    "appid": 361420,
-    "nombre": "ASTRONEER",
-    "descuento": 90,
-    "precio_normal": 14.99,
-    "precio": 1.49,
+    "clave": "steam-5589670",
+    "appid": 5589670,
+    "nombre": "Stuck On Me",
+    "descuento": 20,
+    "precio_normal": 2.99,
+    "precio": 2.39,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-24T18:00:37Z",
+    "vigente": true,
+    "visto_primero": "2026-12-14T13:58:55Z",
+    "visto_ultimo": "2026-12-14T13:58:55Z",
+    "fin_visto": null,
+    "slug": "stuck-on-me"
+  },
+  {
+    "clave": "steam-3156770",
+    "appid": 3156770,
+    "nombre": "Witchfire",
+    "descuento": 30,
+    "precio_normal": 20.0,
+    "precio": 14.0,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T01:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-11T14:59:56Z",
+    "visto_ultimo": "2026-12-13T21:28:51Z",
+    "slug": "witchfire",
+    "fin_visto": "2026-12-14T13:58:55Z"
+  },
+  {
+    "clave": "steam-996580",
+    "appid": 996580,
+    "nombre": "Spyro™ Reignited Trilogy",
+    "descuento": 90,
+    "precio_normal": 39.99,
+    "precio": 3.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-10T22:36:19Z",
     "visto_ultimo": "2026-12-13T21:28:51Z",
-    "fin_visto": null,
-    "slug": "astroneer"
+    "slug": "spyro-reignited-trilogy",
+    "fin_visto": "2026-12-14T13:58:55Z"
   },
   {
     "clave": "steam-3768760",
@@ -186,32 +226,11 @@
       "Windows"
     ],
     "termina": "2026-12-16T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-11-24T01:19:48Z",
     "visto_ultimo": "2026-12-13T21:28:51Z",
-    "fin_visto": null,
-    "slug": "007-first-light"
-  },
-  {
-    "clave": "steam-1030300",
-    "appid": 1030300,
-    "nombre": "Hollow Knight: Silksong",
-    "descuento": 25,
-    "precio_normal": 6.99,
-    "precio": 5.24,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "termina": "2026-12-14T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-12T09:30:47Z",
-    "slug": "hollow-knight-silksong",
-    "fin_visto": "2026-12-13T04:22:28Z"
+    "slug": "007-first-light",
+    "fin_visto": "2026-12-14T13:58:55Z"
   },
   {
     "clave": "steam-1091500",
@@ -444,26 +463,5 @@
     "visto_ultimo": "2026-12-07T08:03:15Z",
     "slug": "queens-domain",
     "fin_visto": "2026-12-08T01:57:14Z"
-  },
-  {
-    "clave": "steam-4314170",
-    "appid": 4314170,
-    "nombre": "Jibbers",
-    "descuento": 20,
-    "precio_normal": 12.99,
-    "precio": 10.39,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "termina": "2026-12-20T18:00:26Z",
-    "vigente": false,
-    "visto_primero": "2026-12-06T20:28:18Z",
-    "visto_ultimo": "2026-12-06T20:28:18Z",
-    "slug": "jibbers",
-    "fin_visto": "2026-12-07T08:03:15Z"
   }
 ]

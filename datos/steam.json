@@ -4190,6 +4190,36 @@
       "edad": 0,
       "leido": "2026-11-25T01:25:44Z"
     },
+    "5589670": {
+      "appid": 5589670,
+      "nombre": "Stuck On Me",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Casual",
+        "Indie"
+      ],
+      "desarrollo": [
+        "Flintfeather"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "SO: Windows 10 64-bit",
+        "Procesador: Quad-core CPU, Intel Core i5-6600 or AMD Ryzen 3 1200",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: DirectX 12 GPU with 4 GB VRAM, NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 570",
+        "DirectX: Versión 12",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 5 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-14T13:59:06Z"
+    },
     "648800": {
       "appid": 648800,
       "nombre": "Raft",
