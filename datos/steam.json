@@ -184,6 +184,38 @@
       "edad": 17,
       "leido": "2026-11-27T16:37:39Z"
     },
+    "1149460": {
+      "appid": 1149460,
+      "nombre": "ICARUS",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Simuladores"
+      ],
+      "desarrollo": [
+        "RocketWerkz"
+      ],
+      "anio": 2021,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10 (64-bit versions)",
+        "Procesador: Intel i5 8400",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: Nvidia GTX 1060 6GB",
+        "DirectX: Versión 11",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 70 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-15T13:53:33Z"
+    },
     "1174180": {
       "appid": 1174180,
       "nombre": "Red Dead Redemption 2",
@@ -530,6 +562,40 @@
       ],
       "edad": 17,
       "leido": "2026-11-20T01:15:34Z"
+    },
+    "1623730": {
+      "appid": 1623730,
+      "nombre": "Palworld",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Indie",
+        "Rol"
+      ],
+      "desarrollo": [
+        "Pocketpair"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10 (64-Bit)",
+        "Procesador: Intel Core i5-9400F",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: GeForce GTX 1660",
+        "DirectX: Versión 11",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 40 GB de espacio disponible",
+        "Notas adicionales: SSD Required - Performance may vary depending on the amount of active Pals."
+      ],
+      "edad": 0,
+      "leido": "2026-12-15T13:53:33Z"
     },
     "1677110": {
       "appid": 1677110,
@@ -4358,6 +4424,10 @@
       "appid": 0,
       "leido": "2026-11-26T19:08:01Z"
     },
+    "bunnyhop": {
+      "appid": 0,
+      "leido": "2026-12-15T13:53:23Z"
+    },
     "callofjuarezgunslinger": {
       "appid": 204450,
       "leido": "2026-12-10T02:57:59Z"
@@ -4416,7 +4486,7 @@
     },
     "letterquestgrimmsjourneyremasteredsteam": {
       "appid": 0,
-      "leido": "2026-11-04T13:12:12Z"
+      "leido": "2026-12-15T13:53:23Z"
     },
     "mafiahotel": {
       "appid": 5090990,
