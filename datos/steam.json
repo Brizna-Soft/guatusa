@@ -2265,6 +2265,35 @@
       "edad": 17,
       "leido": "2026-11-26T01:26:19Z"
     },
+    "3065800": {
+      "appid": 3065800,
+      "nombre": "Marathon",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción"
+      ],
+      "desarrollo": [
+        "Bungie"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": true,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10 64-bit (latest Service Pack)",
+        "Procesador: Intel Core i5-6600 / AMD Ryzen 5 2600",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 1050 Ti (4 GB) / AMD Radeon RX 5500 XT (4 GB) / Intel Arc A580 (8 GB, with ReBAR on)",
+        "DirectX: Versión 12",
+        "Red: Conexión de banda ancha a Internet"
+      ],
+      "edad": 0,
+      "leido": "2026-12-16T08:31:11Z"
+    },
     "3093400": {
       "appid": 3093400,
       "nombre": "Knightica",
@@ -4435,6 +4464,10 @@
     "contractorthecleanuppart2": {
       "appid": 0,
       "leido": "2026-11-17T19:09:50Z"
+    },
+    "courierofthedead": {
+      "appid": 0,
+      "leido": "2026-12-16T08:31:02Z"
     },
     "darkmystery": {
       "appid": 660900,

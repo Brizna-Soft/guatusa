@@ -14,7 +14,7 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
   },
@@ -33,28 +33,9 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
     "fin_visto": null,
     "slug": "resident-evil-requiem"
-  },
-  {
-    "clave": "steam-2288340",
-    "appid": 2288340,
-    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
-    "descuento": 30,
-    "precio_normal": 55.99,
-    "precio": 39.19,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
-    "fin_visto": null,
-    "slug": "ace-combat-8-wings-of-theve"
   },
   {
     "clave": "steam-5275590",
@@ -72,66 +53,66 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
     "fin_visto": null,
     "slug": "dirt-town"
   },
   {
-    "clave": "steam-361420",
-    "appid": 361420,
-    "nombre": "ASTRONEER",
-    "descuento": 90,
-    "precio_normal": 14.99,
-    "precio": 1.49,
+    "clave": "steam-2288340",
+    "appid": 2288340,
+    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
+    "descuento": 30,
+    "precio_normal": 55.99,
+    "precio": 39.19,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
     "fin_visto": null,
-    "slug": "astroneer"
+    "slug": "ace-combat-8-wings-of-theve"
   },
   {
-    "clave": "steam-5589670",
-    "appid": 5589670,
-    "nombre": "Stuck On Me",
-    "descuento": 20,
-    "precio_normal": 2.99,
-    "precio": 2.39,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-24T18:00:37Z",
-    "vigente": true,
-    "visto_primero": "2026-12-14T13:58:55Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
-    "fin_visto": null,
-    "slug": "stuck-on-me"
-  },
-  {
-    "clave": "steam-1623730",
-    "appid": 1623730,
-    "nombre": "Palworld",
+    "clave": "steam-3156770",
+    "appid": 3156770,
+    "nombre": "Witchfire",
     "descuento": 30,
-    "precio_normal": 14.99,
-    "precio": 10.49,
+    "precio_normal": 20.0,
+    "precio": 14.0,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-17T17:00:00Z",
+    "termina": "2026-12-17T01:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-15T13:53:23Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
+    "visto_primero": "2026-12-11T14:59:56Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
     "fin_visto": null,
-    "slug": "palworld"
+    "slug": "witchfire"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 45.99,
+    "precio": 22.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-16T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
+    "fin_visto": null,
+    "slug": "007-first-light"
   },
   {
     "clave": "steam-1888160",
@@ -148,9 +129,85 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
     "fin_visto": null,
     "slug": "armored-core-vi-fires-of-rubicon"
+  },
+  {
+    "clave": "steam-3065800",
+    "appid": 3065800,
+    "nombre": "Marathon",
+    "descuento": 50,
+    "precio_normal": 27.99,
+    "precio": 13.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-16T08:31:02Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
+    "fin_visto": null,
+    "slug": "marathon"
+  },
+  {
+    "clave": "steam-361420",
+    "appid": 361420,
+    "nombre": "ASTRONEER",
+    "descuento": 90,
+    "precio_normal": 14.99,
+    "precio": 1.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
+    "fin_visto": null,
+    "slug": "astroneer"
+  },
+  {
+    "clave": "steam-5589670",
+    "appid": 5589670,
+    "nombre": "Stuck On Me",
+    "descuento": 20,
+    "precio_normal": 2.99,
+    "precio": 2.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-24T18:00:37Z",
+    "vigente": false,
+    "visto_primero": "2026-12-14T13:58:55Z",
+    "visto_ultimo": "2026-12-15T13:53:23Z",
+    "slug": "stuck-on-me",
+    "fin_visto": "2026-12-16T08:31:02Z"
+  },
+  {
+    "clave": "steam-1623730",
+    "appid": 1623730,
+    "nombre": "Palworld",
+    "descuento": 30,
+    "precio_normal": 14.99,
+    "precio": 10.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T17:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-15T13:53:23Z",
+    "visto_ultimo": "2026-12-15T13:53:23Z",
+    "slug": "palworld",
+    "fin_visto": "2026-12-16T08:31:02Z"
   },
   {
     "clave": "steam-1149460",
@@ -165,11 +222,11 @@
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-15T13:53:23Z",
     "visto_ultimo": "2026-12-15T13:53:23Z",
-    "fin_visto": null,
-    "slug": "icarus"
+    "slug": "icarus",
+    "fin_visto": "2026-12-16T08:31:02Z"
   },
   {
     "clave": "steam-108600",
@@ -214,25 +271,6 @@
     "fin_visto": "2026-12-15T13:53:23Z"
   },
   {
-    "clave": "steam-3156770",
-    "appid": 3156770,
-    "nombre": "Witchfire",
-    "descuento": 30,
-    "precio_normal": 20.0,
-    "precio": 14.0,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T01:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
-    "slug": "witchfire",
-    "fin_visto": "2026-12-14T13:58:55Z"
-  },
-  {
     "clave": "steam-996580",
     "appid": 996580,
     "nombre": "Spyro™ Reignited Trilogy",
@@ -249,25 +287,6 @@
     "visto_primero": "2026-12-10T22:36:19Z",
     "visto_ultimo": "2026-12-13T21:28:51Z",
     "slug": "spyro-reignited-trilogy",
-    "fin_visto": "2026-12-14T13:58:55Z"
-  },
-  {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 45.99,
-    "precio": 22.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-16T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
-    "slug": "007-first-light",
     "fin_visto": "2026-12-14T13:58:55Z"
   },
   {
@@ -425,24 +444,5 @@
     "visto_ultimo": "2026-12-08T18:18:28Z",
     "slug": "trollheim-gnomes",
     "fin_visto": "2026-12-09T11:15:33Z"
-  },
-  {
-    "clave": "steam-1752080",
-    "appid": 1752080,
-    "nombre": "HUNGER",
-    "descuento": 10,
-    "precio_normal": 18.95,
-    "precio": 17.05,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:40Z",
-    "vigente": false,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-08T01:57:14Z",
-    "slug": "hunger",
-    "fin_visto": "2026-12-08T18:18:28Z"
   }
 ]
