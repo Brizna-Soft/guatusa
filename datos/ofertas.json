@@ -1,24 +1,5 @@
 [
   {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 50,
-    "precio_normal": 29.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
-  },
-  {
     "clave": "steam-3764200",
     "appid": 3764200,
     "nombre": "Resident Evil Requiem",
@@ -33,9 +14,28 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
     "fin_visto": null,
     "slug": "resident-evil-requiem"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 50,
+    "precio_normal": 29.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-5275590",
@@ -53,28 +53,9 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
     "fin_visto": null,
     "slug": "dirt-town"
-  },
-  {
-    "clave": "steam-2288340",
-    "appid": 2288340,
-    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
-    "descuento": 30,
-    "precio_normal": 55.99,
-    "precio": 39.19,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
-    "fin_visto": null,
-    "slug": "ace-combat-8-wings-of-theve"
   },
   {
     "clave": "steam-3156770",
@@ -91,47 +72,9 @@
     "termina": "2026-12-17T01:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
     "fin_visto": null,
     "slug": "witchfire"
-  },
-  {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 45.99,
-    "precio": 22.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-16T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
-    "fin_visto": null,
-    "slug": "007-first-light"
-  },
-  {
-    "clave": "steam-1888160",
-    "appid": 1888160,
-    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
-    "descuento": 50,
-    "precio_normal": 47.99,
-    "precio": 23.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
-    "fin_visto": null,
-    "slug": "armored-core-vi-fires-of-rubicon"
   },
   {
     "clave": "steam-3065800",
@@ -148,9 +91,104 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-16T08:31:02Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
     "fin_visto": null,
     "slug": "marathon"
+  },
+  {
+    "clave": "steam-2288340",
+    "appid": 2288340,
+    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
+    "descuento": 30,
+    "precio_normal": 55.99,
+    "precio": 39.19,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "fin_visto": null,
+    "slug": "ace-combat-8-wings-of-theve"
+  },
+  {
+    "clave": "steam-1888160",
+    "appid": 1888160,
+    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
+    "descuento": 50,
+    "precio_normal": 47.99,
+    "precio": 23.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-11T14:59:56Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "fin_visto": null,
+    "slug": "armored-core-vi-fires-of-rubicon"
+  },
+  {
+    "clave": "steam-1149460",
+    "appid": 1149460,
+    "nombre": "ICARUS",
+    "descuento": 90,
+    "precio_normal": 19.49,
+    "precio": 1.94,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-15T13:53:23Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "fin_visto": null,
+    "slug": "icarus"
+  },
+  {
+    "clave": "steam-3585490",
+    "appid": 3585490,
+    "nombre": "Standard Procedures",
+    "descuento": 10,
+    "precio_normal": 5.79,
+    "precio": 5.21,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-26T18:00:23Z",
+    "vigente": true,
+    "visto_primero": "2026-12-16T21:01:28Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "fin_visto": null,
+    "slug": "standard-procedures"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 45.99,
+    "precio": 22.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-16T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-16T08:31:02Z",
+    "slug": "007-first-light",
+    "fin_visto": "2026-12-16T21:01:28Z"
   },
   {
     "clave": "steam-361420",
@@ -165,11 +203,11 @@
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-10T22:36:19Z",
     "visto_ultimo": "2026-12-16T08:31:02Z",
-    "fin_visto": null,
-    "slug": "astroneer"
+    "slug": "astroneer",
+    "fin_visto": "2026-12-16T21:01:28Z"
   },
   {
     "clave": "steam-5589670",
@@ -207,25 +245,6 @@
     "visto_primero": "2026-12-15T13:53:23Z",
     "visto_ultimo": "2026-12-15T13:53:23Z",
     "slug": "palworld",
-    "fin_visto": "2026-12-16T08:31:02Z"
-  },
-  {
-    "clave": "steam-1149460",
-    "appid": 1149460,
-    "nombre": "ICARUS",
-    "descuento": 90,
-    "precio_normal": 19.49,
-    "precio": 1.94,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-15T13:53:23Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
-    "slug": "icarus",
     "fin_visto": "2026-12-16T08:31:02Z"
   },
   {
@@ -425,24 +444,5 @@
     "visto_ultimo": "2026-12-09T11:15:33Z",
     "slug": "guns-of-eschaton",
     "fin_visto": "2026-12-10T02:57:59Z"
-  },
-  {
-    "clave": "steam-4139890",
-    "appid": 4139890,
-    "nombre": "TROLLHEIM: GNOMES",
-    "descuento": 20,
-    "precio_normal": 14.99,
-    "precio": 11.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-21T18:00:21Z",
-    "vigente": false,
-    "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-08T18:18:28Z",
-    "slug": "trollheim-gnomes",
-    "fin_visto": "2026-12-09T11:15:33Z"
   }
 ]
