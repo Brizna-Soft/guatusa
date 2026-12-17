@@ -91,6 +91,39 @@
       "edad": 0,
       "leido": "2026-11-01T21:45:15Z"
     },
+    "1084600": {
+      "appid": 1084600,
+      "nombre": "My Time at Sandrock",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie",
+        "Rol",
+        "Simuladores"
+      ],
+      "desarrollo": [
+        "Pathea Games"
+      ],
+      "anio": 2023,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Win 10",
+        "Procesador: Intel Core i3-2100 | AMD FX-6300",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: Nvidia GeForce GTX760 | AMD Radeon 7950",
+        "DirectX: Versión 11",
+        "Almacenamiento: 50 GB de espacio disponible",
+        "Notas adicionales: Recomiende instalar Sandrock en SSD; Los requisitos mínimos del sistema pueden cambiar en el futuro"
+      ],
+      "edad": 0,
+      "leido": "2026-12-17T22:01:43Z"
+    },
     "108600": {
       "appid": 108600,
       "nombre": "Project Zomboid",
@@ -366,6 +399,38 @@
       ],
       "edad": 17,
       "leido": "2026-11-20T13:21:34Z"
+    },
+    "1245620": {
+      "appid": 1245620,
+      "nombre": "ELDEN RING",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Rol"
+      ],
+      "desarrollo": [
+        "FromSoftware, Inc."
+      ],
+      "anio": 2022,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10",
+        "Procesador: INTEL CORE I5-8400 or AMD RYZEN 3 3300X",
+        "Memoria: 12 GB de RAM",
+        "Gráficos: NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB",
+        "DirectX: Versión 12",
+        "Almacenamiento: 60 GB de espacio disponible",
+        "Tarjeta de sonido: Windows Compatible Audio Device",
+        "Notas adicionales"
+      ],
+      "edad": 16,
+      "leido": "2026-12-17T22:01:44Z"
     },
     "1304930": {
       "appid": 1304930,
@@ -1458,7 +1523,7 @@
         "Notas adicionales: SSD recomendado"
       ],
       "edad": 0,
-      "leido": "2026-11-14T01:08:45Z"
+      "leido": "2026-12-17T22:01:45Z"
     },
     "2411200": {
       "appid": 2411200,
@@ -2631,7 +2696,7 @@
         "Notas adicionales: Requiere SSD."
       ],
       "edad": 0,
-      "leido": "2026-11-16T08:53:35Z"
+      "leido": "2026-12-17T22:01:46Z"
     },
     "3357650": {
       "appid": 3357650,
@@ -4467,6 +4532,37 @@
       "edad": 0,
       "leido": "2026-11-02T00:00:21Z"
     },
+    "814380": {
+      "appid": 814380,
+      "nombre": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura"
+      ],
+      "desarrollo": [
+        "FromSoftware, Inc."
+      ],
+      "anio": 2019,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": true,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows 7 64-bit | Windows 8 64-bit | Windows 10 64-bit",
+        "Procesador: Intel Core i3-2100 | AMD FX-6300",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 760 | AMD Radeon HD 7950",
+        "DirectX: Versión 11",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 25 GB de espacio disponible",
+        "Tarjeta de sonido: DirectX 11 Compatible"
+      ],
+      "edad": 17,
+      "leido": "2026-12-17T22:01:45Z"
+    },
     "821250": {
       "appid": 821250,
       "nombre": "Flotsam",
@@ -4617,6 +4713,10 @@
     "markofthedeep": {
       "appid": 1933370,
       "leido": "2026-11-19T19:07:48Z"
+    },
+    "mytimeatsandrock": {
+      "appid": 1084600,
+      "leido": "2026-12-17T22:01:32Z"
     },
     "overclockedahistoryofviolence": {
       "appid": 339850,

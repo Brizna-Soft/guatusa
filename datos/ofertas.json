@@ -1,22 +1,99 @@
 [
   {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 50,
-    "precio_normal": 29.99,
-    "precio": 14.99,
+    "clave": "steam-1245620",
+    "appid": 1245620,
+    "nombre": "ELDEN RING",
+    "descuento": 35,
+    "precio_normal": 47.99,
+    "precio": 31.19,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-17T18:00:00Z",
+    "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
     "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
+    "slug": "elden-ring"
+  },
+  {
+    "clave": "steam-1086940",
+    "appid": 1086940,
+    "nombre": "Baldur's Gate 3",
+    "descuento": 35,
+    "precio_normal": 34.99,
+    "precio": 22.74,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "fin_visto": null,
+    "slug": "baldurs-gate-3"
+  },
+  {
+    "clave": "steam-1174180",
+    "appid": 1174180,
+    "nombre": "Red Dead Redemption 2",
+    "descuento": 75,
+    "precio_normal": 59.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "fin_visto": null,
+    "slug": "red-dead-redemption-2"
+  },
+  {
+    "clave": "steam-814380",
+    "appid": 814380,
+    "nombre": "Sekiro™: Shadows Die Twice - GOTY Edition",
+    "descuento": 50,
+    "precio_normal": 59.99,
+    "precio": 29.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "fin_visto": null,
+    "slug": "sekiro-shadows-die-twice-goty-edition"
+  },
+  {
+    "clave": "steam-2406770",
+    "appid": 2406770,
+    "nombre": "Bodycam",
+    "descuento": 25,
+    "precio_normal": 17.99,
+    "precio": 13.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "fin_visto": null,
+    "slug": "bodycam"
   },
   {
     "clave": "steam-3764200",
@@ -30,50 +107,71 @@
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-17T18:00:00Z",
+    "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
     "fin_visto": null,
     "slug": "resident-evil-requiem"
   },
   {
-    "clave": "steam-2288340",
-    "appid": 2288340,
-    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
-    "descuento": 30,
-    "precio_normal": 55.99,
-    "precio": 39.19,
+    "clave": "steam-1091500",
+    "appid": 1091500,
+    "nombre": "Cyberpunk 2077",
+    "descuento": 70,
+    "precio_normal": 44.99,
+    "precio": 13.49,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg",
     "plataformas": [
-      "Windows"
+      "Windows",
+      "macOS"
     ],
-    "termina": "2026-12-17T18:00:00Z",
+    "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "visto_primero": "2026-11-27T16:37:28Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
     "fin_visto": null,
-    "slug": "ace-combat-8-wings-of-theve"
+    "slug": "cyberpunk-2077"
   },
   {
-    "clave": "steam-1888160",
-    "appid": 1888160,
-    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
-    "descuento": 50,
-    "precio_normal": 47.99,
-    "precio": 23.99,
+    "clave": "steam-3321460",
+    "appid": 3321460,
+    "nombre": "Crimson Desert Enhanced",
+    "descuento": 20,
+    "precio_normal": 69.99,
+    "precio": 55.99,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "fin_visto": null,
+    "slug": "crimson-desert-enhanced"
+  },
+  {
+    "clave": "steam-2215430",
+    "appid": 2215430,
+    "nombre": "Ghost of Tsushima: VERSIÓN DEL DIRECTOR",
+    "descuento": 50,
+    "precio_normal": 49.99,
+    "precio": 24.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-17T18:00:00Z",
+    "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
     "fin_visto": null,
-    "slug": "armored-core-vi-fires-of-rubicon"
+    "slug": "ghost-of-tsushima-version-del-director"
   },
   {
     "clave": "steam-5275590",
@@ -91,9 +189,85 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
     "fin_visto": null,
     "slug": "dirt-town"
+  },
+  {
+    "clave": "steam-4435490",
+    "appid": 4435490,
+    "nombre": "Call of Duty®: Modern Warfare® 4",
+    "descuento": 30,
+    "precio_normal": 69.99,
+    "precio": 48.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "fin_visto": null,
+    "slug": "call-of-duty-modern-warfare-4"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 50,
+    "precio_normal": 29.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "slug": "grand-theft-auto-v-enhanced",
+    "fin_visto": "2026-12-17T22:01:32Z"
+  },
+  {
+    "clave": "steam-2288340",
+    "appid": 2288340,
+    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
+    "descuento": 30,
+    "precio_normal": 55.99,
+    "precio": 39.19,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "slug": "ace-combat-8-wings-of-theve",
+    "fin_visto": "2026-12-17T22:01:32Z"
+  },
+  {
+    "clave": "steam-1888160",
+    "appid": 1888160,
+    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
+    "descuento": 50,
+    "precio_normal": 47.99,
+    "precio": 23.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-11T14:59:56Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "slug": "armored-core-vi-fires-of-rubicon",
+    "fin_visto": "2026-12-17T22:01:32Z"
   },
   {
     "clave": "steam-361420",
@@ -108,11 +282,11 @@
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-10T22:36:19Z",
     "visto_ultimo": "2026-12-17T12:58:24Z",
-    "fin_visto": null,
-    "slug": "astroneer"
+    "slug": "astroneer",
+    "fin_visto": "2026-12-17T22:01:32Z"
   },
   {
     "clave": "steam-5589670",
@@ -127,11 +301,11 @@
       "Windows"
     ],
     "termina": "2026-12-24T18:00:37Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-14T13:58:55Z",
     "visto_ultimo": "2026-12-17T12:58:24Z",
-    "fin_visto": null,
-    "slug": "stuck-on-me"
+    "slug": "stuck-on-me",
+    "fin_visto": "2026-12-17T22:01:32Z"
   },
   {
     "clave": "steam-3065800",
@@ -146,11 +320,11 @@
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-16T08:31:02Z",
     "visto_ultimo": "2026-12-17T12:58:24Z",
-    "fin_visto": null,
-    "slug": "marathon"
+    "slug": "marathon",
+    "fin_visto": "2026-12-17T22:01:32Z"
   },
   {
     "clave": "steam-1478500",
@@ -166,11 +340,11 @@
       "macOS"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-17T12:58:24Z",
     "visto_ultimo": "2026-12-17T12:58:24Z",
-    "fin_visto": null,
-    "slug": "big-walk"
+    "slug": "big-walk",
+    "fin_visto": "2026-12-17T22:01:32Z"
   },
   {
     "clave": "steam-4818880",
@@ -365,26 +539,6 @@
     "visto_ultimo": "2026-12-13T21:28:51Z",
     "slug": "spyro-reignited-trilogy",
     "fin_visto": "2026-12-14T13:58:55Z"
-  },
-  {
-    "clave": "steam-1091500",
-    "appid": 1091500,
-    "nombre": "Cyberpunk 2077",
-    "descuento": 70,
-    "precio_normal": 44.99,
-    "precio": 13.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-12-11T01:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-10T22:36:19Z",
-    "slug": "cyberpunk-2077",
-    "fin_visto": "2026-12-11T14:59:56Z"
   },
   {
     "clave": "steam-3797790",
