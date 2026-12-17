@@ -14,7 +14,7 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
     "fin_visto": null,
     "slug": "resident-evil-requiem"
   },
@@ -33,9 +33,66 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-2288340",
+    "appid": 2288340,
+    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
+    "descuento": 30,
+    "precio_normal": 55.99,
+    "precio": 39.19,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
+    "fin_visto": null,
+    "slug": "ace-combat-8-wings-of-theve"
+  },
+  {
+    "clave": "steam-3065800",
+    "appid": 3065800,
+    "nombre": "Marathon",
+    "descuento": 50,
+    "precio_normal": 27.99,
+    "precio": 13.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-16T08:31:02Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
+    "fin_visto": null,
+    "slug": "marathon"
+  },
+  {
+    "clave": "steam-1888160",
+    "appid": 1888160,
+    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
+    "descuento": 50,
+    "precio_normal": 47.99,
+    "precio": 23.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-11T14:59:56Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
+    "fin_visto": null,
+    "slug": "armored-core-vi-fires-of-rubicon"
   },
   {
     "clave": "steam-5275590",
@@ -53,104 +110,28 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
     "fin_visto": null,
     "slug": "dirt-town"
   },
   {
-    "clave": "steam-3156770",
-    "appid": 3156770,
-    "nombre": "Witchfire",
-    "descuento": 30,
-    "precio_normal": 20.0,
-    "precio": 14.0,
+    "clave": "steam-4818880",
+    "appid": 4818880,
+    "nombre": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+    "descuento": 20,
+    "precio_normal": 17.99,
+    "precio": 14.39,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg",
     "plataformas": [
       "Windows"
     ],
-    "termina": "2026-12-17T01:00:00Z",
+    "termina": "2026-12-30T18:00:08Z",
     "vigente": true,
-    "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "visto_primero": "2026-12-17T05:48:36Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
     "fin_visto": null,
-    "slug": "witchfire"
-  },
-  {
-    "clave": "steam-3065800",
-    "appid": 3065800,
-    "nombre": "Marathon",
-    "descuento": 50,
-    "precio_normal": 27.99,
-    "precio": 13.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-16T08:31:02Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
-    "fin_visto": null,
-    "slug": "marathon"
-  },
-  {
-    "clave": "steam-2288340",
-    "appid": 2288340,
-    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
-    "descuento": 30,
-    "precio_normal": 55.99,
-    "precio": 39.19,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
-    "fin_visto": null,
-    "slug": "ace-combat-8-wings-of-theve"
-  },
-  {
-    "clave": "steam-1888160",
-    "appid": 1888160,
-    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
-    "descuento": 50,
-    "precio_normal": 47.99,
-    "precio": 23.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
-    "fin_visto": null,
-    "slug": "armored-core-vi-fires-of-rubicon"
-  },
-  {
-    "clave": "steam-1149460",
-    "appid": 1149460,
-    "nombre": "ICARUS",
-    "descuento": 90,
-    "precio_normal": 19.49,
-    "precio": 1.94,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-15T13:53:23Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
-    "fin_visto": null,
-    "slug": "icarus"
+    "slug": "sakura-no-uta-to-dance-over-the-cherry-blossoms"
   },
   {
     "clave": "steam-3585490",
@@ -167,9 +148,66 @@
     "termina": "2026-12-26T18:00:23Z",
     "vigente": true,
     "visto_primero": "2026-12-16T21:01:28Z",
-    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
     "fin_visto": null,
     "slug": "standard-procedures"
+  },
+  {
+    "clave": "steam-3357650",
+    "appid": 3357650,
+    "nombre": "PRAGMATA",
+    "descuento": 34,
+    "precio_normal": 45.0,
+    "precio": 29.7,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T05:48:36Z",
+    "visto_ultimo": "2026-12-17T05:48:36Z",
+    "fin_visto": null,
+    "slug": "pragmata"
+  },
+  {
+    "clave": "steam-3156770",
+    "appid": 3156770,
+    "nombre": "Witchfire",
+    "descuento": 30,
+    "precio_normal": 20.0,
+    "precio": 14.0,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T01:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-11T14:59:56Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "slug": "witchfire",
+    "fin_visto": "2026-12-17T05:48:36Z"
+  },
+  {
+    "clave": "steam-1149460",
+    "appid": 1149460,
+    "nombre": "ICARUS",
+    "descuento": 90,
+    "precio_normal": 19.49,
+    "precio": 1.94,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-15T13:53:23Z",
+    "visto_ultimo": "2026-12-16T21:01:28Z",
+    "slug": "icarus",
+    "fin_visto": "2026-12-17T05:48:36Z"
   },
   {
     "clave": "steam-3768760",
@@ -404,45 +442,5 @@
     "visto_ultimo": "2026-12-10T02:57:59Z",
     "slug": "stage-tour",
     "fin_visto": "2026-12-10T22:36:19Z"
-  },
-  {
-    "clave": "steam-367520",
-    "appid": 367520,
-    "nombre": "Hollow Knight",
-    "descuento": 50,
-    "precio_normal": 4.99,
-    "precio": 2.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "termina": "2026-12-14T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
-    "slug": "hollow-knight",
-    "fin_visto": "2026-12-10T02:57:59Z"
-  },
-  {
-    "clave": "steam-3734220",
-    "appid": 3734220,
-    "nombre": "Guns of Eschaton",
-    "descuento": 10,
-    "precio_normal": 24.99,
-    "precio": 22.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-21T18:00:36Z",
-    "vigente": false,
-    "visto_primero": "2026-12-08T18:18:28Z",
-    "visto_ultimo": "2026-12-09T11:15:33Z",
-    "slug": "guns-of-eschaton",
-    "fin_visto": "2026-12-10T02:57:59Z"
   }
 ]

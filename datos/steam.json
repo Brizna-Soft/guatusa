@@ -3823,6 +3823,36 @@
       "edad": 0,
       "leido": "2026-11-13T01:16:52Z"
     },
+    "4818880": {
+      "appid": 4818880,
+      "nombre": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura"
+      ],
+      "desarrollo": [
+        "Makura"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": false,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 11",
+        "Procesador: Intel Core i3-10100Y / AMD Ryzen 3 3250U",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: Intel HD Graphics 615 / NVIDIA GeForce GT 1030 / AMD Radeon Pro 555",
+        "DirectX: Versión 11",
+        "Almacenamiento: 8 GB de espacio disponible",
+        "Notas adicionales: This game requires a mouse."
+      ],
+      "edad": 0,
+      "leido": "2026-12-17T05:48:44Z"
+    },
     "4876650": {
       "appid": 4876650,
       "nombre": "Nunca ordenes por color",
