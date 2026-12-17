@@ -1,24 +1,5 @@
 [
   {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-17T05:48:36Z",
-    "fin_visto": null,
-    "slug": "resident-evil-requiem"
-  },
-  {
     "clave": "steam-3240220",
     "appid": 3240220,
     "nombre": "Grand Theft Auto V Enhanced",
@@ -33,9 +14,28 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-17T05:48:36Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "fin_visto": null,
+    "slug": "resident-evil-requiem"
   },
   {
     "clave": "steam-2288340",
@@ -52,28 +52,9 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-17T05:48:36Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
     "fin_visto": null,
     "slug": "ace-combat-8-wings-of-theve"
-  },
-  {
-    "clave": "steam-3065800",
-    "appid": 3065800,
-    "nombre": "Marathon",
-    "descuento": 50,
-    "precio_normal": 27.99,
-    "precio": 13.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-16T08:31:02Z",
-    "visto_ultimo": "2026-12-17T05:48:36Z",
-    "fin_visto": null,
-    "slug": "marathon"
   },
   {
     "clave": "steam-1888160",
@@ -90,7 +71,7 @@
     "termina": "2026-12-17T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-17T05:48:36Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
     "fin_visto": null,
     "slug": "armored-core-vi-fires-of-rubicon"
   },
@@ -110,9 +91,86 @@
     "termina": "2026-12-18T18:00:35Z",
     "vigente": true,
     "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-17T05:48:36Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
     "fin_visto": null,
     "slug": "dirt-town"
+  },
+  {
+    "clave": "steam-361420",
+    "appid": 361420,
+    "nombre": "ASTRONEER",
+    "descuento": 90,
+    "precio_normal": 14.99,
+    "precio": 1.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-10T22:36:19Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "fin_visto": null,
+    "slug": "astroneer"
+  },
+  {
+    "clave": "steam-5589670",
+    "appid": 5589670,
+    "nombre": "Stuck On Me",
+    "descuento": 20,
+    "precio_normal": 2.99,
+    "precio": 2.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-24T18:00:37Z",
+    "vigente": true,
+    "visto_primero": "2026-12-14T13:58:55Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "fin_visto": null,
+    "slug": "stuck-on-me"
+  },
+  {
+    "clave": "steam-3065800",
+    "appid": 3065800,
+    "nombre": "Marathon",
+    "descuento": 50,
+    "precio_normal": 27.99,
+    "precio": 13.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-16T08:31:02Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "fin_visto": null,
+    "slug": "marathon"
+  },
+  {
+    "clave": "steam-1478500",
+    "appid": 1478500,
+    "nombre": "Big Walk",
+    "descuento": 25,
+    "precio_normal": 10.99,
+    "precio": 8.24,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2026-12-17T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T12:58:24Z",
+    "visto_ultimo": "2026-12-17T12:58:24Z",
+    "fin_visto": null,
+    "slug": "big-walk"
   },
   {
     "clave": "steam-4818880",
@@ -127,11 +185,11 @@
       "Windows"
     ],
     "termina": "2026-12-30T18:00:08Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-17T05:48:36Z",
     "visto_ultimo": "2026-12-17T05:48:36Z",
-    "fin_visto": null,
-    "slug": "sakura-no-uta-to-dance-over-the-cherry-blossoms"
+    "slug": "sakura-no-uta-to-dance-over-the-cherry-blossoms",
+    "fin_visto": "2026-12-17T12:58:24Z"
   },
   {
     "clave": "steam-3585490",
@@ -146,11 +204,11 @@
       "Windows"
     ],
     "termina": "2026-12-26T18:00:23Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-16T21:01:28Z",
     "visto_ultimo": "2026-12-17T05:48:36Z",
-    "fin_visto": null,
-    "slug": "standard-procedures"
+    "slug": "standard-procedures",
+    "fin_visto": "2026-12-17T12:58:24Z"
   },
   {
     "clave": "steam-3357650",
@@ -165,11 +223,11 @@
       "Windows"
     ],
     "termina": "2026-12-17T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-17T05:48:36Z",
     "visto_ultimo": "2026-12-17T05:48:36Z",
-    "fin_visto": null,
-    "slug": "pragmata"
+    "slug": "pragmata",
+    "fin_visto": "2026-12-17T12:58:24Z"
   },
   {
     "clave": "steam-3156770",
@@ -227,44 +285,6 @@
     "visto_ultimo": "2026-12-16T08:31:02Z",
     "slug": "007-first-light",
     "fin_visto": "2026-12-16T21:01:28Z"
-  },
-  {
-    "clave": "steam-361420",
-    "appid": 361420,
-    "nombre": "ASTRONEER",
-    "descuento": 90,
-    "precio_normal": 14.99,
-    "precio": 1.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
-    "slug": "astroneer",
-    "fin_visto": "2026-12-16T21:01:28Z"
-  },
-  {
-    "clave": "steam-5589670",
-    "appid": 5589670,
-    "nombre": "Stuck On Me",
-    "descuento": 20,
-    "precio_normal": 2.99,
-    "precio": 2.39,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-24T18:00:37Z",
-    "vigente": false,
-    "visto_primero": "2026-12-14T13:58:55Z",
-    "visto_ultimo": "2026-12-15T13:53:23Z",
-    "slug": "stuck-on-me",
-    "fin_visto": "2026-12-16T08:31:02Z"
   },
   {
     "clave": "steam-1623730",

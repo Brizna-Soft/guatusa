@@ -496,6 +496,33 @@
       "edad": 0,
       "leido": "2026-11-19T01:21:30Z"
     },
+    "1478500": {
+      "appid": 1478500,
+      "nombre": "Big Walk",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura"
+      ],
+      "desarrollo": [
+        "House House"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10",
+        "Procesador: Intel Core i7-7700K or AMD Ryzen 5 1600X",
+        "Memoria: 12 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 750 TI, 2GB or AMD Radeon R7 370, 2 GB or Intel Arc A380, 6 GB"
+      ],
+      "edad": 0,
+      "leido": "2026-12-17T12:58:33Z"
+    },
     "1551360": {
       "appid": 1551360,
       "nombre": "Forza Horizon 5",
