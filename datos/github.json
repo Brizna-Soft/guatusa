@@ -37,7 +37,7 @@
         "tamano": 108805052
       }
     ],
-    "leido": "2026-12-17T22:01:39Z"
+    "leido": "2026-12-18T05:17:42Z"
   },
   "Anuken/Mindustry": {
     "repo": "Anuken/Mindustry",
@@ -67,7 +67,7 @@
         "tamano": 19353710
       }
     ],
-    "leido": "2026-12-17T22:01:39Z"
+    "leido": "2026-12-18T05:17:42Z"
   },
   "audacity/audacity": {
     "repo": "audacity/audacity",
@@ -132,7 +132,7 @@
         "tamano": 1632
       }
     ],
-    "leido": "2026-12-17T22:01:41Z"
+    "leido": "2026-12-18T05:17:44Z"
   },
   "Brizna-Soft/atarraya": {
     "repo": "Brizna-Soft/atarraya",
@@ -152,7 +152,7 @@
         "tamano": 89
       }
     ],
-    "leido": "2026-12-17T22:01:37Z"
+    "leido": "2026-12-18T05:17:39Z"
   },
   "Brizna-Soft/chachalaca": {
     "repo": "Brizna-Soft/chachalaca",
@@ -172,7 +172,7 @@
         "tamano": 91
       }
     ],
-    "leido": "2026-12-17T22:01:38Z"
+    "leido": "2026-12-18T05:17:41Z"
   },
   "Brizna-Soft/guara": {
     "repo": "Brizna-Soft/guara",
@@ -192,7 +192,7 @@
         "tamano": 86
       }
     ],
-    "leido": "2026-12-17T22:01:38Z"
+    "leido": "2026-12-18T05:17:40Z"
   },
   "Brizna-Soft/hntorrent-descargas": {
     "repo": "Brizna-Soft/hntorrent-descargas",
@@ -232,7 +232,7 @@
         "tamano": 179
       }
     ],
-    "leido": "2026-12-17T22:01:38Z"
+    "leido": "2026-12-18T05:17:41Z"
   },
   "Brizna-Soft/jicaro": {
     "repo": "Brizna-Soft/jicaro",
@@ -257,7 +257,7 @@
         "tamano": 87
       }
     ],
-    "leido": "2026-12-17T22:01:37Z"
+    "leido": "2026-12-18T05:17:40Z"
   },
   "Brizna-Soft/mapache": {
     "repo": "Brizna-Soft/mapache",
@@ -277,7 +277,7 @@
         "tamano": 88
       }
     ],
-    "leido": "2026-12-17T22:01:37Z"
+    "leido": "2026-12-18T05:17:40Z"
   },
   "Brizna-Soft/mosquitero": {
     "repo": "Brizna-Soft/mosquitero",
@@ -307,7 +307,7 @@
         "tamano": 95
       }
     ],
-    "leido": "2026-12-17T22:01:38Z"
+    "leido": "2026-12-18T05:17:40Z"
   },
   "endless-sky/endless-sky": {
     "repo": "endless-sky/endless-sky",
@@ -347,7 +347,7 @@
         "tamano": 364425528
       }
     ],
-    "leido": "2026-12-17T22:01:39Z"
+    "leido": "2026-12-18T05:17:43Z"
   },
   "HandBrake/HandBrake": {
     "repo": "HandBrake/HandBrake",
@@ -487,7 +487,7 @@
         "tamano": 566
       }
     ],
-    "leido": "2026-12-17T22:01:41Z"
+    "leido": "2026-12-18T05:17:45Z"
   },
   "keepassxreboot/keepassxc": {
     "repo": "keepassxreboot/keepassxc",
@@ -752,52 +752,52 @@
         "tamano": 488
       }
     ],
-    "leido": "2026-12-17T22:01:40Z"
+    "leido": "2026-12-18T05:17:44Z"
   },
   "kovidgoyal/calibre": {
     "repo": "kovidgoyal/calibre",
-    "etiqueta": "v9.20.0",
-    "version": "9.20.0",
-    "fecha": "2026-12-04T03:56:44Z",
-    "url": "https://github.com/kovidgoyal/calibre/releases/tag/v9.20.0",
+    "etiqueta": "v9.21.0",
+    "version": "9.21.0",
+    "fecha": "2026-12-18T05:08:10Z",
+    "url": "https://github.com/kovidgoyal/calibre/releases/tag/v9.21.0",
     "archivos": [
       {
-        "nombre": "calibre-64bit-9.20.0.msi",
-        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-64bit-9.20.0.msi",
-        "tamano": 296718336
+        "nombre": "calibre-64bit-9.21.0.msi",
+        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-64bit-9.21.0.msi",
+        "tamano": 296878080
       },
       {
-        "nombre": "calibre-9.20.0-arm64.txz",
-        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0-arm64.txz",
-        "tamano": 234198436
+        "nombre": "calibre-9.21.0-arm64.txz",
+        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-9.21.0-arm64.txz",
+        "tamano": 234381644
       },
       {
-        "nombre": "calibre-9.20.0-x86_64.txz",
-        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0-x86_64.txz",
-        "tamano": 249492196
+        "nombre": "calibre-9.21.0-x86_64.txz",
+        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-9.21.0-x86_64.txz",
+        "tamano": 249736356
       },
       {
-        "nombre": "calibre-9.20.0.dmg",
-        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0.dmg",
-        "tamano": 414933747
+        "nombre": "calibre-9.21.0.dmg",
+        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-9.21.0.dmg",
+        "tamano": 419078666
       },
       {
-        "nombre": "calibre-9.20.0.tar.xz",
-        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0.tar.xz",
-        "tamano": 50430672
+        "nombre": "calibre-9.21.0.tar.xz",
+        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-9.21.0.tar.xz",
+        "tamano": 50252336
       },
       {
-        "nombre": "calibre-arm64-9.20.0.msi",
-        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-arm64-9.20.0.msi",
-        "tamano": 269877248
+        "nombre": "calibre-arm64-9.21.0.msi",
+        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-arm64-9.21.0.msi",
+        "tamano": 269778944
       },
       {
-        "nombre": "calibre-portable-installer-9.20.0.exe",
-        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-portable-installer-9.20.0.exe",
-        "tamano": 264527112
+        "nombre": "calibre-portable-installer-9.21.0.exe",
+        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-portable-installer-9.21.0.exe",
+        "tamano": 264791304
       }
     ],
-    "leido": "2026-12-17T22:01:41Z"
+    "leido": "2026-12-18T05:17:45Z"
   },
   "luanti-org/luanti": {
     "repo": "luanti-org/luanti",
@@ -857,7 +857,7 @@
         "tamano": 14353828
       }
     ],
-    "leido": "2026-12-17T22:01:39Z"
+    "leido": "2026-12-18T05:17:42Z"
   },
   "microsoft/PowerToys": {
     "repo": "microsoft/PowerToys",
@@ -902,7 +902,7 @@
         "tamano": 622730597
       }
     ],
-    "leido": "2026-12-17T22:01:42Z"
+    "leido": "2026-12-18T05:17:46Z"
   },
   "mltframework/shotcut": {
     "repo": "mltframework/shotcut",
@@ -967,7 +967,7 @@
         "tamano": 158283009
       }
     ],
-    "leido": "2026-12-17T22:01:41Z"
+    "leido": "2026-12-18T05:17:44Z"
   },
   "notepad-plus-plus/notepad-plus-plus": {
     "repo": "notepad-plus-plus/notepad-plus-plus",
@@ -1117,7 +1117,7 @@
         "tamano": 594
       }
     ],
-    "leido": "2026-12-17T22:01:42Z"
+    "leido": "2026-12-18T05:17:45Z"
   },
   "obsproject/obs-studio": {
     "repo": "obsproject/obs-studio",
@@ -1187,7 +1187,7 @@
         "tamano": 235774237
       }
     ],
-    "leido": "2026-12-17T22:01:41Z"
+    "leido": "2026-12-18T05:17:44Z"
   },
   "OpenTTD/OpenTTD": {
     "repo": "OpenTTD/OpenTTD",
@@ -1196,7 +1196,7 @@
     "fecha": "2026-04-04T19:56:48Z",
     "url": "https://github.com/OpenTTD/OpenTTD/releases/tag/15.3",
     "archivos": [],
-    "leido": "2026-12-17T22:01:39Z"
+    "leido": "2026-12-18T05:17:42Z"
   },
   "pbatard/rufus": {
     "repo": "pbatard/rufus",
@@ -1241,7 +1241,7 @@
         "tamano": 256
       }
     ],
-    "leido": "2026-12-17T22:01:42Z"
+    "leido": "2026-12-18T05:17:45Z"
   },
   "ShareX/ShareX": {
     "repo": "ShareX/ShareX",
@@ -1261,7 +1261,7 @@
         "tamano": 168213936
       }
     ],
-    "leido": "2026-12-17T22:01:42Z"
+    "leido": "2026-12-18T05:17:45Z"
   },
   "SuperTux/supertux": {
     "repo": "SuperTux/supertux",
@@ -1346,7 +1346,7 @@
         "tamano": 304126456
       }
     ],
-    "leido": "2026-12-17T22:01:40Z"
+    "leido": "2026-12-18T05:17:43Z"
   },
   "supertuxkart/stk-code": {
     "repo": "supertuxkart/stk-code",
@@ -1421,7 +1421,7 @@
         "tamano": 183727403
       }
     ],
-    "leido": "2026-12-17T22:01:38Z"
+    "leido": "2026-12-18T05:17:41Z"
   },
   "Warzone2100/warzone2100": {
     "repo": "Warzone2100/warzone2100",
@@ -1521,7 +1521,7 @@
         "tamano": 393747010
       }
     ],
-    "leido": "2026-12-17T22:01:40Z"
+    "leido": "2026-12-18T05:17:43Z"
   },
   "yairm210/Unciv": {
     "repo": "yairm210/Unciv",
@@ -1566,6 +1566,6 @@
         "tamano": 22840479
       }
     ],
-    "leido": "2026-12-17T22:01:40Z"
+    "leido": "2026-12-18T05:17:43Z"
   }
 }

@@ -91,6 +91,37 @@
       "edad": 0,
       "leido": "2026-11-01T21:45:15Z"
     },
+    "105600": {
+      "appid": 105600,
+      "nombre": "Terraria",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Indie",
+        "Rol"
+      ],
+      "desarrollo": [
+        "Re-Logic"
+      ],
+      "anio": 2011,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows XP / Vista / 7",
+        "Procesador: 1.6 GHz",
+        "Memoria: 512 MB de RAM",
+        "Disco Duro: 200 MB de espacio libre",
+        "Gráficos: Shader Model 1.1 con 128 MB de VRAM",
+        "DirectX®: 9.0c o posterior"
+      ],
+      "edad": 0,
+      "leido": "2026-12-18T05:17:47Z"
+    },
     "1084600": {
       "appid": 1084600,
       "nombre": "My Time at Sandrock",
@@ -1489,6 +1520,39 @@
       ],
       "edad": 0,
       "leido": "2026-11-16T19:02:18Z"
+    },
+    "2358720": {
+      "appid": 2358720,
+      "nombre": "Black Myth: Wukong",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Rol"
+      ],
+      "desarrollo": [
+        "Game Science"
+      ],
+      "anio": 2024,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10 64-bit",
+        "Procesador: Intel Core i5-8400 / AMD Ryzen 5 1600",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB",
+        "DirectX: Versión 11",
+        "Almacenamiento: 130 GB de espacio disponible",
+        "Tarjeta de sonido: Windows Compatible Audio Device",
+        "Notas adicionales: HDD Supported, SSD Recommended. The above specifications were tested with DLSS/FSR/XeSS enabled."
+      ],
+      "edad": 13,
+      "leido": "2026-12-18T05:17:47Z"
     },
     "2406770": {
       "appid": 2406770,
@@ -3395,6 +3459,36 @@
       ],
       "edad": 0,
       "leido": "2026-11-20T01:15:35Z"
+    },
+    "413150": {
+      "appid": 413150,
+      "nombre": "Stardew Valley",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Indie",
+        "Rol",
+        "Simuladores"
+      ],
+      "desarrollo": [
+        "ConcernedApe"
+      ],
+      "anio": 2016,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows Vista or greater",
+        "Procesador: 2 Ghz",
+        "Memoria: 2 GB de RAM",
+        "Gráficos: 256 mb video memory, shader model 3.0+",
+        "DirectX: Versión 10",
+        "Almacenamiento: 500 MB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-18T05:17:47Z"
     },
     "4139890": {
       "appid": 4139890,

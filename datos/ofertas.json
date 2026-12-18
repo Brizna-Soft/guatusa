@@ -1,5 +1,45 @@
 [
   {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
+  },
+  {
+    "clave": "steam-413150",
+    "appid": 413150,
+    "nombre": "Stardew Valley",
+    "descuento": 40,
+    "precio_normal": 4.99,
+    "precio": 2.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
+    "fin_visto": null,
+    "slug": "stardew-valley"
+  },
+  {
     "clave": "steam-1245620",
     "appid": 1245620,
     "nombre": "ELDEN RING",
@@ -14,7 +54,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
     "fin_visto": null,
     "slug": "elden-ring"
   },
@@ -34,47 +74,68 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
   },
   {
-    "clave": "steam-1174180",
-    "appid": 1174180,
-    "nombre": "Red Dead Redemption 2",
-    "descuento": 75,
+    "clave": "steam-2358720",
+    "appid": 2358720,
+    "nombre": "Black Myth: Wukong",
+    "descuento": 30,
     "precio_normal": 59.99,
-    "precio": 14.99,
+    "precio": 41.99,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
     "fin_visto": null,
-    "slug": "red-dead-redemption-2"
+    "slug": "black-myth-wukong"
   },
   {
-    "clave": "steam-814380",
-    "appid": 814380,
-    "nombre": "Sekiro™: Shadows Die Twice - GOTY Edition",
+    "clave": "steam-105600",
+    "appid": 105600,
+    "nombre": "Terraria",
     "descuento": 50,
-    "precio_normal": 59.99,
-    "precio": 29.99,
+    "precio_normal": 5.79,
+    "precio": 2.89,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
+    "fin_visto": null,
+    "slug": "terraria"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 50,
+    "precio_normal": 29.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
     "fin_visto": null,
-    "slug": "sekiro-shadows-die-twice-goty-edition"
+    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-2406770",
@@ -91,9 +152,47 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
     "fin_visto": null,
     "slug": "bodycam"
+  },
+  {
+    "clave": "steam-1174180",
+    "appid": 1174180,
+    "nombre": "Red Dead Redemption 2",
+    "descuento": 75,
+    "precio_normal": 59.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-18T05:17:34Z",
+    "fin_visto": null,
+    "slug": "red-dead-redemption-2"
+  },
+  {
+    "clave": "steam-814380",
+    "appid": 814380,
+    "nombre": "Sekiro™: Shadows Die Twice - GOTY Edition",
+    "descuento": 50,
+    "precio_normal": 59.99,
+    "precio": 29.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-17T22:01:32Z",
+    "slug": "sekiro-shadows-die-twice-goty-edition",
+    "fin_visto": "2026-12-18T05:17:34Z"
   },
   {
     "clave": "steam-3764200",
@@ -108,11 +207,11 @@
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-04T07:53:35Z",
     "visto_ultimo": "2026-12-17T22:01:32Z",
-    "fin_visto": null,
-    "slug": "resident-evil-requiem"
+    "slug": "resident-evil-requiem",
+    "fin_visto": "2026-12-18T05:17:34Z"
   },
   {
     "clave": "steam-1091500",
@@ -128,11 +227,11 @@
       "macOS"
     ],
     "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-11-27T16:37:28Z",
     "visto_ultimo": "2026-12-17T22:01:32Z",
-    "fin_visto": null,
-    "slug": "cyberpunk-2077"
+    "slug": "cyberpunk-2077",
+    "fin_visto": "2026-12-18T05:17:34Z"
   },
   {
     "clave": "steam-3321460",
@@ -148,11 +247,11 @@
       "macOS"
     ],
     "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-17T22:01:32Z",
     "visto_ultimo": "2026-12-17T22:01:32Z",
-    "fin_visto": null,
-    "slug": "crimson-desert-enhanced"
+    "slug": "crimson-desert-enhanced",
+    "fin_visto": "2026-12-18T05:17:34Z"
   },
   {
     "clave": "steam-2215430",
@@ -167,11 +266,11 @@
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-17T22:01:32Z",
     "visto_ultimo": "2026-12-17T22:01:32Z",
-    "fin_visto": null,
-    "slug": "ghost-of-tsushima-version-del-director"
+    "slug": "ghost-of-tsushima-version-del-director",
+    "fin_visto": "2026-12-18T05:17:34Z"
   },
   {
     "clave": "steam-5275590",
@@ -187,11 +286,11 @@
       "macOS"
     ],
     "termina": "2026-12-18T18:00:35Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-04T20:47:24Z",
     "visto_ultimo": "2026-12-17T22:01:32Z",
-    "fin_visto": null,
-    "slug": "dirt-town"
+    "slug": "dirt-town",
+    "fin_visto": "2026-12-18T05:17:34Z"
   },
   {
     "clave": "steam-4435490",
@@ -206,30 +305,11 @@
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-17T22:01:32Z",
     "visto_ultimo": "2026-12-17T22:01:32Z",
-    "fin_visto": null,
-    "slug": "call-of-duty-modern-warfare-4"
-  },
-  {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 50,
-    "precio_normal": 29.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
-    "slug": "grand-theft-auto-v-enhanced",
-    "fin_visto": "2026-12-17T22:01:32Z"
+    "slug": "call-of-duty-modern-warfare-4",
+    "fin_visto": "2026-12-18T05:17:34Z"
   },
   {
     "clave": "steam-2288340",
@@ -558,63 +638,5 @@
     "visto_ultimo": "2026-12-10T22:36:19Z",
     "slug": "abyssal-lapidary",
     "fin_visto": "2026-12-11T14:59:56Z"
-  },
-  {
-    "clave": "steam-275850",
-    "appid": 275850,
-    "nombre": "No Man's Sky",
-    "descuento": 60,
-    "precio_normal": 26.99,
-    "precio": 10.79,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-12-16T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-10T02:57:59Z",
-    "visto_ultimo": "2026-12-10T02:57:59Z",
-    "slug": "no-mans-sky",
-    "fin_visto": "2026-12-10T22:36:19Z"
-  },
-  {
-    "clave": "steam-2668510",
-    "appid": 2668510,
-    "nombre": "Red Dead Redemption",
-    "descuento": 60,
-    "precio_normal": 49.99,
-    "precio": 19.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-08T01:57:14Z",
-    "visto_ultimo": "2026-12-10T02:57:59Z",
-    "slug": "red-dead-redemption",
-    "fin_visto": "2026-12-10T22:36:19Z"
-  },
-  {
-    "clave": "steam-4452700",
-    "appid": 4452700,
-    "nombre": "STAGE TOUR",
-    "descuento": 10,
-    "precio_normal": 29.99,
-    "precio": 26.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-10T17:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-10T02:57:59Z",
-    "visto_ultimo": "2026-12-10T02:57:59Z",
-    "slug": "stage-tour",
-    "fin_visto": "2026-12-10T22:36:19Z"
   }
 ]
