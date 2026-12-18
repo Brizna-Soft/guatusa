@@ -527,7 +527,7 @@
         "Notas adicionales: SSD (Preferred)"
       ],
       "edad": 0,
-      "leido": "2026-11-01T21:45:20Z"
+      "leido": "2026-12-18T12:40:27Z"
     },
     "1426210": {
       "appid": 1426210,
@@ -4625,6 +4625,37 @@
       ],
       "edad": 0,
       "leido": "2026-11-02T00:00:21Z"
+    },
+    "728880": {
+      "appid": 728880,
+      "nombre": "Overcooked! 2",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Casual",
+        "Indie"
+      ],
+      "desarrollo": [
+        "Ghost Town Games Ltd.",
+        "Team17"
+      ],
+      "anio": 2018,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: WIN7-64 bit",
+        "Procesador: Intel i3-2100 / AMD A8-5600k",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: GeForce GTX 630 / Radeon HD 6570",
+        "DirectX: Versión 11",
+        "Almacenamiento: 3 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-18T12:40:28Z"
     },
     "814380": {
       "appid": 814380,
