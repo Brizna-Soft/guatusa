@@ -686,6 +686,35 @@
       "edad": 17,
       "leido": "2026-11-20T01:15:34Z"
     },
+    "1599600": {
+      "appid": 1599600,
+      "nombre": "PlateUp!",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Casual",
+        "Indie",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "It's happening"
+      ],
+      "anio": 2022,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Procesador: Quad Core I5 or AMD equivalent",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: Intel HD Graphics 530 or AMD equivalent",
+        "Almacenamiento: 2 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-18T21:56:57Z"
+    },
     "1623730": {
       "appid": 1623730,
       "nombre": "Palworld",
@@ -4563,6 +4592,37 @@
       "edad": 0,
       "leido": "2026-12-14T13:59:06Z"
     },
+    "5711280": {
+      "appid": 5711280,
+      "nombre": "Vampire Party",
+      "tipo": "game",
+      "gratis": true,
+      "generos": [
+        "Acción",
+        "Casual"
+      ],
+      "desarrollo": [
+        "poncle"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": false,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10 64-bit (version 21H1 or newer)",
+        "Procesador: Intel Core i3-4130 / AMD FX-6300 or equivalent (x64 with SSE2)",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 620, 2 GB VRAM",
+        "DirectX: Versión 11",
+        "Almacenamiento: 2 GB de espacio disponible",
+        "Notas adicionales: Controllers recommended for local multiplayer."
+      ],
+      "edad": 0,
+      "leido": "2026-12-18T21:56:56Z"
+    },
     "648800": {
       "appid": 648800,
       "nombre": "Raft",
@@ -4657,6 +4717,38 @@
       "edad": 0,
       "leido": "2026-12-18T12:40:28Z"
     },
+    "738520": {
+      "appid": 738520,
+      "nombre": "Breathedge",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Indie",
+        "Simuladores"
+      ],
+      "desarrollo": [
+        "RedRuins Softworks"
+      ],
+      "anio": 2021,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: 7, 8, 10 (x64)",
+        "Procesador: Intel core i3 (3rd generation)",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: GeForce GTX 660",
+        "DirectX: Versión 10",
+        "Almacenamiento: 7 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-18T21:56:59Z"
+    },
     "814380": {
       "appid": 814380,
       "nombre": "Sekiro™: Shadows Die Twice - GOTY Edition",
@@ -4717,6 +4809,37 @@
       "edad": 0,
       "leido": "2026-11-05T19:01:47Z"
     },
+    "834740": {
+      "appid": 834740,
+      "nombre": "Circle Empires",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Casual",
+        "Indie",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "Luminous"
+      ],
+      "anio": 2018,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Microsoft Windows 7 SP1, Windows 8, Windows 10",
+        "Procesador: 1,7GHz dual core",
+        "Memoria: 3 GB de RAM",
+        "Gráficos: Intel/AMD Integrated Graphics, 1GB de VRAM",
+        "DirectX: Versión 11",
+        "Almacenamiento: 1 GB de espacio disponible",
+        "Notas adicionales: Los requisitos del sistema pueden sufrir cambios."
+      ],
+      "edad": 0,
+      "leido": "2026-12-18T21:56:58Z"
+    },
     "996580": {
       "appid": 996580,
       "nombre": "Spyro™ Reignited Trilogy",
@@ -4763,6 +4886,10 @@
       "appid": 0,
       "leido": "2026-11-26T19:08:01Z"
     },
+    "breathedge": {
+      "appid": 738520,
+      "leido": "2026-12-18T21:56:49Z"
+    },
     "bunnyhop": {
       "appid": 0,
       "leido": "2026-12-15T13:53:23Z"
@@ -4770,6 +4897,10 @@
     "callofjuarezgunslinger": {
       "appid": 204450,
       "leido": "2026-12-10T02:57:59Z"
+    },
+    "circleempires": {
+      "appid": 834740,
+      "leido": "2026-12-18T21:56:49Z"
     },
     "contractorthecleanuppart2": {
       "appid": 0,
@@ -4851,6 +4982,10 @@
       "appid": 0,
       "leido": "2026-12-10T02:57:59Z"
     },
+    "plateup": {
+      "appid": 1599600,
+      "leido": "2026-12-18T21:56:49Z"
+    },
     "quiztopiatheultimatetrivia": {
       "appid": 2912680,
       "leido": "2026-11-01T21:45:08Z"
@@ -4866,6 +5001,10 @@
     "strangeantiquities": {
       "appid": 2885870,
       "leido": "2026-12-04T07:53:35Z"
+    },
+    "vampireparty": {
+      "appid": 5711280,
+      "leido": "2026-12-18T21:56:49Z"
     },
     "verticaldropheroeshdsteam": {
       "appid": 0,
