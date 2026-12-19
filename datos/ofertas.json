@@ -14,7 +14,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
     "fin_visto": null,
     "slug": "elden-ring"
   },
@@ -34,28 +34,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
-    "fin_visto": null,
-    "slug": "it-takes-two"
   },
   {
     "clave": "steam-1174180",
@@ -72,30 +53,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
-  },
-  {
-    "clave": "steam-413150",
-    "appid": 413150,
-    "nombre": "Stardew Valley",
-    "descuento": 40,
-    "precio_normal": 4.99,
-    "precio": 2.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
-    "fin_visto": null,
-    "slug": "stardew-valley"
   },
   {
     "clave": "steam-2406770",
@@ -112,28 +72,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
     "fin_visto": null,
     "slug": "bodycam"
-  },
-  {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 50,
-    "precio_normal": 29.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-1091500",
@@ -151,9 +92,66 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 50,
+    "precio_normal": 29.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "fin_visto": null,
+    "slug": "resident-evil-requiem"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 39.99,
+    "precio": 19.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "fin_visto": null,
+    "slug": "007-first-light"
   },
   {
     "clave": "steam-1326470",
@@ -170,7 +168,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-18T12:40:19Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
     "fin_visto": null,
     "slug": "sons-of-the-forest"
   },
@@ -189,7 +187,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
     "fin_visto": null,
     "slug": "call-of-duty-modern-warfare-4"
   },
@@ -208,9 +206,49 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-19T17:00:18Z",
-    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
     "fin_visto": null,
     "slug": "ea-sports-fc-27"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "slug": "it-takes-two",
+    "fin_visto": "2026-12-19T21:14:33Z"
+  },
+  {
+    "clave": "steam-413150",
+    "appid": 413150,
+    "nombre": "Stardew Valley",
+    "descuento": 40,
+    "precio_normal": 4.99,
+    "precio": 2.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-19T17:00:18Z",
+    "slug": "stardew-valley",
+    "fin_visto": "2026-12-19T21:14:33Z"
   },
   {
     "clave": "steam-2358720",
@@ -248,25 +286,6 @@
     "visto_primero": "2026-12-17T22:01:32Z",
     "visto_ultimo": "2026-12-18T21:56:49Z",
     "slug": "sekiro-shadows-die-twice-goty-edition",
-    "fin_visto": "2026-12-19T05:07:12Z"
-  },
-  {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-18T21:56:49Z",
-    "slug": "resident-evil-requiem",
     "fin_visto": "2026-12-19T05:07:12Z"
   },
   {
@@ -579,25 +598,6 @@
     "visto_ultimo": "2026-12-16T21:01:28Z",
     "slug": "icarus",
     "fin_visto": "2026-12-17T05:48:36Z"
-  },
-  {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 45.99,
-    "precio": 22.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-16T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-16T08:31:02Z",
-    "slug": "007-first-light",
-    "fin_visto": "2026-12-16T21:01:28Z"
   },
   {
     "clave": "steam-1623730",
