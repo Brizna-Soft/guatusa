@@ -749,6 +749,36 @@
       "edad": 0,
       "leido": "2026-12-15T13:53:33Z"
     },
+    "1675830": {
+      "appid": 1675830,
+      "nombre": "1000xRESIST",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "desarrollo": [
+        "sunset visitor 斜陽過客"
+      ],
+      "anio": 2024,
+      "idiomas": {
+        "texto_es": false,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10, 11",
+        "Procesador: Intel Core i5",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: GTX 1650, 3 GB VRAM",
+        "Almacenamiento: 10 GB de espacio disponible",
+        "Tarjeta de sonido: Realtek Audio"
+      ],
+      "edad": 0,
+      "leido": "2026-12-19T17:00:25Z"
+    },
     "1677110": {
       "appid": 1677110,
       "nombre": "Lightyear Frontier",
@@ -4874,6 +4904,10 @@
     }
   },
   "nombres": {
+    "1000xresist": {
+      "appid": 1675830,
+      "leido": "2026-12-19T17:00:18Z"
+    },
     "anewbeginningfinalcut": {
       "appid": 105000,
       "leido": "2026-11-01T21:45:08Z"
