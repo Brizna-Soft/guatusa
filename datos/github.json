@@ -37,7 +37,7 @@
         "tamano": 108805052
       }
     ],
-    "leido": "2026-12-20T12:09:26Z"
+    "leido": "2026-12-20T21:34:15Z"
   },
   "Anuken/Mindustry": {
     "repo": "Anuken/Mindustry",
@@ -67,7 +67,7 @@
         "tamano": 19353710
       }
     ],
-    "leido": "2026-12-20T12:09:25Z"
+    "leido": "2026-12-20T21:34:15Z"
   },
   "audacity/audacity": {
     "repo": "audacity/audacity",
@@ -132,7 +132,7 @@
         "tamano": 1632
       }
     ],
-    "leido": "2026-12-20T12:09:27Z"
+    "leido": "2026-12-20T21:34:16Z"
   },
   "Brizna-Soft/atarraya": {
     "repo": "Brizna-Soft/atarraya",
@@ -152,7 +152,7 @@
         "tamano": 89
       }
     ],
-    "leido": "2026-12-20T12:09:24Z"
+    "leido": "2026-12-20T21:34:13Z"
   },
   "Brizna-Soft/chachalaca": {
     "repo": "Brizna-Soft/chachalaca",
@@ -172,7 +172,7 @@
         "tamano": 91
       }
     ],
-    "leido": "2026-12-20T12:09:25Z"
+    "leido": "2026-12-20T21:34:14Z"
   },
   "Brizna-Soft/guara": {
     "repo": "Brizna-Soft/guara",
@@ -192,7 +192,7 @@
         "tamano": 86
       }
     ],
-    "leido": "2026-12-20T12:09:24Z"
+    "leido": "2026-12-20T21:34:14Z"
   },
   "Brizna-Soft/hntorrent-descargas": {
     "repo": "Brizna-Soft/hntorrent-descargas",
@@ -232,7 +232,7 @@
         "tamano": 179
       }
     ],
-    "leido": "2026-12-20T12:09:25Z"
+    "leido": "2026-12-20T21:34:14Z"
   },
   "Brizna-Soft/jicaro": {
     "repo": "Brizna-Soft/jicaro",
@@ -257,7 +257,7 @@
         "tamano": 87
       }
     ],
-    "leido": "2026-12-20T12:09:24Z"
+    "leido": "2026-12-20T21:34:13Z"
   },
   "Brizna-Soft/mapache": {
     "repo": "Brizna-Soft/mapache",
@@ -277,7 +277,7 @@
         "tamano": 88
       }
     ],
-    "leido": "2026-12-20T12:09:24Z"
+    "leido": "2026-12-20T21:34:13Z"
   },
   "Brizna-Soft/mosquitero": {
     "repo": "Brizna-Soft/mosquitero",
@@ -307,7 +307,7 @@
         "tamano": 95
       }
     ],
-    "leido": "2026-12-20T12:09:24Z"
+    "leido": "2026-12-20T21:34:14Z"
   },
   "endless-sky/endless-sky": {
     "repo": "endless-sky/endless-sky",
@@ -347,147 +347,147 @@
         "tamano": 364425528
       }
     ],
-    "leido": "2026-12-20T12:09:26Z"
+    "leido": "2026-12-20T21:34:15Z"
   },
   "HandBrake/HandBrake": {
     "repo": "HandBrake/HandBrake",
-    "etiqueta": "1.11.2",
-    "version": "1.11.2",
-    "fecha": "2026-06-07T19:08:25Z",
-    "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.2",
+    "etiqueta": "1.12.0",
+    "version": "1.12.0",
+    "fecha": "2026-12-20T19:02:19Z",
+    "url": "https://github.com/HandBrake/HandBrake/releases/tag/1.12.0",
     "archivos": [
       {
-        "nombre": "HandBrake-1.11.2-arm64-Win_GUI.exe",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.exe",
-        "tamano": 18595792
+        "nombre": "HandBrake-1.12.0-arm64-Win_GUI.exe",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.exe",
+        "tamano": 19820264
       },
       {
-        "nombre": "HandBrake-1.11.2-arm64-Win_GUI.exe.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.exe.sig",
+        "nombre": "HandBrake-1.12.0-arm64-Win_GUI.exe.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.exe.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrake-1.11.2-arm64-Win_GUI.zip",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.zip",
-        "tamano": 27418450
+        "nombre": "HandBrake-1.12.0-arm64-Win_GUI.zip",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.zip",
+        "tamano": 28963737
       },
       {
-        "nombre": "HandBrake-1.11.2-arm64-Win_GUI.zip.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.zip.sig",
+        "nombre": "HandBrake-1.12.0-arm64-Win_GUI.zip.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.zip.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrake-1.11.2-source.tar.bz2",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-source.tar.bz2",
-        "tamano": 11761530
+        "nombre": "HandBrake-1.12.0-source.tar.bz2",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-source.tar.bz2",
+        "tamano": 11834582
       },
       {
-        "nombre": "HandBrake-1.11.2-source.tar.bz2.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-source.tar.bz2.sig",
+        "nombre": "HandBrake-1.12.0-source.tar.bz2.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-source.tar.bz2.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrake-1.11.2-x86_64-Win_GUI.exe",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
-        "tamano": 25331264
+        "nombre": "HandBrake-1.12.0-x86_64-Win_GUI.exe",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe",
+        "tamano": 26790128
       },
       {
-        "nombre": "HandBrake-1.11.2-x86_64-Win_GUI.exe.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe.sig",
+        "nombre": "HandBrake-1.12.0-x86_64-Win_GUI.exe.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrake-1.11.2-x86_64-Win_GUI.zip",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.zip",
-        "tamano": 34937681
+        "nombre": "HandBrake-1.12.0-x86_64-Win_GUI.zip",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.zip",
+        "tamano": 36891345
       },
       {
-        "nombre": "HandBrake-1.11.2-x86_64-Win_GUI.zip.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.zip.sig",
+        "nombre": "HandBrake-1.12.0-x86_64-Win_GUI.zip.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.zip.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrake-1.11.2-x86_64.flatpak",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64.flatpak",
-        "tamano": 29772536
+        "nombre": "HandBrake-1.12.0-x86_64.flatpak",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64.flatpak",
+        "tamano": 33169880
       },
       {
-        "nombre": "HandBrake-1.11.2-x86_64.flatpak.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64.flatpak.sig",
+        "nombre": "HandBrake-1.12.0-x86_64.flatpak.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64.flatpak.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrake-1.11.2.dmg",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2.dmg",
-        "tamano": 47978117
+        "nombre": "HandBrake-1.12.0.dmg",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0.dmg",
+        "tamano": 51164193
       },
       {
-        "nombre": "HandBrake-1.11.2.dmg.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2.dmg.sig",
+        "nombre": "HandBrake-1.12.0.dmg.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0.dmg.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrake.Plugin.IntelMediaSDK-1.11.2-x86_64.flatpak",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake.Plugin.IntelMediaSDK-1.11.2-x86_64.flatpak",
-        "tamano": 13242872
+        "nombre": "HandBrake.Plugin.IntelMediaSDK-1.12.0-x86_64.flatpak",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake.Plugin.IntelMediaSDK-1.12.0-x86_64.flatpak",
+        "tamano": 14300512
       },
       {
-        "nombre": "HandBrake.Plugin.IntelMediaSDK-1.11.2-x86_64.flatpak.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake.Plugin.IntelMediaSDK-1.11.2-x86_64.flatpak.sig",
+        "nombre": "HandBrake.Plugin.IntelMediaSDK-1.12.0-x86_64.flatpak.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake.Plugin.IntelMediaSDK-1.12.0-x86_64.flatpak.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrakeCLI-1.11.2-win-aarch64.zip",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2-win-aarch64.zip",
-        "tamano": 19316730
+        "nombre": "HandBrakeCLI-1.12.0-win-aarch64.zip",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0-win-aarch64.zip",
+        "tamano": 20443202
       },
       {
-        "nombre": "HandBrakeCLI-1.11.2-win-aarch64.zip.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2-win-aarch64.zip.sig",
+        "nombre": "HandBrakeCLI-1.12.0-win-aarch64.zip.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0-win-aarch64.zip.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrakeCLI-1.11.2-win-x86_64.zip",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2-win-x86_64.zip",
-        "tamano": 25721458
+        "nombre": "HandBrakeCLI-1.12.0-win-x86_64.zip",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0-win-x86_64.zip",
+        "tamano": 27263814
       },
       {
-        "nombre": "HandBrakeCLI-1.11.2-win-x86_64.zip.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2-win-x86_64.zip.sig",
+        "nombre": "HandBrakeCLI-1.12.0-win-x86_64.zip.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0-win-x86_64.zip.sig",
         "tamano": 566
       },
       {
-        "nombre": "HandBrakeCLI-1.11.2.dmg",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2.dmg",
-        "tamano": 38186738
+        "nombre": "HandBrakeCLI-1.12.0.dmg",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0.dmg",
+        "tamano": 39832949
       },
       {
-        "nombre": "HandBrakeCLI-1.11.2.dmg.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2.dmg.sig",
+        "nombre": "HandBrakeCLI-1.12.0.dmg.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0.dmg.sig",
         "tamano": 566
       },
       {
-        "nombre": "LibHB-1.11.2-win-aarch64.zip",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/LibHB-1.11.2-win-aarch64.zip",
-        "tamano": 19617953
+        "nombre": "LibHB-1.12.0-win-aarch64.zip",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/LibHB-1.12.0-win-aarch64.zip",
+        "tamano": 20721765
       },
       {
-        "nombre": "LibHB-1.11.2-win-aarch64.zip.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/LibHB-1.11.2-win-aarch64.zip.sig",
+        "nombre": "LibHB-1.12.0-win-aarch64.zip.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/LibHB-1.12.0-win-aarch64.zip.sig",
         "tamano": 566
       },
       {
-        "nombre": "LibHB-1.11.2-win-x86_64.zip",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/LibHB-1.11.2-win-x86_64.zip",
-        "tamano": 26207897
+        "nombre": "LibHB-1.12.0-win-x86_64.zip",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/LibHB-1.12.0-win-x86_64.zip",
+        "tamano": 27698553
       },
       {
-        "nombre": "LibHB-1.11.2-win-x86_64.zip.sig",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/LibHB-1.11.2-win-x86_64.zip.sig",
+        "nombre": "LibHB-1.12.0-win-x86_64.zip.sig",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/LibHB-1.12.0-win-x86_64.zip.sig",
         "tamano": 566
       }
     ],
-    "leido": "2026-12-20T12:09:28Z"
+    "leido": "2026-12-20T21:34:17Z"
   },
   "keepassxreboot/keepassxc": {
     "repo": "keepassxreboot/keepassxc",
@@ -752,7 +752,7 @@
         "tamano": 488
       }
     ],
-    "leido": "2026-12-20T12:09:27Z"
+    "leido": "2026-12-20T21:34:16Z"
   },
   "kovidgoyal/calibre": {
     "repo": "kovidgoyal/calibre",
@@ -797,7 +797,7 @@
         "tamano": 264791304
       }
     ],
-    "leido": "2026-12-20T12:09:28Z"
+    "leido": "2026-12-20T21:34:17Z"
   },
   "luanti-org/luanti": {
     "repo": "luanti-org/luanti",
@@ -857,7 +857,7 @@
         "tamano": 14353828
       }
     ],
-    "leido": "2026-12-20T12:09:25Z"
+    "leido": "2026-12-20T21:34:14Z"
   },
   "microsoft/PowerToys": {
     "repo": "microsoft/PowerToys",
@@ -902,7 +902,7 @@
         "tamano": 622730597
       }
     ],
-    "leido": "2026-12-20T12:09:28Z"
+    "leido": "2026-12-20T21:34:17Z"
   },
   "mltframework/shotcut": {
     "repo": "mltframework/shotcut",
@@ -967,7 +967,7 @@
         "tamano": 158283009
       }
     ],
-    "leido": "2026-12-20T12:09:27Z"
+    "leido": "2026-12-20T21:34:16Z"
   },
   "notepad-plus-plus/notepad-plus-plus": {
     "repo": "notepad-plus-plus/notepad-plus-plus",
@@ -1117,7 +1117,7 @@
         "tamano": 594
       }
     ],
-    "leido": "2026-12-20T12:09:28Z"
+    "leido": "2026-12-20T21:34:17Z"
   },
   "obsproject/obs-studio": {
     "repo": "obsproject/obs-studio",
@@ -1187,7 +1187,7 @@
         "tamano": 235774237
       }
     ],
-    "leido": "2026-12-20T12:09:27Z"
+    "leido": "2026-12-20T21:34:16Z"
   },
   "OpenTTD/OpenTTD": {
     "repo": "OpenTTD/OpenTTD",
@@ -1196,7 +1196,7 @@
     "fecha": "2026-12-19T12:21:10Z",
     "url": "https://github.com/OpenTTD/OpenTTD/releases/tag/16.0",
     "archivos": [],
-    "leido": "2026-12-20T12:09:25Z"
+    "leido": "2026-12-20T21:34:15Z"
   },
   "pbatard/rufus": {
     "repo": "pbatard/rufus",
@@ -1241,7 +1241,7 @@
         "tamano": 256
       }
     ],
-    "leido": "2026-12-20T12:09:28Z"
+    "leido": "2026-12-20T21:34:17Z"
   },
   "ShareX/ShareX": {
     "repo": "ShareX/ShareX",
@@ -1261,7 +1261,7 @@
         "tamano": 168213936
       }
     ],
-    "leido": "2026-12-20T12:09:28Z"
+    "leido": "2026-12-20T21:34:17Z"
   },
   "SuperTux/supertux": {
     "repo": "SuperTux/supertux",
@@ -1346,7 +1346,7 @@
         "tamano": 304126456
       }
     ],
-    "leido": "2026-12-20T12:09:26Z"
+    "leido": "2026-12-20T21:34:16Z"
   },
   "supertuxkart/stk-code": {
     "repo": "supertuxkart/stk-code",
@@ -1421,7 +1421,7 @@
         "tamano": 183727403
       }
     ],
-    "leido": "2026-12-20T12:09:25Z"
+    "leido": "2026-12-20T21:34:14Z"
   },
   "Warzone2100/warzone2100": {
     "repo": "Warzone2100/warzone2100",
@@ -1521,7 +1521,7 @@
         "tamano": 393747010
       }
     ],
-    "leido": "2026-12-20T12:09:26Z"
+    "leido": "2026-12-20T21:34:15Z"
   },
   "yairm210/Unciv": {
     "repo": "yairm210/Unciv",
@@ -1566,6 +1566,6 @@
         "tamano": 22840479
       }
     ],
-    "leido": "2026-12-20T12:09:26Z"
+    "leido": "2026-12-20T21:34:15Z"
   }
 }
