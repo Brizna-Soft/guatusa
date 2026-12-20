@@ -1,5 +1,26 @@
 [
   {
+    "clave": "gp-3900",
+    "id": 3900,
+    "nombre": "Bebok Invasion",
+    "tienda": "xbox",
+    "tienda_texto": "Xbox",
+    "plataformas": "PC, Xbox Series X|S, Xbox One",
+    "valor": 4.49,
+    "imagen": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
+    "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
+    "url_fuente": "https://www.gamerpower.com/bebok-invasion-xbox-giveaway",
+    "publicado": "2026-12-20T00:55:28Z",
+    "termina": null,
+    "es_clave": false,
+    "es_paquete": false,
+    "vigente": true,
+    "visto_primero": "2026-12-20T04:55:42Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
+    "fin_visto": null,
+    "slug": "bebok-invasion"
+  },
+  {
     "clave": "gp-3899",
     "id": 3899,
     "nombre": "1000xRESIST",
@@ -16,30 +37,9 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-19T17:00:18Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "1000xresist"
-  },
-  {
-    "clave": "gp-3898",
-    "id": 3898,
-    "nombre": "Town of illustive",
-    "tienda": "stove",
-    "tienda_texto": "STOVE",
-    "plataformas": "PC",
-    "valor": 9.99,
-    "imagen": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
-    "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
-    "url_fuente": "https://www.gamerpower.com/town-of-illustive-stove-giveaway",
-    "publicado": "2026-12-19T17:00:47Z",
-    "termina": "2026-12-21T05:59:00Z",
-    "es_clave": false,
-    "es_paquete": false,
-    "vigente": true,
-    "visto_primero": "2026-12-19T17:00:18Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
-    "fin_visto": null,
-    "slug": "town-of-illustive"
   },
   {
     "clave": "gp-3896",
@@ -58,7 +58,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-18T21:56:49Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "vampire-party"
   },
@@ -79,7 +79,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-18T21:56:49Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "circle-empires"
   },
@@ -100,7 +100,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "the-dark-meadow"
   },
@@ -121,7 +121,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-16T08:31:02Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "courier-of-the-dead"
   },
@@ -142,7 +142,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-15T13:53:23Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "bunnyhop"
   },
@@ -163,7 +163,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-12T09:30:47Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "will-glow-the-wisp"
   },
@@ -184,7 +184,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-10T02:57:59Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "ttpk"
   },
@@ -205,7 +205,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-10T02:57:59Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "pinlody-midnight-gold"
   },
@@ -226,7 +226,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-10T02:57:59Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "wondering-heart"
   },
@@ -247,7 +247,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-28T01:27:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "rulebound"
   },
@@ -268,7 +268,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "mysterious-house"
   },
@@ -289,7 +289,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "my-darkest-witch"
   },
@@ -310,7 +310,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-16T21:01:28Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "molokaust"
   },
@@ -331,7 +331,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "ancient-evil"
   },
@@ -352,7 +352,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "last-room"
   },
@@ -373,7 +373,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "best-plumber"
   },
@@ -394,7 +394,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "battle-ram"
   },
@@ -415,7 +415,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "leaper"
   },
@@ -436,7 +436,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "dwarven-realms"
   },
@@ -457,7 +457,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "gigabash"
   },
@@ -478,7 +478,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "sharknado-vr"
   },
@@ -499,9 +499,30 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "visto_ultimo": "2026-12-20T04:55:42Z",
     "fin_visto": null,
     "slug": "dual-chroma-academy-carols"
+  },
+  {
+    "clave": "gp-3898",
+    "id": 3898,
+    "nombre": "Town of illustive",
+    "tienda": "stove",
+    "tienda_texto": "STOVE",
+    "plataformas": "PC",
+    "valor": 9.99,
+    "imagen": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
+    "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
+    "url_fuente": "https://www.gamerpower.com/town-of-illustive-stove-giveaway",
+    "publicado": "2026-12-19T17:00:47Z",
+    "termina": "2026-12-21T05:59:00Z",
+    "es_clave": false,
+    "es_paquete": false,
+    "vigente": false,
+    "visto_primero": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-19T21:14:33Z",
+    "slug": "town-of-illustive",
+    "fin_visto": "2026-12-20T04:55:42Z"
   },
   {
     "clave": "gp-3895",
