@@ -1,5 +1,24 @@
 [
   {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
+  },
+  {
     "clave": "steam-1245620",
     "appid": 1245620,
     "nombre": "ELDEN RING",
@@ -14,7 +33,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
     "fin_visto": null,
     "slug": "elden-ring"
   },
@@ -34,66 +53,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
-    "fin_visto": null,
-    "slug": "it-takes-two"
-  },
-  {
-    "clave": "steam-2406770",
-    "appid": 2406770,
-    "nombre": "Bodycam",
-    "descuento": 25,
-    "precio_normal": 17.99,
-    "precio": 13.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
-    "fin_visto": null,
-    "slug": "bodycam"
-  },
-  {
-    "clave": "steam-1174180",
-    "appid": 1174180,
-    "nombre": "Red Dead Redemption 2",
-    "descuento": 75,
-    "precio_normal": 59.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
-    "fin_visto": null,
-    "slug": "red-dead-redemption-2"
   },
   {
     "clave": "steam-413150",
@@ -112,9 +74,28 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
     "fin_visto": null,
     "slug": "stardew-valley"
+  },
+  {
+    "clave": "steam-1174180",
+    "appid": 1174180,
+    "nombre": "Red Dead Redemption 2",
+    "descuento": 75,
+    "precio_normal": 59.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
+    "fin_visto": null,
+    "slug": "red-dead-redemption-2"
   },
   {
     "clave": "steam-3240220",
@@ -131,9 +112,28 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-1326470",
+    "appid": 1326470,
+    "nombre": "Sons Of The Forest",
+    "descuento": 73,
+    "precio_normal": 14.99,
+    "precio": 4.04,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-18T12:40:19Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
+    "fin_visto": null,
+    "slug": "sons-of-the-forest"
   },
   {
     "clave": "steam-1091500",
@@ -151,28 +151,28 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
   },
   {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
+    "clave": "steam-2406770",
+    "appid": 2406770,
+    "nombre": "Bodycam",
+    "descuento": 25,
+    "precio_normal": 17.99,
+    "precio": 13.49,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
     "fin_visto": null,
-    "slug": "resident-evil-requiem"
+    "slug": "bodycam"
   },
   {
     "clave": "steam-4435490",
@@ -189,28 +189,28 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-21T05:34:38Z",
+    "visto_ultimo": "2026-12-21T15:10:35Z",
     "fin_visto": null,
     "slug": "call-of-duty-modern-warfare-4"
   },
   {
-    "clave": "steam-1326470",
-    "appid": 1326470,
-    "nombre": "Sons Of The Forest",
-    "descuento": 73,
-    "precio_normal": 14.99,
-    "precio": 4.04,
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
     "vigente": false,
-    "visto_primero": "2026-12-18T12:40:19Z",
-    "visto_ultimo": "2026-12-20T21:34:12Z",
-    "slug": "sons-of-the-forest",
-    "fin_visto": "2026-12-21T05:34:38Z"
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-21T05:34:38Z",
+    "slug": "resident-evil-requiem",
+    "fin_visto": "2026-12-21T15:10:35Z"
   },
   {
     "clave": "steam-3768760",
@@ -659,24 +659,5 @@
     "visto_ultimo": "2026-12-14T13:58:55Z",
     "slug": "hollow-knight-silksong",
     "fin_visto": "2026-12-15T13:53:23Z"
-  },
-  {
-    "clave": "steam-996580",
-    "appid": 996580,
-    "nombre": "Spyro™ Reignited Trilogy",
-    "descuento": 90,
-    "precio_normal": 39.99,
-    "precio": 3.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-13T21:28:51Z",
-    "slug": "spyro-reignited-trilogy",
-    "fin_visto": "2026-12-14T13:58:55Z"
   }
 ]
