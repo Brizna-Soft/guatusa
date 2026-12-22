@@ -1580,6 +1580,39 @@
       "edad": 0,
       "leido": "2026-11-16T19:02:18Z"
     },
+    "2356780": {
+      "appid": 2356780,
+      "nombre": "Dungeon Clawler",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Casual",
+        "Rol",
+        "Simuladores",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "Stray Fawn Studio"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows® 7, Windows® 10",
+        "Procesador: Quad Core Processor",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: GeForce GTX 660, Radeon RX 460 or similar dedicated graphics card",
+        "DirectX: Versión 11",
+        "Almacenamiento: 2 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-22T23:03:08Z"
+    },
     "2358720": {
       "appid": 2358720,
       "nombre": "Black Myth: Wukong",
@@ -4012,7 +4045,7 @@
         "Almacenamiento: 20 GB de espacio disponible"
       ],
       "edad": 0,
-      "leido": "2026-11-01T21:45:26Z"
+      "leido": "2026-12-22T23:03:09Z"
     },
     "4576490": {
       "appid": 4576490,
@@ -5019,6 +5052,10 @@
     "demonicmahjong": {
       "appid": 3444020,
       "leido": "2026-12-22T00:31:10Z"
+    },
+    "dungeonclawler": {
+      "appid": 2356780,
+      "leido": "2026-12-22T23:02:59Z"
     },
     "dwarvenrealms": {
       "appid": 2015240,
