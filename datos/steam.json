@@ -2883,6 +2883,36 @@
       "edad": 0,
       "leido": "2026-12-03T07:12:07Z"
     },
+    "3444020": {
+      "appid": 3444020,
+      "nombre": "我在地府打麻将 - Demonic Mahjong",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Casual",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "Boxed Lighting Games"
+      ],
+      "anio": 2025,
+      "idiomas": {
+        "texto_es": false,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10",
+        "Procesador: AMD Ryzen 5 5600X 6-Core Processor",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: Nvidia GTX 1660 Ti",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 4 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-22T00:31:22Z"
+    },
     "3527290": {
       "appid": 3527290,
       "nombre": "PEAK",
@@ -4499,6 +4529,40 @@
       "edad": 0,
       "leido": "2026-11-23T19:10:37Z"
     },
+    "5335510": {
+      "appid": 5335510,
+      "nombre": "Moon Sweepers",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Casual",
+        "Indie",
+        "Simuladores",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "DragDrop Games"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10",
+        "Procesador: Intel Core i5-8400 / AMD Ryzen 5 2600",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: NVIDIA GeForce GTX 1650 / AMD Radeon RX 570",
+        "DirectX: Versión 11",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 2 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-22T00:31:23Z"
+    },
     "5378110": {
       "appid": 5378110,
       "nombre": "One More Lawn",
@@ -4951,6 +5015,10 @@
     "deadage2": {
       "appid": 0,
       "leido": "2026-11-27T16:37:28Z"
+    },
+    "demonicmahjong": {
+      "appid": 3444020,
+      "leido": "2026-12-22T00:31:10Z"
     },
     "dwarvenrealms": {
       "appid": 2015240,
