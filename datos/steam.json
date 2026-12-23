@@ -309,7 +309,7 @@
         "Tarjeta de sonido: Direct X Compatible"
       ],
       "edad": 17,
-      "leido": "2026-11-23T19:10:37Z"
+      "leido": "2026-12-23T22:54:14Z"
     },
     "1211600": {
       "appid": 1211600,
@@ -3518,6 +3518,37 @@
       "edad": 0,
       "leido": "2026-11-13T13:16:26Z"
     },
+    "3874000": {
+      "appid": 3874000,
+      "nombre": "Fortune Seller",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Casual",
+        "Indie",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "Kiwick"
+      ],
+      "anio": 2026,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10 (64bit) or later",
+        "Procesador: Intel Core i5 6600 or equivalent",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: Nvidia GTX 1050ti or equivalent",
+        "DirectX: Versión 11",
+        "Almacenamiento: 4 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-23T22:54:13Z"
+    },
     "4078430": {
       "appid": 4078430,
       "nombre": "STAR WARS: Galactic Racer™",
@@ -3828,7 +3859,7 @@
         "Tarjeta de sonido: Compatible con DirectX"
       ],
       "edad": 17,
-      "leido": "2026-11-23T19:10:38Z"
+      "leido": "2026-12-23T22:54:14Z"
     },
     "4444800": {
       "appid": 4444800,
@@ -5068,6 +5099,10 @@
     "flotsam": {
       "appid": 821250,
       "leido": "2026-11-05T19:01:38Z"
+    },
+    "fortuneseller": {
+      "appid": 3874000,
+      "leido": "2026-12-23T22:54:05Z"
     },
     "gethighexe": {
       "appid": 4331890,
