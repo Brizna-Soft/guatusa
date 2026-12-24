@@ -431,6 +431,36 @@
       "edad": 17,
       "leido": "2026-11-20T13:21:34Z"
     },
+    "1244090": {
+      "appid": 1244090,
+      "nombre": "Sea of Stars: Sunset Edition",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura",
+        "Indie",
+        "Rol"
+      ],
+      "desarrollo": [
+        "Sabotage Studio"
+      ],
+      "anio": 2023,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows 7, Windows 10",
+        "Procesador: Intel Core 2 Duo E8600 or AMD Phenom II X4 945",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: AMD Radeon R5 230 or Nvidia GeForce GT 520",
+        "DirectX: Versión 11",
+        "Almacenamiento: 5 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-24T22:50:58Z"
+    },
     "1245620": {
       "appid": 1245620,
       "nombre": "ELDEN RING",
@@ -1832,7 +1862,7 @@
         "Notas adicionales: SSD Required"
       ],
       "edad": 0,
-      "leido": "2026-11-21T01:19:30Z"
+      "leido": "2026-12-24T22:50:59Z"
     },
     "2487190": {
       "appid": 2487190,
@@ -5167,6 +5197,10 @@
     "quiztopiatheultimatetrivia": {
       "appid": 2912680,
       "leido": "2026-11-01T21:45:08Z"
+    },
+    "seaofstarssunsetedition": {
+      "appid": 1244090,
+      "leido": "2026-12-24T22:50:49Z"
     },
     "skullandbonesdeluxeedition": {
       "appid": 0,

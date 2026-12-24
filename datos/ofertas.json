@@ -15,28 +15,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
-  },
-  {
-    "clave": "steam-1174180",
-    "appid": 1174180,
-    "nombre": "Red Dead Redemption 2",
-    "descuento": 75,
-    "precio_normal": 59.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
-    "fin_visto": null,
-    "slug": "red-dead-redemption-2"
   },
   {
     "clave": "steam-1245620",
@@ -53,47 +34,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
     "fin_visto": null,
     "slug": "elden-ring"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
-    "fin_visto": null,
-    "slug": "it-takes-two"
-  },
-  {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 50,
-    "precio_normal": 29.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-2406770",
@@ -110,30 +53,28 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
     "fin_visto": null,
     "slug": "bodycam"
   },
   {
-    "clave": "steam-413150",
-    "appid": 413150,
-    "nombre": "Stardew Valley",
-    "descuento": 40,
-    "precio_normal": 4.99,
-    "precio": 2.99,
+    "clave": "steam-1174180",
+    "appid": 1174180,
+    "nombre": "Red Dead Redemption 2",
+    "descuento": 75,
+    "precio_normal": 59.99,
+    "precio": 14.99,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
     "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
+      "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
     "fin_visto": null,
-    "slug": "stardew-valley"
+    "slug": "red-dead-redemption-2"
   },
   {
     "clave": "steam-3764200",
@@ -150,29 +91,86 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
     "fin_visto": null,
     "slug": "resident-evil-requiem"
   },
   {
-    "clave": "steam-4530370",
-    "appid": 4530370,
-    "nombre": "Football Manager 27",
-    "descuento": 20,
-    "precio_normal": 47.99,
-    "precio": 38.39,
+    "clave": "steam-1091500",
+    "appid": 1091500,
+    "nombre": "Cyberpunk 2077",
+    "descuento": 70,
+    "precio_normal": 44.99,
+    "precio": 13.49,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg",
     "plataformas": [
       "Windows",
       "macOS"
     ],
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-22T23:02:59Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "visto_primero": "2026-11-27T16:37:28Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
     "fin_visto": null,
-    "slug": "football-manager-27"
+    "slug": "cyberpunk-2077"
+  },
+  {
+    "clave": "steam-2483190",
+    "appid": 2483190,
+    "nombre": "Forza Horizon 6",
+    "descuento": 25,
+    "precio_normal": 48.99,
+    "precio": 36.74,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "fin_visto": null,
+    "slug": "forza-horizon-6"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 50,
+    "precio_normal": 29.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 39.99,
+    "precio": 19.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "fin_visto": null,
+    "slug": "007-first-light"
   },
   {
     "clave": "steam-4435490",
@@ -189,29 +187,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
     "fin_visto": null,
     "slug": "call-of-duty-modern-warfare-4"
-  },
-  {
-    "clave": "steam-1091500",
-    "appid": 1091500,
-    "nombre": "Cyberpunk 2077",
-    "descuento": 70,
-    "precio_normal": 44.99,
-    "precio": 13.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-24T05:59:39Z",
-    "slug": "cyberpunk-2077",
-    "fin_visto": "2026-12-24T13:48:47Z"
   },
   {
     "clave": "steam-4080220",
@@ -226,11 +204,71 @@
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
+    "vigente": true,
     "visto_primero": "2026-12-19T17:00:18Z",
-    "visto_ultimo": "2026-12-24T05:59:39Z",
-    "slug": "ea-sports-fc-27",
-    "fin_visto": "2026-12-24T13:48:47Z"
+    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "fin_visto": null,
+    "slug": "ea-sports-fc-27"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "slug": "it-takes-two",
+    "fin_visto": "2026-12-24T22:50:49Z"
+  },
+  {
+    "clave": "steam-413150",
+    "appid": 413150,
+    "nombre": "Stardew Valley",
+    "descuento": 40,
+    "precio_normal": 4.99,
+    "precio": 2.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "slug": "stardew-valley",
+    "fin_visto": "2026-12-24T22:50:49Z"
+  },
+  {
+    "clave": "steam-4530370",
+    "appid": 4530370,
+    "nombre": "Football Manager 27",
+    "descuento": 20,
+    "precio_normal": 47.99,
+    "precio": 38.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-22T23:02:59Z",
+    "visto_ultimo": "2026-12-24T13:48:47Z",
+    "slug": "football-manager-27",
+    "fin_visto": "2026-12-24T22:50:49Z"
   },
   {
     "clave": "steam-1326470",
@@ -270,25 +308,6 @@
     "visto_ultimo": "2026-12-22T23:02:59Z",
     "slug": "moon-sweepers",
     "fin_visto": "2026-12-23T05:57:31Z"
-  },
-  {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 39.99,
-    "precio": 19.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-20T21:34:12Z",
-    "slug": "007-first-light",
-    "fin_visto": "2026-12-21T05:34:38Z"
   },
   {
     "clave": "steam-2358720",
@@ -428,120 +447,5 @@
     "visto_ultimo": "2026-12-17T22:01:32Z",
     "slug": "dirt-town",
     "fin_visto": "2026-12-18T05:17:34Z"
-  },
-  {
-    "clave": "steam-2288340",
-    "appid": 2288340,
-    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
-    "descuento": 30,
-    "precio_normal": 55.99,
-    "precio": 39.19,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
-    "slug": "ace-combat-8-wings-of-theve",
-    "fin_visto": "2026-12-17T22:01:32Z"
-  },
-  {
-    "clave": "steam-1888160",
-    "appid": 1888160,
-    "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
-    "descuento": 50,
-    "precio_normal": 47.99,
-    "precio": 23.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-11T14:59:56Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
-    "slug": "armored-core-vi-fires-of-rubicon",
-    "fin_visto": "2026-12-17T22:01:32Z"
-  },
-  {
-    "clave": "steam-361420",
-    "appid": 361420,
-    "nombre": "ASTRONEER",
-    "descuento": 90,
-    "precio_normal": 14.99,
-    "precio": 1.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-10T22:36:19Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
-    "slug": "astroneer",
-    "fin_visto": "2026-12-17T22:01:32Z"
-  },
-  {
-    "clave": "steam-5589670",
-    "appid": 5589670,
-    "nombre": "Stuck On Me",
-    "descuento": 20,
-    "precio_normal": 2.99,
-    "precio": 2.39,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-24T18:00:37Z",
-    "vigente": false,
-    "visto_primero": "2026-12-14T13:58:55Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
-    "slug": "stuck-on-me",
-    "fin_visto": "2026-12-17T22:01:32Z"
-  },
-  {
-    "clave": "steam-3065800",
-    "appid": 3065800,
-    "nombre": "Marathon",
-    "descuento": 50,
-    "precio_normal": 27.99,
-    "precio": 13.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-16T08:31:02Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
-    "slug": "marathon",
-    "fin_visto": "2026-12-17T22:01:32Z"
-  },
-  {
-    "clave": "steam-1478500",
-    "appid": 1478500,
-    "nombre": "Big Walk",
-    "descuento": 25,
-    "precio_normal": 10.99,
-    "precio": 8.24,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-12-17T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-17T12:58:24Z",
-    "visto_ultimo": "2026-12-17T12:58:24Z",
-    "slug": "big-walk",
-    "fin_visto": "2026-12-17T22:01:32Z"
   }
 ]
