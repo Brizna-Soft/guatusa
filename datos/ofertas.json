@@ -15,7 +15,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
   },
@@ -34,28 +34,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
     "fin_visto": null,
     "slug": "elden-ring"
-  },
-  {
-    "clave": "steam-2406770",
-    "appid": 2406770,
-    "nombre": "Bodycam",
-    "descuento": 25,
-    "precio_normal": 17.99,
-    "precio": 13.49,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
-    "fin_visto": null,
-    "slug": "bodycam"
   },
   {
     "clave": "steam-1174180",
@@ -72,9 +53,28 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
+  },
+  {
+    "clave": "steam-2406770",
+    "appid": 2406770,
+    "nombre": "Bodycam",
+    "descuento": 25,
+    "precio_normal": 17.99,
+    "precio": 13.49,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
+    "fin_visto": null,
+    "slug": "bodycam"
   },
   {
     "clave": "steam-3764200",
@@ -91,7 +91,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
     "fin_visto": null,
     "slug": "resident-evil-requiem"
   },
@@ -111,28 +111,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
-  },
-  {
-    "clave": "steam-2483190",
-    "appid": 2483190,
-    "nombre": "Forza Horizon 6",
-    "descuento": 25,
-    "precio_normal": 48.99,
-    "precio": 36.74,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-24T22:50:49Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
-    "fin_visto": null,
-    "slug": "forza-horizon-6"
   },
   {
     "clave": "steam-3240220",
@@ -149,28 +130,47 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
   },
   {
-    "clave": "steam-3768760",
-    "appid": 3768760,
-    "nombre": "007 First Light",
-    "descuento": 50,
-    "precio_normal": 39.99,
-    "precio": 19.99,
+    "clave": "steam-2288340",
+    "appid": 2288340,
+    "nombre": "ACE COMBAT 8: WINGS OF THEVE",
+    "descuento": 30,
+    "precio_normal": 55.99,
+    "precio": 39.19,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
     "plataformas": [
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-11-24T01:19:48Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "visto_primero": "2026-12-25T05:56:20Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
     "fin_visto": null,
-    "slug": "007-first-light"
+    "slug": "ace-combat-8-wings-of-theve"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
   },
   {
     "clave": "steam-4435490",
@@ -187,9 +187,47 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-25T05:56:20Z",
     "fin_visto": null,
     "slug": "call-of-duty-modern-warfare-4"
+  },
+  {
+    "clave": "steam-2483190",
+    "appid": 2483190,
+    "nombre": "Forza Horizon 6",
+    "descuento": 25,
+    "precio_normal": 48.99,
+    "precio": 36.74,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "slug": "forza-horizon-6",
+    "fin_visto": "2026-12-25T05:56:20Z"
+  },
+  {
+    "clave": "steam-3768760",
+    "appid": 3768760,
+    "nombre": "007 First Light",
+    "descuento": 50,
+    "precio_normal": 39.99,
+    "precio": 19.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-11-24T01:19:48Z",
+    "visto_ultimo": "2026-12-24T22:50:49Z",
+    "slug": "007-first-light",
+    "fin_visto": "2026-12-25T05:56:20Z"
   },
   {
     "clave": "steam-4080220",
@@ -204,30 +242,11 @@
       "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
+    "vigente": false,
     "visto_primero": "2026-12-19T17:00:18Z",
     "visto_ultimo": "2026-12-24T22:50:49Z",
-    "fin_visto": null,
-    "slug": "ea-sports-fc-27"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-24T13:48:47Z",
-    "slug": "it-takes-two",
-    "fin_visto": "2026-12-24T22:50:49Z"
+    "slug": "ea-sports-fc-27",
+    "fin_visto": "2026-12-25T05:56:20Z"
   },
   {
     "clave": "steam-413150",
@@ -388,64 +407,5 @@
     "visto_ultimo": "2026-12-18T05:17:34Z",
     "slug": "terraria",
     "fin_visto": "2026-12-18T12:40:19Z"
-  },
-  {
-    "clave": "steam-3321460",
-    "appid": 3321460,
-    "nombre": "Crimson Desert Enhanced",
-    "descuento": 20,
-    "precio_normal": 69.99,
-    "precio": 55.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-17T22:01:32Z",
-    "slug": "crimson-desert-enhanced",
-    "fin_visto": "2026-12-18T05:17:34Z"
-  },
-  {
-    "clave": "steam-2215430",
-    "appid": 2215430,
-    "nombre": "Ghost of Tsushima: VERSIÓN DEL DIRECTOR",
-    "descuento": 50,
-    "precio_normal": 49.99,
-    "precio": 24.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-17T22:01:32Z",
-    "slug": "ghost-of-tsushima-version-del-director",
-    "fin_visto": "2026-12-18T05:17:34Z"
-  },
-  {
-    "clave": "steam-5275590",
-    "appid": 5275590,
-    "nombre": "Dirt Town",
-    "descuento": 20,
-    "precio_normal": 12.99,
-    "precio": 10.39,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2026-12-18T18:00:35Z",
-    "vigente": false,
-    "visto_primero": "2026-12-04T20:47:24Z",
-    "visto_ultimo": "2026-12-17T22:01:32Z",
-    "slug": "dirt-town",
-    "fin_visto": "2026-12-18T05:17:34Z"
   }
 ]
