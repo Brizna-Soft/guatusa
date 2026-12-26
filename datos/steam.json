@@ -1483,6 +1483,34 @@
       "edad": 0,
       "leido": "2026-11-02T07:32:38Z"
     },
+    "2240620": {
+      "appid": 2240620,
+      "nombre": "UNBEATABLE",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura"
+      ],
+      "desarrollo": [
+        "D-CELL GAMES"
+      ],
+      "anio": 2025,
+      "idiomas": {
+        "texto_es": false,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows 10 64-bit",
+        "Procesador: Intel i5-7500",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: NVIDIA GForce GTX 1060",
+        "DirectX: Versión 11",
+        "Almacenamiento: 35 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-26T21:46:34Z"
+    },
     "2272360": {
       "appid": 2272360,
       "nombre": "Warhammer 40,000: Dawn of War IV",
@@ -5353,6 +5381,10 @@
     "togetherafterdark": {
       "appid": 2708790,
       "leido": "2026-12-26T05:49:39Z"
+    },
+    "unbeatable": {
+      "appid": 2240620,
+      "leido": "2026-12-26T21:46:28Z"
     },
     "vampireparty": {
       "appid": 5711280,
