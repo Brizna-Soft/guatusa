@@ -2269,6 +2269,39 @@
       "edad": 17,
       "leido": "2026-11-16T01:31:37Z"
     },
+    "2708790": {
+      "appid": 2708790,
+      "nombre": "Together After Dark",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Casual"
+      ],
+      "desarrollo": [
+        "RedForge"
+      ],
+      "anio": 2025,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "SO: Windows 10 64-bit (Version 20H2) or Better",
+        "Procesador: Ryzen 3600 or better",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: GTX 1060 with 4gb of ram or better",
+        "DirectX: Versión 12",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 4 GB de espacio disponible",
+        "Tarjeta de sonido: 100% DirectX 9.0c compatible audio device",
+        "Notas adicionales: SSD Recommended"
+      ],
+      "edad": 0,
+      "leido": "2026-12-26T05:49:46Z"
+    },
     "275850": {
       "appid": 275850,
       "nombre": "No Man's Sky",
@@ -5316,6 +5349,10 @@
     "thesevenenchantments": {
       "appid": 3612720,
       "leido": "2026-12-25T22:50:58Z"
+    },
+    "togetherafterdark": {
+      "appid": 2708790,
+      "leido": "2026-12-26T05:49:39Z"
     },
     "vampireparty": {
       "appid": 5711280,
