@@ -37,7 +37,7 @@
         "tamano": 108805052
       }
     ],
-    "leido": "2026-12-27T13:11:23Z"
+    "leido": "2026-12-27T22:13:55Z"
   },
   "Anuken/Mindustry": {
     "repo": "Anuken/Mindustry",
@@ -67,7 +67,7 @@
         "tamano": 19359009
       }
     ],
-    "leido": "2026-12-27T13:11:23Z"
+    "leido": "2026-12-27T22:13:55Z"
   },
   "audacity/audacity": {
     "repo": "audacity/audacity",
@@ -132,7 +132,7 @@
         "tamano": 1632
       }
     ],
-    "leido": "2026-12-27T13:11:25Z"
+    "leido": "2026-12-27T22:13:56Z"
   },
   "Brizna-Soft/atarraya": {
     "repo": "Brizna-Soft/atarraya",
@@ -152,7 +152,7 @@
         "tamano": 89
       }
     ],
-    "leido": "2026-12-27T13:11:22Z"
+    "leido": "2026-12-27T22:13:53Z"
   },
   "Brizna-Soft/chachalaca": {
     "repo": "Brizna-Soft/chachalaca",
@@ -172,7 +172,7 @@
         "tamano": 91
       }
     ],
-    "leido": "2026-12-27T13:11:23Z"
+    "leido": "2026-12-27T22:13:54Z"
   },
   "Brizna-Soft/guara": {
     "repo": "Brizna-Soft/guara",
@@ -192,7 +192,7 @@
         "tamano": 86
       }
     ],
-    "leido": "2026-12-27T13:11:22Z"
+    "leido": "2026-12-27T22:13:54Z"
   },
   "Brizna-Soft/hntorrent-descargas": {
     "repo": "Brizna-Soft/hntorrent-descargas",
@@ -232,7 +232,7 @@
         "tamano": 179
       }
     ],
-    "leido": "2026-12-27T13:11:22Z"
+    "leido": "2026-12-27T22:13:54Z"
   },
   "Brizna-Soft/jicaro": {
     "repo": "Brizna-Soft/jicaro",
@@ -257,7 +257,7 @@
         "tamano": 87
       }
     ],
-    "leido": "2026-12-27T13:11:22Z"
+    "leido": "2026-12-27T22:13:53Z"
   },
   "Brizna-Soft/mapache": {
     "repo": "Brizna-Soft/mapache",
@@ -277,7 +277,7 @@
         "tamano": 88
       }
     ],
-    "leido": "2026-12-27T13:11:22Z"
+    "leido": "2026-12-27T22:13:53Z"
   },
   "Brizna-Soft/mosquitero": {
     "repo": "Brizna-Soft/mosquitero",
@@ -307,7 +307,7 @@
         "tamano": 95
       }
     ],
-    "leido": "2026-12-27T13:11:22Z"
+    "leido": "2026-12-27T22:13:54Z"
   },
   "endless-sky/endless-sky": {
     "repo": "endless-sky/endless-sky",
@@ -347,7 +347,7 @@
         "tamano": 364425528
       }
     ],
-    "leido": "2026-12-27T13:11:24Z"
+    "leido": "2026-12-27T22:13:55Z"
   },
   "HandBrake/HandBrake": {
     "repo": "HandBrake/HandBrake",
@@ -487,7 +487,7 @@
         "tamano": 566
       }
     ],
-    "leido": "2026-12-27T13:11:25Z"
+    "leido": "2026-12-27T22:13:56Z"
   },
   "keepassxreboot/keepassxc": {
     "repo": "keepassxreboot/keepassxc",
@@ -752,7 +752,7 @@
         "tamano": 488
       }
     ],
-    "leido": "2026-12-27T13:11:24Z"
+    "leido": "2026-12-27T22:13:56Z"
   },
   "kovidgoyal/calibre": {
     "repo": "kovidgoyal/calibre",
@@ -797,7 +797,7 @@
         "tamano": 264791304
       }
     ],
-    "leido": "2026-12-27T13:11:25Z"
+    "leido": "2026-12-27T22:13:57Z"
   },
   "luanti-org/luanti": {
     "repo": "luanti-org/luanti",
@@ -857,7 +857,7 @@
         "tamano": 14353828
       }
     ],
-    "leido": "2026-12-27T13:11:23Z"
+    "leido": "2026-12-27T22:13:54Z"
   },
   "microsoft/PowerToys": {
     "repo": "microsoft/PowerToys",
@@ -902,7 +902,7 @@
         "tamano": 408363510
       }
     ],
-    "leido": "2026-12-27T13:11:26Z"
+    "leido": "2026-12-27T22:13:57Z"
   },
   "mltframework/shotcut": {
     "repo": "mltframework/shotcut",
@@ -967,7 +967,7 @@
         "tamano": 158283009
       }
     ],
-    "leido": "2026-12-27T13:11:25Z"
+    "leido": "2026-12-27T22:13:56Z"
   },
   "notepad-plus-plus/notepad-plus-plus": {
     "repo": "notepad-plus-plus/notepad-plus-plus",
@@ -1117,7 +1117,7 @@
         "tamano": 594
       }
     ],
-    "leido": "2026-12-27T13:11:25Z"
+    "leido": "2026-12-27T22:13:57Z"
   },
   "obsproject/obs-studio": {
     "repo": "obsproject/obs-studio",
@@ -1187,7 +1187,7 @@
         "tamano": 235774237
       }
     ],
-    "leido": "2026-12-27T13:11:24Z"
+    "leido": "2026-12-27T22:13:56Z"
   },
   "OpenTTD/OpenTTD": {
     "repo": "OpenTTD/OpenTTD",
@@ -1196,7 +1196,7 @@
     "fecha": "2026-12-19T12:21:10Z",
     "url": "https://github.com/OpenTTD/OpenTTD/releases/tag/16.0",
     "archivos": [],
-    "leido": "2026-12-27T13:11:23Z"
+    "leido": "2026-12-27T22:13:55Z"
   },
   "pbatard/rufus": {
     "repo": "pbatard/rufus",
@@ -1241,7 +1241,7 @@
         "tamano": 256
       }
     ],
-    "leido": "2026-12-27T13:11:26Z"
+    "leido": "2026-12-27T22:13:57Z"
   },
   "ShareX/ShareX": {
     "repo": "ShareX/ShareX",
@@ -1261,7 +1261,7 @@
         "tamano": 168213936
       }
     ],
-    "leido": "2026-12-27T13:11:25Z"
+    "leido": "2026-12-27T22:13:57Z"
   },
   "SuperTux/supertux": {
     "repo": "SuperTux/supertux",
@@ -1346,7 +1346,7 @@
         "tamano": 304126456
       }
     ],
-    "leido": "2026-12-27T13:11:24Z"
+    "leido": "2026-12-27T22:13:56Z"
   },
   "supertuxkart/stk-code": {
     "repo": "supertuxkart/stk-code",
@@ -1421,7 +1421,7 @@
         "tamano": 183727403
       }
     ],
-    "leido": "2026-12-27T13:11:23Z"
+    "leido": "2026-12-27T22:13:54Z"
   },
   "Warzone2100/warzone2100": {
     "repo": "Warzone2100/warzone2100",
@@ -1521,51 +1521,51 @@
         "tamano": 393747010
       }
     ],
-    "leido": "2026-12-27T13:11:24Z"
+    "leido": "2026-12-27T22:13:55Z"
   },
   "yairm210/Unciv": {
     "repo": "yairm210/Unciv",
-    "etiqueta": "5.0.10",
+    "etiqueta": "5.0.10-patch1",
     "version": "5.0.10",
-    "fecha": "2026-12-26T22:18:27Z",
-    "url": "https://github.com/yairm210/Unciv/releases/tag/5.0.10",
+    "fecha": "2026-12-27T15:45:53Z",
+    "url": "https://github.com/yairm210/Unciv/releases/tag/5.0.10-patch1",
     "archivos": [
       {
         "nombre": "linuxFilesForJar.zip",
-        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10/linuxFilesForJar.zip",
+        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/linuxFilesForJar.zip",
         "tamano": 1128
       },
       {
         "nombre": "Unciv-Linux64.zip",
-        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10/Unciv-Linux64.zip",
-        "tamano": 109307021
+        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/Unciv-Linux64.zip",
+        "tamano": 109312441
       },
       {
         "nombre": "Unciv-signed.apk",
-        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10/Unciv-signed.apk",
+        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/Unciv-signed.apk",
         "tamano": 27732257
       },
       {
         "nombre": "Unciv-Windows64.zip",
-        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10/Unciv-Windows64.zip",
-        "tamano": 105420160
+        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/Unciv-Windows64.zip",
+        "tamano": 105425580
       },
       {
         "nombre": "Unciv.jar",
-        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10/Unciv.jar",
-        "tamano": 58347755
+        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/Unciv.jar",
+        "tamano": 58352884
       },
       {
         "nombre": "Unciv.msi",
-        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10/Unciv.msi",
-        "tamano": 90616026
+        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/Unciv.msi",
+        "tamano": 90632410
       },
       {
         "nombre": "UncivServer.jar",
-        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10/UncivServer.jar",
-        "tamano": 22840479
+        "url": "https://github.com/yairm210/Unciv/releases/download/5.0.10-patch1/UncivServer.jar",
+        "tamano": 22840486
       }
     ],
-    "leido": "2026-12-27T13:11:24Z"
+    "leido": "2026-12-27T22:13:55Z"
   }
 }

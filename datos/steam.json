@@ -246,7 +246,7 @@
         "Almacenamiento: 70 GB de espacio disponible"
       ],
       "edad": 17,
-      "leido": "2026-11-27T16:37:39Z"
+      "leido": "2026-12-27T22:13:59Z"
     },
     "1149460": {
       "appid": 1149460,
@@ -2753,6 +2753,38 @@
       ],
       "edad": 17,
       "leido": "2026-11-18T01:25:46Z"
+    },
+    "3132930": {
+      "appid": 3132930,
+      "nombre": "Monument Valley 3",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie",
+        "Estrategia"
+      ],
+      "desarrollo": [
+        "ustwo games"
+      ],
+      "anio": 2025,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows® 10 64-bit",
+        "Procesador: Intel Core i5",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: GeForce GTX 460",
+        "DirectX: Versión 11",
+        "Almacenamiento: 1 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-27T22:13:58Z"
     },
     "3156770": {
       "appid": 3156770,
@@ -5337,6 +5369,10 @@
     "memoria": {
       "appid": 0,
       "leido": "2026-12-25T22:50:58Z"
+    },
+    "monumentvalley3": {
+      "appid": 3132930,
+      "leido": "2026-12-27T22:13:52Z"
     },
     "mytimeatsandrock": {
       "appid": 1084600,
