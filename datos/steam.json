@@ -1387,6 +1387,38 @@
       "edad": 17,
       "leido": "2026-11-27T16:37:40Z"
     },
+    "214490": {
+      "appid": 214490,
+      "nombre": "Alien: Isolation",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción"
+      ],
+      "desarrollo": [
+        "Creative Assembly",
+        "Feral Interactive (Mac)",
+        "Feral Interactive (Linux)"
+      ],
+      "anio": 2014,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": true,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows 7 (32bit)",
+        "Procesador: 3.16Ghz Intel Core 2 Duo E8500",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: 1GB (AMD Radeon HD 5550 or Nvidia GeForce GT 430)",
+        "DirectX: Versión 11",
+        "Red: Conexión de banda ancha a Internet",
+        "Almacenamiento: 35 GB de espacio disponible",
+        "Notas adicionales: Microsoft no longer supports Windows 10 or older versions"
+      ],
+      "edad": 16,
+      "leido": "2026-12-28T22:24:40Z"
+    },
     "2183900": {
       "appid": 2183900,
       "nombre": "Warhammer 40,000: Space Marine 2",
@@ -2852,6 +2884,39 @@
       ],
       "edad": 0,
       "leido": "2026-12-02T02:20:14Z"
+    },
+    "3164500": {
+      "appid": 3164500,
+      "nombre": "Schedule I",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Indie",
+        "Simuladores",
+        "Estrategia",
+        "Acceso anticipado"
+      ],
+      "desarrollo": [
+        "TVGS"
+      ],
+      "anio": 2025,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 10 (64-bit)",
+        "Procesador: 3GHz 4-Core or similar",
+        "Memoria: 8 GB de RAM",
+        "Gráficos: GeForce GTX 1060 6GB or Radeon RX 580",
+        "DirectX: Versión 11",
+        "Almacenamiento: 8 GB de espacio disponible"
+      ],
+      "edad": 0,
+      "leido": "2026-12-28T22:24:41Z"
     },
     "3204330": {
       "appid": 3204330,
@@ -5249,6 +5314,10 @@
     "1000xresist": {
       "appid": 1675830,
       "leido": "2026-12-19T17:00:18Z"
+    },
+    "alienisolation": {
+      "appid": 214490,
+      "leido": "2026-12-28T22:24:32Z"
     },
     "anewbeginningfinalcut": {
       "appid": 105000,
