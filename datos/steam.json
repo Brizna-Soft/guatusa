@@ -5277,6 +5277,36 @@
       "edad": 0,
       "leido": "2026-12-18T21:56:58Z"
     },
+    "897450": {
+      "appid": 897450,
+      "nombre": "The Survivalists",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Casual",
+        "Indie"
+      ],
+      "desarrollo": [
+        "Team17"
+      ],
+      "anio": 2020,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "Requiere un procesador y un sistema operativo de 64 bits",
+        "SO: Windows 7",
+        "Procesador: Intel Core 2 Duo E8400 | AMD Phenom II X2 550",
+        "Memoria: 2 GB de RAM",
+        "Gráficos: DirectX 11 Graphics Adapter with 1 GB VRAM"
+      ],
+      "edad": 0,
+      "leido": "2026-12-29T19:55:43Z"
+    },
     "996580": {
       "appid": 996580,
       "nombre": "Spyro™ Reignited Trilogy",
@@ -5482,6 +5512,10 @@
     "thesevenenchantments": {
       "appid": 3612720,
       "leido": "2026-12-25T22:50:58Z"
+    },
+    "thesurvivalists": {
+      "appid": 897450,
+      "leido": "2026-12-29T19:55:35Z"
     },
     "togetherafterdark": {
       "appid": 2708790,
