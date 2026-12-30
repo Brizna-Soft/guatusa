@@ -1,24 +1,45 @@
 [
   {
-    "clave": "gp-3920",
-    "id": 3920,
-    "nombre": "The Survivalists",
+    "clave": "gp-3922",
+    "id": 3922,
+    "nombre": "Another Crab's Treasure",
     "tienda": "epic",
     "tienda_texto": "Epic Games",
     "plataformas": "PC, Epic Games Store",
-    "valor": 24.99,
-    "imagen": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
-    "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
-    "url_fuente": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
-    "publicado": "2026-12-29T17:06:57Z",
-    "termina": "2026-12-31T05:59:00Z",
+    "valor": 29.99,
+    "imagen": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+    "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+    "url_fuente": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+    "publicado": "2026-12-30T17:04:30Z",
+    "termina": "2027-01-01T05:59:00Z",
     "es_clave": false,
     "es_paquete": false,
     "vigente": true,
-    "visto_primero": "2026-12-29T19:55:35Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_primero": "2026-12-30T19:28:42Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
-    "slug": "the-survivalists"
+    "slug": "another-crabs-treasure"
+  },
+  {
+    "clave": "gp-3921",
+    "id": 3921,
+    "nombre": "Anna's Quest",
+    "tienda": "gog",
+    "tienda_texto": "GOG",
+    "plataformas": "PC, GOG",
+    "valor": 19.99,
+    "imagen": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+    "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+    "url_fuente": "https://www.gamerpower.com/annas-quest-gog-giveaway",
+    "publicado": "2026-12-30T15:12:17Z",
+    "termina": "2027-01-03T05:59:00Z",
+    "es_clave": false,
+    "es_paquete": false,
+    "vigente": true,
+    "visto_primero": "2026-12-30T19:28:42Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "fin_visto": null,
+    "slug": "annas-quest"
   },
   {
     "clave": "gp-3919",
@@ -37,7 +58,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-28T06:22:12Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "two-skateboards-driving-simulator"
   },
@@ -58,7 +79,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-26T05:49:39Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "together-after-dark"
   },
@@ -79,7 +100,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "hotdog-killer"
   },
@@ -100,7 +121,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "labyrinthine-dreams"
   },
@@ -121,7 +142,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "what-happened-to-squad-7"
   },
@@ -142,7 +163,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "exit-limbo-opening"
   },
@@ -163,7 +184,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-24T22:50:49Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "calico"
   },
@@ -184,7 +205,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "nightbell"
   },
@@ -205,7 +226,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "dire-echo"
   },
@@ -226,7 +247,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "liminal-lane"
   },
@@ -247,7 +268,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "easy-as-pi"
   },
@@ -268,7 +289,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "assassin-at-crimson-keep"
   },
@@ -289,7 +310,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "liminal-space-holiday"
   },
@@ -310,7 +331,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "madness-inside"
   },
@@ -331,7 +352,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "the-lost-painter"
   },
@@ -352,7 +373,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "maze-burrow"
   },
@@ -373,7 +394,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-16T08:31:02Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "courier-of-the-dead"
   },
@@ -394,7 +415,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-15T13:53:23Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "bunnyhop"
   },
@@ -415,7 +436,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-12T09:30:47Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "will-glow-the-wisp"
   },
@@ -436,7 +457,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-10T02:57:59Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "pinlody-midnight-gold"
   },
@@ -457,7 +478,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-10T02:57:59Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "wondering-heart"
   },
@@ -478,7 +499,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-28T01:27:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "rulebound"
   },
@@ -499,7 +520,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "mysterious-house"
   },
@@ -520,7 +541,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "my-darkest-witch"
   },
@@ -541,7 +562,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "ancient-evil"
   },
@@ -562,7 +583,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "last-room"
   },
@@ -583,7 +604,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "best-plumber"
   },
@@ -604,7 +625,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "battle-ram"
   },
@@ -625,7 +646,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "dwarven-realms"
   },
@@ -646,7 +667,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-12-25T22:50:58Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "sleep-demon"
   },
@@ -667,7 +688,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "gigabash"
   },
@@ -688,7 +709,7 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "sharknado-vr"
   },
@@ -709,9 +730,30 @@
     "es_paquete": false,
     "vigente": true,
     "visto_primero": "2026-11-01T21:42:17Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
     "fin_visto": null,
     "slug": "dual-chroma-academy-carols"
+  },
+  {
+    "clave": "gp-3920",
+    "id": 3920,
+    "nombre": "The Survivalists",
+    "tienda": "epic",
+    "tienda_texto": "Epic Games",
+    "plataformas": "PC, Epic Games Store",
+    "valor": 24.99,
+    "imagen": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
+    "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+    "url_fuente": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
+    "publicado": "2026-12-29T17:06:57Z",
+    "termina": "2026-12-31T05:59:00Z",
+    "es_clave": false,
+    "es_paquete": false,
+    "vigente": false,
+    "visto_primero": "2026-12-29T19:55:35Z",
+    "visto_ultimo": "2026-12-30T06:17:44Z",
+    "slug": "the-survivalists",
+    "fin_visto": "2026-12-30T19:28:42Z"
   },
   {
     "clave": "gp-3915",
@@ -1657,26 +1699,5 @@
     "visto_ultimo": "2026-11-30T08:15:01Z",
     "slug": "boots-quest-dx",
     "fin_visto": "2026-12-01T01:57:39Z"
-  },
-  {
-    "clave": "gp-3859",
-    "id": 3859,
-    "nombre": "Vertical Drop Heroes HD Steam",
-    "tienda": "steam",
-    "tienda_texto": "",
-    "plataformas": "PC, Steam",
-    "valor": 6.99,
-    "imagen": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg",
-    "url": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
-    "url_fuente": "https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway",
-    "publicado": "2026-11-27T12:19:05Z",
-    "termina": "2026-11-29T05:59:00Z",
-    "es_clave": true,
-    "es_paquete": false,
-    "vigente": false,
-    "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-11-29T20:28:54Z",
-    "slug": "vertical-drop-heroes-hd-steam",
-    "fin_visto": "2026-11-30T08:15:01Z"
   }
 ]

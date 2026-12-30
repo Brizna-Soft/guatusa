@@ -1050,6 +1050,37 @@
       "edad": 0,
       "leido": "2026-11-20T01:15:33Z"
     },
+    "1887840": {
+      "appid": 1887840,
+      "nombre": "Another Crab's Treasure",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Acción",
+        "Aventura",
+        "Indie"
+      ],
+      "desarrollo": [
+        "Aggro Crab"
+      ],
+      "anio": 2024,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": true
+      },
+      "requisitos": [
+        "SO: Windows 10 or newer",
+        "Procesador: 2.5 GHz or faster",
+        "Memoria: 4 GB de RAM",
+        "Gráficos: Nvidia GTX 970 or equivalent",
+        "DirectX: Versión 10",
+        "Almacenamiento: 6 GB de espacio disponible",
+        "Tarjeta de sonido: idk"
+      ],
+      "edad": 0,
+      "leido": "2026-12-30T19:28:50Z"
+    },
     "1888160": {
       "appid": 1888160,
       "nombre": "ARMORED CORE™ VI FIRES OF RUBICON™",
@@ -3042,6 +3073,36 @@
       ],
       "edad": 0,
       "leido": "2026-11-01T21:45:22Z"
+    },
+    "327220": {
+      "appid": 327220,
+      "nombre": "Anna's Quest",
+      "tipo": "game",
+      "gratis": false,
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "desarrollo": [
+        "Daedalic Entertainment"
+      ],
+      "anio": 2015,
+      "idiomas": {
+        "texto_es": true,
+        "audio_es": false,
+        "latino": false
+      },
+      "requisitos": [
+        "SO: Windows Vista SP2, Windows 7 SP1, Windows 8 (32/64 bit versions)",
+        "Procesador: 2 GHz Dual Core CPU",
+        "Memoria: 2 GB de RAM",
+        "Gráficos: Nvidia GeForce 205, AMD Radeon HD 3400 Series with 256 MB VRAM, latest OpenGL driver",
+        "DirectX: Versión 9.0c",
+        "Almacenamiento: 1400 MB de espacio disponible",
+        "Tarjeta de sonido: DirectX 9.0c Compatible Sound Card with Latest Drivers"
+      ],
+      "edad": 0,
+      "leido": "2026-12-30T19:28:51Z"
     },
     "3285880": {
       "appid": 3285880,
@@ -5352,6 +5413,14 @@
     "anewbeginningfinalcut": {
       "appid": 105000,
       "leido": "2026-11-01T21:45:08Z"
+    },
+    "annasquest": {
+      "appid": 327220,
+      "leido": "2026-12-30T19:28:42Z"
+    },
+    "anothercrabstreasure": {
+      "appid": 1887840,
+      "leido": "2026-12-30T19:28:42Z"
     },
     "asleepact1": {
       "appid": 0,
