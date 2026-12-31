@@ -15,7 +15,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
   },
@@ -34,7 +34,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
     "fin_visto": null,
     "slug": "elden-ring"
   },
@@ -53,7 +53,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
   },
@@ -72,7 +72,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
     "fin_visto": null,
     "slug": "bodycam"
   },
@@ -91,9 +91,47 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
     "fin_visto": null,
     "slug": "grand-theft-auto-v-enhanced"
+  },
+  {
+    "clave": "steam-3764200",
+    "appid": 3764200,
+    "nombre": "Resident Evil Requiem",
+    "descuento": 43,
+    "precio_normal": 53.0,
+    "precio": 30.21,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-04T07:53:35Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "fin_visto": null,
+    "slug": "resident-evil-requiem"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
   },
   {
     "clave": "steam-1091500",
@@ -111,124 +149,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
-  },
-  {
-    "clave": "steam-1326470",
-    "appid": 1326470,
-    "nombre": "Sons Of The Forest",
-    "descuento": 73,
-    "precio_normal": 14.99,
-    "precio": 4.04,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-18T12:40:19Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
-    "fin_visto": null,
-    "slug": "sons-of-the-forest"
-  },
-  {
-    "clave": "steam-3764200",
-    "appid": 3764200,
-    "nombre": "Resident Evil Requiem",
-    "descuento": 43,
-    "precio_normal": 53.0,
-    "precio": 30.21,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
-    "fin_visto": null,
-    "slug": "resident-evil-requiem"
-  },
-  {
-    "clave": "steam-4530370",
-    "appid": 4530370,
-    "nombre": "Football Manager 27",
-    "descuento": 20,
-    "precio_normal": 47.99,
-    "precio": 38.39,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg",
-    "plataformas": [
-      "Windows",
-      "macOS"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-22T23:02:59Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
-    "fin_visto": null,
-    "slug": "football-manager-27"
-  },
-  {
-    "clave": "steam-4435490",
-    "appid": 4435490,
-    "nombre": "Call of Duty®: Modern Warfare® 4",
-    "descuento": 30,
-    "precio_normal": 69.99,
-    "precio": 48.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
-    "fin_visto": null,
-    "slug": "call-of-duty-modern-warfare-4"
-  },
-  {
-    "clave": "steam-4080220",
-    "appid": 4080220,
-    "nombre": "EA SPORTS FC™ 27",
-    "descuento": 60,
-    "precio_normal": 69.99,
-    "precio": 27.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-19T17:00:18Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
-    "fin_visto": null,
-    "slug": "ea-sports-fc-27"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
-    "slug": "it-takes-two",
-    "fin_visto": "2026-12-30T19:28:42Z"
   },
   {
     "clave": "steam-413150",
@@ -245,11 +168,88 @@
       "Linux"
     ],
     "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
+    "vigente": true,
     "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-30T06:17:44Z",
-    "slug": "stardew-valley",
-    "fin_visto": "2026-12-30T19:28:42Z"
+    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "fin_visto": null,
+    "slug": "stardew-valley"
+  },
+  {
+    "clave": "steam-4435490",
+    "appid": 4435490,
+    "nombre": "Call of Duty®: Modern Warfare® 4",
+    "descuento": 30,
+    "precio_normal": 69.99,
+    "precio": 48.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-17T22:01:32Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "fin_visto": null,
+    "slug": "call-of-duty-modern-warfare-4"
+  },
+  {
+    "clave": "steam-1326470",
+    "appid": 1326470,
+    "nombre": "Sons Of The Forest",
+    "descuento": 73,
+    "precio_normal": 14.99,
+    "precio": 4.04,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-18T12:40:19Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "slug": "sons-of-the-forest",
+    "fin_visto": "2026-12-31T06:14:57Z"
+  },
+  {
+    "clave": "steam-4530370",
+    "appid": 4530370,
+    "nombre": "Football Manager 27",
+    "descuento": 20,
+    "precio_normal": 47.99,
+    "precio": 38.39,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-22T23:02:59Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "slug": "football-manager-27",
+    "fin_visto": "2026-12-31T06:14:57Z"
+  },
+  {
+    "clave": "steam-4080220",
+    "appid": 4080220,
+    "nombre": "EA SPORTS FC™ 27",
+    "descuento": 60,
+    "precio_normal": 69.99,
+    "precio": 27.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-30T19:28:42Z",
+    "slug": "ea-sports-fc-27",
+    "fin_visto": "2026-12-31T06:14:57Z"
   },
   {
     "clave": "steam-3164500",
