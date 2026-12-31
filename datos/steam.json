@@ -522,20 +522,20 @@
       "edad": 17,
       "leido": "2026-12-25T22:51:06Z"
     },
-    "1304930": {
-      "appid": 1304930,
-      "nombre": "The Outlast Trials",
+    "1272080": {
+      "appid": 1272080,
+      "nombre": "PAYDAY 3",
       "tipo": "game",
       "gratis": false,
       "generos": [
         "Acción",
         "Aventura",
-        "Indie"
+        "Rol"
       ],
       "desarrollo": [
-        "Red Barrels"
+        "Starbreeze Entertainment"
       ],
-      "anio": 2024,
+      "anio": 2023,
       "idiomas": {
         "texto_es": true,
         "audio_es": false,
@@ -544,16 +544,15 @@
       "requisitos": [
         "Requiere un procesador y un sistema operativo de 64 bits",
         "SO: Windows 10",
-        "Procesador: Intel Core i7-3770 or AMD Ryzen 5 1400",
-        "Memoria: 8 GB de RAM",
-        "Gráficos: NVIDIA GeForce GTX 650 Ti, 2 GB or Radeon R7 360, 2 GB or Intel Arc A310, 4GB",
+        "Procesador: Intel Core i5-9400F",
+        "Memoria: 16 GB de RAM",
+        "Gráficos: Nvidia GTX 1650 (4 GB) or AMD Radeon RX 580 (4GB)",
         "DirectX: Versión 11",
         "Red: Conexión de banda ancha a Internet",
-        "Almacenamiento: 40 GB de espacio disponible",
-        "Notas adicionales: Low 720p @ 30 FPS, DX11, Ray Tracing OFF"
+        "Almacenamiento: 45 GB de espacio disponible"
       ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:25Z"
+      "edad": 17,
+      "leido": "2026-12-31T23:33:57Z"
     },
     "1326470": {
       "appid": 1326470,
@@ -1511,7 +1510,7 @@
         "Notas adicionales: SSD Recommended"
       ],
       "edad": 17,
-      "leido": "2026-11-19T19:07:56Z"
+      "leido": "2026-12-31T23:33:58Z"
     },
     "2223980": {
       "appid": 2223980,
@@ -3044,36 +3043,6 @@
       "edad": 17,
       "leido": "2026-12-02T02:20:14Z"
     },
-    "3241660": {
-      "appid": 3241660,
-      "nombre": "R.E.P.O.",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Acceso anticipado"
-      ],
-      "desarrollo": [
-        "semiwork"
-      ],
-      "anio": 2025,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": true
-      },
-      "requisitos": [
-        "SO: Windows 10",
-        "Procesador: Core i5 6600",
-        "Memoria: 8 GB de RAM",
-        "Gráficos: GTX 970",
-        "DirectX: Versión 10",
-        "Red: Conexión de banda ancha a Internet",
-        "Almacenamiento: 1 GB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:22Z"
-    },
     "327220": {
       "appid": 327220,
       "nombre": "Anna's Quest",
@@ -3255,38 +3224,6 @@
       ],
       "edad": 0,
       "leido": "2026-12-22T00:31:22Z"
-    },
-    "3527290": {
-      "appid": 3527290,
-      "nombre": "PEAK",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Aventura",
-        "Indie"
-      ],
-      "desarrollo": [
-        "Team PEAK"
-      ],
-      "anio": 2025,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": true
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Win 10",
-        "Procesador: Intel Core i5 @ 2.5 GHz or equivalent",
-        "Memoria: 8 GB de RAM",
-        "Gráficos: GTX 1060 or RX 6600 XT",
-        "DirectX: Versión 12",
-        "Almacenamiento: 16 GB de espacio disponible",
-        "Notas adicionales: Requires a 64-bit processor and operating system"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:26Z"
     },
     "3585490": {
       "appid": 3585490,
@@ -3662,49 +3599,6 @@
       "edad": 17,
       "leido": "2026-11-24T01:19:57Z"
     },
-    "3751950": {
-      "appid": 3751950,
-      "nombre": "Assassin's Creed Black Flag Resynced",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Aventura"
-      ],
-      "desarrollo": [
-        "Ubisoft Singapore",
-        "Ubisoft Barcelona",
-        "Ubisoft Bordeaux",
-        "Ubisoft Belgrade",
-        "Ubisoft Chengdu",
-        "Ubisoft India",
-        "Ubisoft Kyiv",
-        "Ubisoft Montpellier",
-        "Ubisoft Philippines",
-        "Ubisoft Quebec",
-        "Ubisoft Shanghai",
-        "Ubisoft Montreal",
-        "Ubisoft Romania"
-      ],
-      "anio": 2026,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": true,
-        "latino": false
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows 10 (64 bit only), Windows 11",
-        "Procesador: Intel Core i7-8700K 3.7 GHz, AMD Ryzen 5 3600 3.6 GHz",
-        "Memoria: 16 GB de RAM",
-        "Gráficos: NVIDIA GeForce GTX 1660 (6GB), AMD Radeon RX5500XT (8GB) or Intel ARC A580 (8GB)",
-        "DirectX: Versión 12",
-        "Almacenamiento: 65 GB de espacio disponible",
-        "Notas adicionales: SSD with DRAM cache required"
-      ],
-      "edad": 17,
-      "leido": "2026-11-01T22:45:06Z"
-    },
     "3764200": {
       "appid": 3764200,
       "nombre": "Resident Evil Requiem",
@@ -4042,36 +3936,6 @@
       "edad": 0,
       "leido": "2026-11-16T19:02:18Z"
     },
-    "4312190": {
-      "appid": 4312190,
-      "nombre": "CRACK",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Aventura",
-        "Simuladores"
-      ],
-      "desarrollo": [
-        "Rafoli"
-      ],
-      "anio": 2026,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": true
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows 10 64-bit",
-        "Procesador: Intel i5-6600 / Ryzen 5 1600",
-        "Memoria: 8 GB de RAM",
-        "Gráficos: GTX 1050 Ti / RX 570, 4 GB VRAM",
-        "DirectX: Versión 11",
-        "Almacenamiento: 3 GB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:23Z"
-    },
     "4314170": {
       "appid": 4314170,
       "nombre": "Jibbers",
@@ -4131,38 +3995,6 @@
       ],
       "edad": 0,
       "leido": "2026-11-01T21:45:18Z"
-    },
-    "4348910": {
-      "appid": 4348910,
-      "nombre": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Indie",
-        "Rol",
-        "Simuladores",
-        "Estrategia"
-      ],
-      "desarrollo": [
-        "Questing Goose Studio"
-      ],
-      "anio": 2026,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": false
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Win 10, x64",
-        "Procesador: Intel Core i3 or equivalent",
-        "Memoria: 8 GB de RAM",
-        "Gráficos: GTX 650ti equivalent or higher",
-        "DirectX: Versión 10",
-        "Almacenamiento: 1 GB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:21Z"
     },
     "4435490": {
       "appid": 4435490,
@@ -5121,39 +4953,6 @@
       "edad": 0,
       "leido": "2026-12-18T21:56:56Z"
     },
-    "648800": {
-      "appid": 648800,
-      "nombre": "Raft",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Aventura",
-        "Indie",
-        "Simuladores"
-      ],
-      "desarrollo": [
-        "Redbeet Interactive"
-      ],
-      "anio": 2022,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": false
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows 7 or later",
-        "Procesador: Intel Core i5 2.6GHz or similar",
-        "Memoria: 6 GB de RAM",
-        "Gráficos: GeForce GTX 700 series or similar",
-        "DirectX: Versión 11",
-        "Red: Conexión de banda ancha a Internet",
-        "Almacenamiento: 10 GB de espacio disponible",
-        "Notas adicionales: 64-bit operating system is required"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:23Z"
-    },
     "660900": {
       "appid": 660900,
       "nombre": "Dark Mystery",
@@ -5410,10 +5209,6 @@
       "appid": 214490,
       "leido": "2026-12-28T22:24:32Z"
     },
-    "anewbeginningfinalcut": {
-      "appid": 105000,
-      "leido": "2026-11-01T21:45:08Z"
-    },
     "annasquest": {
       "appid": 327220,
       "leido": "2026-12-30T19:28:42Z"
@@ -5421,10 +5216,6 @@
     "anothercrabstreasure": {
       "appid": 1887840,
       "leido": "2026-12-30T19:28:42Z"
-    },
-    "asleepact1": {
-      "appid": 0,
-      "leido": "2026-11-01T21:45:08Z"
     },
     "breadandfred": {
       "appid": 0,
@@ -5478,10 +5269,6 @@
       "appid": 2015240,
       "leido": "2026-12-02T02:20:07Z"
     },
-    "epicworldhuntforquest": {
-      "appid": 0,
-      "leido": "2026-11-01T21:45:08Z"
-    },
     "flotsam": {
       "appid": 821250,
       "leido": "2026-11-05T19:01:38Z"
@@ -5489,14 +5276,6 @@
     "fortuneseller": {
       "appid": 3874000,
       "leido": "2026-12-23T22:54:05Z"
-    },
-    "gethighexe": {
-      "appid": 4331890,
-      "leido": "2026-11-01T21:45:08Z"
-    },
-    "gladiatorbladesoffury": {
-      "appid": 1007490,
-      "leido": "2026-11-01T21:45:08Z"
     },
     "gmhgoodmorninghumanepicgamesgiveaways": {
       "appid": 0,
@@ -5509,10 +5288,6 @@
     "highwaydriving": {
       "appid": 2016980,
       "leido": "2026-11-02T00:00:17Z"
-    },
-    "horseracing": {
-      "appid": 0,
-      "leido": "2026-11-01T22:11:34Z"
     },
     "julai": {
       "appid": 0,
@@ -5550,6 +5325,10 @@
       "appid": 339850,
       "leido": "2026-12-03T07:11:59Z"
     },
+    "payday3": {
+      "appid": 1272080,
+      "leido": "2026-12-31T23:33:49Z"
+    },
     "pinlodymidnightgold": {
       "appid": 0,
       "leido": "2026-12-10T02:57:59Z"
@@ -5558,10 +5337,6 @@
       "appid": 1599600,
       "leido": "2026-12-18T21:56:49Z"
     },
-    "quiztopiatheultimatetrivia": {
-      "appid": 2912680,
-      "leido": "2026-11-01T21:45:08Z"
-    },
     "seaofstarssunsetedition": {
       "appid": 1244090,
       "leido": "2026-12-24T22:50:49Z"
@@ -5569,10 +5344,6 @@
     "skullandbonesdeluxeedition": {
       "appid": 0,
       "leido": "2026-12-10T22:36:19Z"
-    },
-    "sorrywereclosed": {
-      "appid": 1796580,
-      "leido": "2026-11-01T21:45:08Z"
     },
     "strangeantiquities": {
       "appid": 2885870,
