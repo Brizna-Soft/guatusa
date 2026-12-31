@@ -15,7 +15,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
     "fin_visto": null,
     "slug": "baldurs-gate-3"
   },
@@ -34,9 +34,47 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
     "fin_visto": null,
     "slug": "elden-ring"
+  },
+  {
+    "clave": "steam-1426210",
+    "appid": 1426210,
+    "nombre": "It Takes Two",
+    "descuento": 80,
+    "precio_normal": 39.99,
+    "precio": 7.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
+    "fin_visto": null,
+    "slug": "it-takes-two"
+  },
+  {
+    "clave": "steam-3240220",
+    "appid": 3240220,
+    "nombre": "Grand Theft Auto V Enhanced",
+    "descuento": 50,
+    "precio_normal": 29.99,
+    "precio": 14.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-11-23T19:10:27Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
+    "fin_visto": null,
+    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-1174180",
@@ -53,7 +91,7 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
     "fin_visto": null,
     "slug": "red-dead-redemption-2"
   },
@@ -72,28 +110,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
     "fin_visto": null,
     "slug": "bodycam"
-  },
-  {
-    "clave": "steam-3240220",
-    "appid": 3240220,
-    "nombre": "Grand Theft Auto V Enhanced",
-    "descuento": 50,
-    "precio_normal": 29.99,
-    "precio": 14.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-11-23T19:10:27Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
-    "fin_visto": null,
-    "slug": "grand-theft-auto-v-enhanced"
   },
   {
     "clave": "steam-3764200",
@@ -110,28 +129,9 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-04T07:53:35Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
     "fin_visto": null,
     "slug": "resident-evil-requiem"
-  },
-  {
-    "clave": "steam-1426210",
-    "appid": 1426210,
-    "nombre": "It Takes Two",
-    "descuento": 80,
-    "precio_normal": 39.99,
-    "precio": 7.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": true,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
-    "fin_visto": null,
-    "slug": "it-takes-two"
   },
   {
     "clave": "steam-1091500",
@@ -149,30 +149,28 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-11-27T16:37:28Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
     "fin_visto": null,
     "slug": "cyberpunk-2077"
   },
   {
-    "clave": "steam-413150",
-    "appid": 413150,
-    "nombre": "Stardew Valley",
-    "descuento": 40,
-    "precio_normal": 4.99,
-    "precio": 2.99,
+    "clave": "steam-2483190",
+    "appid": 2483190,
+    "nombre": "Forza Horizon 6",
+    "descuento": 25,
+    "precio_normal": 48.99,
+    "precio": 36.74,
     "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg",
     "plataformas": [
-      "Windows",
-      "macOS",
-      "Linux"
+      "Windows"
     ],
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
-    "visto_primero": "2026-12-18T05:17:34Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "visto_primero": "2026-12-24T22:50:49Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
     "fin_visto": null,
-    "slug": "stardew-valley"
+    "slug": "forza-horizon-6"
   },
   {
     "clave": "steam-4435490",
@@ -189,9 +187,49 @@
     "termina": "2027-01-04T18:00:00Z",
     "vigente": true,
     "visto_primero": "2026-12-17T22:01:32Z",
-    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
     "fin_visto": null,
     "slug": "call-of-duty-modern-warfare-4"
+  },
+  {
+    "clave": "steam-4080220",
+    "appid": 4080220,
+    "nombre": "EA SPORTS FC™ 27",
+    "descuento": 60,
+    "precio_normal": 69.99,
+    "precio": 27.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg",
+    "plataformas": [
+      "Windows"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": true,
+    "visto_primero": "2026-12-19T17:00:18Z",
+    "visto_ultimo": "2026-12-31T14:35:22Z",
+    "fin_visto": null,
+    "slug": "ea-sports-fc-27"
+  },
+  {
+    "clave": "steam-413150",
+    "appid": 413150,
+    "nombre": "Stardew Valley",
+    "descuento": 40,
+    "precio_normal": 4.99,
+    "precio": 2.99,
+    "moneda": "USD",
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "termina": "2027-01-04T18:00:00Z",
+    "vigente": false,
+    "visto_primero": "2026-12-18T05:17:34Z",
+    "visto_ultimo": "2026-12-31T06:14:57Z",
+    "slug": "stardew-valley",
+    "fin_visto": "2026-12-31T14:35:22Z"
   },
   {
     "clave": "steam-1326470",
@@ -233,25 +271,6 @@
     "fin_visto": "2026-12-31T06:14:57Z"
   },
   {
-    "clave": "steam-4080220",
-    "appid": 4080220,
-    "nombre": "EA SPORTS FC™ 27",
-    "descuento": 60,
-    "precio_normal": 69.99,
-    "precio": 27.99,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-19T17:00:18Z",
-    "visto_ultimo": "2026-12-30T19:28:42Z",
-    "slug": "ea-sports-fc-27",
-    "fin_visto": "2026-12-31T06:14:57Z"
-  },
-  {
     "clave": "steam-3164500",
     "appid": 3164500,
     "nombre": "Schedule I",
@@ -269,25 +288,6 @@
     "visto_ultimo": "2026-12-28T22:24:32Z",
     "slug": "schedule-i",
     "fin_visto": "2026-12-29T07:01:25Z"
-  },
-  {
-    "clave": "steam-2483190",
-    "appid": 2483190,
-    "nombre": "Forza Horizon 6",
-    "descuento": 25,
-    "precio_normal": 48.99,
-    "precio": 36.74,
-    "moneda": "USD",
-    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg",
-    "plataformas": [
-      "Windows"
-    ],
-    "termina": "2027-01-04T18:00:00Z",
-    "vigente": false,
-    "visto_primero": "2026-12-24T22:50:49Z",
-    "visto_ultimo": "2026-12-27T22:13:52Z",
-    "slug": "forza-horizon-6",
-    "fin_visto": "2026-12-28T06:22:12Z"
   },
   {
     "clave": "steam-2288340",
