@@ -1143,35 +1143,6 @@
       "edad": 0,
       "leido": "2026-12-02T02:20:13Z"
     },
-    "2016980": {
-      "appid": 2016980,
-      "nombre": "Highway Driving",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Carreras",
-        "Deportes"
-      ],
-      "desarrollo": [
-        "Yash Future Tech Solutions Pvt Ltd"
-      ],
-      "anio": 2022,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": false
-      },
-      "requisitos": [
-        "SO: Windows 7 or later required",
-        "Procesador: Intel Core i3 515 7U",
-        "Memoria: 2 GB de RAM",
-        "Gráficos: 1 GB AMD or NVIDIA Graphic Card",
-        "Almacenamiento: 500 MB de espacio disponible",
-        "Notas adicionales: Steering wheels and Pedals supported in this game"
-      ],
-      "edad": 0,
-      "leido": "2026-11-02T00:00:20Z"
-    },
     "204450": {
       "appid": 204450,
       "nombre": "Call of Juarez: Gunslinger",
@@ -1201,36 +1172,6 @@
       ],
       "edad": 18,
       "leido": "2026-12-10T02:58:08Z"
-    },
-    "2050650": {
-      "appid": 2050650,
-      "nombre": "Resident Evil 4",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Aventura"
-      ],
-      "desarrollo": [
-        "CAPCOM Co., Ltd."
-      ],
-      "anio": 2023,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": true,
-        "latino": true
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows 10 (64 bit)",
-        "Procesador: AMD Ryzen 3 1200 / Intel Core i5-7500",
-        "Memoria: 8 GB de RAM",
-        "Gráficos: AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
-        "DirectX: Versión 12",
-        "Red: Conexión de banda ancha a Internet"
-      ],
-      "edad": 0,
-      "leido": "2026-11-02T07:32:38Z"
     },
     "2052410": {
       "appid": 2052410,
@@ -1420,39 +1361,6 @@
       ],
       "edad": 17,
       "leido": "2026-12-31T23:33:58Z"
-    },
-    "2223980": {
-      "appid": 2223980,
-      "nombre": "Nomad Drive",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Aventura",
-        "Casual",
-        "Indie",
-        "Simuladores",
-        "Acceso anticipado"
-      ],
-      "desarrollo": [
-        "Indie Devil"
-      ],
-      "anio": 2026,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": true
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows 10 / 11 (64-bit)",
-        "Procesador: Intel Core i5-8400 / AMD Ryzen 5 2600 (6 cores)",
-        "Memoria: 12 GB de RAM",
-        "Gráficos: NVIDIA GTX 1060 6 GB / AMD RX 580 8 GB (6 GB VRAM",
-        "DirectX: Versión 11",
-        "Almacenamiento: 3 GB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-02T07:32:38Z"
     },
     "2240620": {
       "appid": 2240620,
@@ -1952,41 +1860,6 @@
       ],
       "edad": 0,
       "leido": "2026-11-10T19:00:30Z"
-    },
-    "252490": {
-      "appid": 252490,
-      "nombre": "Rust",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Aventura",
-        "Indie",
-        "Multijugador masivo",
-        "Rol"
-      ],
-      "desarrollo": [
-        "Facepunch Studios"
-      ],
-      "anio": 2018,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": true,
-        "latino": true
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows 11 64bit",
-        "Procesador: AMD Ryzen 5 1400 or Intel Core i5-6600",
-        "Memoria: 12 GB de RAM",
-        "Gráficos: AMD Radeon RX 470, NVIDIA GeForce GTX 1060, Intel® Arc™ A580",
-        "DirectX: Versión 11",
-        "Red: Conexión de banda ancha a Internet",
-        "Almacenamiento: 45 GB de espacio disponible",
-        "Notas adicionales: SSD is highly recommended or expect longer than average load times."
-      ],
-      "edad": 0,
-      "leido": "2026-11-02T19:00:46Z"
     },
     "2531310": {
       "appid": 2531310,
@@ -3569,38 +3442,6 @@
       "edad": 0,
       "leido": "2026-12-10T22:36:28Z"
     },
-    "381210": {
-      "appid": 381210,
-      "nombre": "Dead by Daylight",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción"
-      ],
-      "desarrollo": [
-        "Behaviour Interactive Inc."
-      ],
-      "anio": 2016,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": true
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Sistemas operativos de 64 bits (Windows 10)",
-        "Procesador: Intel Core i3-4170 o AMD FX-8120",
-        "Memoria: 8 GB de RAM",
-        "Gráficos: GeForce GTX 460 1GB o AMD HD 6850 1GB, compatibles con DX11",
-        "DirectX: Versión 11",
-        "Red: Conexión de banda ancha a Internet",
-        "Almacenamiento: 50 GB de espacio disponible",
-        "Tarjeta de sonido: Compatible con DX11",
-        "Notas adicionales: With these requirements, it is recommended that the game is played on Low quality settings."
-      ],
-      "edad": 17,
-      "leido": "2026-11-02T13:14:23Z"
-    },
     "3816120": {
       "appid": 3816120,
       "nombre": "重生2我独自逆袭 Re2 I Rise Alone",
@@ -4801,36 +4642,6 @@
       ],
       "edad": 0,
       "leido": "2026-12-18T21:56:56Z"
-    },
-    "660900": {
-      "appid": 660900,
-      "nombre": "Dark Mystery",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Aventura",
-        "Indie",
-        "Estrategia"
-      ],
-      "desarrollo": [
-        "Yash Future Tech Solutions Pvt Ltd"
-      ],
-      "anio": 2017,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": false
-      },
-      "requisitos": [
-        "SO: Windows 7 or later required",
-        "Procesador: Intel Core i3 515 7U",
-        "Memoria: 2 GB de RAM",
-        "Gráficos: 1 GB AMD or NVIDIA Graphic Card",
-        "DirectX: Versión 9.0",
-        "Almacenamiento: 1500 MB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-02T00:00:21Z"
     },
     "728880": {
       "appid": 728880,
