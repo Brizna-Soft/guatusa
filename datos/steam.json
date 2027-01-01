@@ -1,35 +1,5 @@
 {
   "apps": {
-    "1007490": {
-      "appid": 1007490,
-      "nombre": "Gladiator: Blades of Fury",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Aventura",
-        "Indie"
-      ],
-      "desarrollo": [
-        "Yash Future Tech Solutions Pvt Ltd"
-      ],
-      "anio": 2019,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": false
-      },
-      "requisitos": [
-        "SO: Windows 7 or later required",
-        "Procesador: Intel Core i3 515 7U",
-        "Memoria: 4 GB de RAM",
-        "Gráficos: 1 GB AMD or NVIDIA Graphic Card",
-        "DirectX: Versión 9.0",
-        "Almacenamiento: 2 GB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:12Z"
-    },
     "1030300": {
       "appid": 1030300,
       "nombre": "Hollow Knight: Silksong",
@@ -60,36 +30,6 @@
       ],
       "edad": 0,
       "leido": "2026-12-08T01:57:23Z"
-    },
-    "105000": {
-      "appid": 105000,
-      "nombre": "A New Beginning - Final Cut",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Aventura",
-        "Indie"
-      ],
-      "desarrollo": [
-        "Daedalic Entertainment"
-      ],
-      "anio": 2012,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": false
-      },
-      "requisitos": [
-        "SO: Windows XP",
-        "Procesador: 2 GHz (Single Core) o 1.8 GHz (Dual Core)",
-        "Memoria: 1.5 GB de RAM",
-        "Gráficos: Compatible con OpenGL 2.0 y con 256 MB de VRAM (Shared Memory is not recommended)",
-        "DirectX®: 9.0c",
-        "Disco Duro: 5 GB HD space",
-        "Sonido: Compatible con DirectX"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:15Z"
     },
     "105600": {
       "appid": 105600,
@@ -925,37 +865,6 @@
       ],
       "edad": 18,
       "leido": "2026-11-17T01:18:57Z"
-    },
-    "1796580": {
-      "appid": 1796580,
-      "nombre": "Sorry We're Closed",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Aventura",
-        "Indie"
-      ],
-      "desarrollo": [
-        "à la mode games"
-      ],
-      "anio": 2024,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": false
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows 10 or newer, 64-bit",
-        "Procesador: Intel i3 or equivalent",
-        "Memoria: 4 GB de RAM",
-        "Gráficos: Integrated (Intel UHD or AMD Radeon)",
-        "Almacenamiento: 2 GB de espacio disponible",
-        "Notas adicionales: El juego funciona bien en equipos de especificaciones bajas. Prueba la demo para comprobar cómo rinde en tu ordenador."
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:16Z"
     },
     "1799840": {
       "appid": 1799840,
@@ -2666,35 +2575,6 @@
       "edad": 13,
       "leido": "2026-11-19T01:21:29Z"
     },
-    "2912680": {
-      "appid": 2912680,
-      "nombre": "Quiztopia : The Ultimate Trivia",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Aventura",
-        "Indie"
-      ],
-      "desarrollo": [
-        "Yash Future Tech Solutions Pvt Ltd"
-      ],
-      "anio": 2024,
-      "idiomas": {
-        "texto_es": false,
-        "audio_es": false,
-        "latino": false
-      },
-      "requisitos": [
-        "SO: Windows 7 or Later",
-        "Procesador: Intel Core i3 515 7U",
-        "Memoria: 2 GB de RAM",
-        "Gráficos: 512 MB AMD or NVIDIA Graphic Card",
-        "DirectX: Versión 9.0",
-        "Almacenamiento: 1500 MB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:13Z"
-    },
     "2947440": {
       "appid": 2947440,
       "nombre": "SILENT HILL f",
@@ -3041,7 +2921,7 @@
         "Tarjeta de sonido: DirectX 10 Compatible"
       ],
       "edad": 17,
-      "leido": "2026-12-02T02:20:14Z"
+      "leido": "2027-01-01T06:49:06Z"
     },
     "327220": {
       "appid": 327220,
@@ -3964,37 +3844,6 @@
       ],
       "edad": 0,
       "leido": "2026-12-06T20:28:26Z"
-    },
-    "4331890": {
-      "appid": 4331890,
-      "nombre": "GetHigh.EXE",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Casual",
-        "Indie"
-      ],
-      "desarrollo": [
-        "Zypong.com"
-      ],
-      "anio": 2026,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": true
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows® 10 64 Bit",
-        "Procesador: Intel Core i3-6100 or AMD FX-6300",
-        "Memoria: 4 GB de RAM",
-        "Gráficos: NVIDIA GTX 750 Ti or AMD Radeon R7 260X",
-        "DirectX: Versión 11",
-        "Almacenamiento: 220 MB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-01T21:45:18Z"
     },
     "4435490": {
       "appid": 4435490,
@@ -5245,10 +5094,6 @@
       "appid": 0,
       "leido": "2026-12-16T08:31:02Z"
     },
-    "darkmystery": {
-      "appid": 660900,
-      "leido": "2026-11-02T00:00:17Z"
-    },
     "deadage2": {
       "appid": 0,
       "leido": "2026-11-27T16:37:28Z"
@@ -5284,10 +5129,6 @@
     "graveyardkeeper": {
       "appid": 0,
       "leido": "2026-12-20T17:18:23Z"
-    },
-    "highwaydriving": {
-      "appid": 2016980,
-      "leido": "2026-11-02T00:00:17Z"
     },
     "julai": {
       "appid": 0,
