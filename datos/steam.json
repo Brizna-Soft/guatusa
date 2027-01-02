@@ -1704,39 +1704,6 @@
       "edad": 13,
       "leido": "2026-11-22T01:15:43Z"
     },
-    "2440760": {
-      "appid": 2440760,
-      "nombre": "GRAVHOUNDS",
-      "tipo": "game",
-      "gratis": false,
-      "generos": [
-        "Acción",
-        "Indie",
-        "Estrategia",
-        "Acceso anticipado"
-      ],
-      "desarrollo": [
-        "Octopus Panic, Inc."
-      ],
-      "anio": 2026,
-      "idiomas": {
-        "texto_es": true,
-        "audio_es": false,
-        "latino": true
-      },
-      "requisitos": [
-        "Requiere un procesador y un sistema operativo de 64 bits",
-        "SO: Windows 10 (64-BIT Required)",
-        "Procesador: Intel Core i5-7600K or AMD Ryzen 5 1600",
-        "Memoria: 8 GB de RAM",
-        "Gráficos: Nvidia GeForce GTX 1660 or AMD Radeon RX 590",
-        "DirectX: Versión 12",
-        "Red: Conexión de banda ancha a Internet",
-        "Almacenamiento: 10 GB de espacio disponible"
-      ],
-      "edad": 0,
-      "leido": "2026-11-03T01:09:32Z"
-    },
     "2448570": {
       "appid": 2448570,
       "nombre": "Road Rash™: Edición del 30.º aniversario",
